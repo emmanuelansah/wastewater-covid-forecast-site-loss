@@ -1,0 +1,321 @@
+\documentclass[12pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{newunicodechar}
+\usepackage{mathptmx}
+\usepackage[margin=1in]{geometry}
+\usepackage{setspace}
+\usepackage{lineno}
+\usepackage{ragged2e}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage[numbers,round,comma,sort&compress]{natbib}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xurl}
+\newunicodechar{≥}{\ensuremath{\geq}}
+\newunicodechar{≤}{\ensuremath{\leq}}
+\newunicodechar{≈}{\ensuremath{\approx}}
+\newunicodechar{−}{\ensuremath{-}}
+\newunicodechar{θ}{\ensuremath{\theta}}
+\renewcommand{\citenumfont}[1]{\textit{#1}}
+\renewcommand{\bibnumfmt}[1]{#1.}
+\setlength{\parindent}{0.5in}
+\setlength{\parskip}{0pt}
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{\z@}{12pt}{6pt}{\normalfont\normalsize\bfseries}}
+\renewcommand\subsection{\@startsection{subsection}{2}{\z@}{12pt}{6pt}{\normalfont\normalsize\bfseries\itshape}}
+\makeatother
+\urlstyle{same}
+
+\begin{document}
+\RaggedRight
+\setlength{\parindent}{0.5in}
+\doublespacing
+\linenumbers
+
+\noindent Article Summary Line: Wastewater data modestly improved state forecasts of COVID-19 hospital admissions in the United States, kept forecasts useful when hospital reporting was interrupted, and retained most of their value after half of sampling sites were lost.
+
+\noindent Table of Contents Title: Wastewater Surveillance and Robustness of State-Level COVID-19 Hospital Admission Forecasts to Site Loss, United States, 2022–2026
+
+\noindent Running Title: Wastewater and COVID-19 Admission Forecasts
+
+\noindent Keywords: COVID-19, SARS-CoV-2, coronavirus disease, severe acute respiratory syndrome coronavirus 2, viruses, respiratory infections, wastewater-based epidemiological monitoring, wastewater, forecasting, hospitalization, Bayes theorem, public health surveillance, United States
+
+\bigskip
+\noindent\textbf{Wastewater Surveillance and Robustness of State-Level COVID-19 Hospital Admission Forecasts to Site Loss, United States, 2022–2026}
+
+\noindent Emmanuel Ansah, Emmanuel Kofi Frimpong
+
+\noindent Author affiliations: Tulane University, New Orleans, Louisiana, USA (E. Ansah); Kwame Nkrumah University of Science and Technology, Kumasi, Ghana (E.K. Frimpong)
+
+\section*{Abstract}
+
+\noindent Abstract word count: 146. Text word count: 3,372.
+
+\noindent Recent US studies found that wastewater data did not clearly improve COVID-19 hospital admission forecasts, while the wastewater network is shrinking. We built a 2-stage Bayesian model from public data for 45 states and compared weekly forecasts of admissions 1–3 weeks ahead with and without wastewater, with wastewater data restricted to what would have been published by each forecast date, from October 2023 to May 2026. Wastewater reduced forecast error by 3\%–5\%, and by up to 10\% when admissions were rising or falling. The median 12-day delay in publishing wastewater results cost about one third of this gain. When the latest 4 weeks of hospital data were withheld, wastewater reduced error by 15\%–17\%. Removing half the sampling sites kept most of the benefit. Wastewater is a modest addition to routine forecasts and a valuable backup when hospital reporting fails, and faster publication would increase its value.
+
+\bigskip
+%%TEXT-START
+Forecasts of COVID-19 hospital admissions guide hospital planning and public health response, but their accuracy suffered during the pandemic from shifting transmission and imperfect data \citep{campillo2021}. Wastewater surveillance offers a complementary signal because it measures severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) RNA shed by infected persons in the population served, including those who are never tested \citep{peccia2020}. Infected persons shed virus before many of them need hospital care, and one modeling study estimated that wastewater concentrations lead admissions by 3–5 days \citep{kaplan2021}. A lead of a few days does not guarantee better forecasts 1–3 weeks ahead, so wastewater has to be tested against models built on admissions alone.
+
+Studies that tested this directly disagree. Hill et al. reported that wastewater improved hospital admission predictions by 15\% across 56 New York counties \citep{hill2023}, and Gudde et al. found improved likelihood-based predictive performance in Denmark \citep{gudde2025}, but both compared wastewater with case-based models or used criteria other than out-of-sample probabilistic forecast scores. Studies that compared wastewater with admissions-only forecasts found little or no benefit. A Centers for Disease Control and Prevention (CDC) study reported similar performance for wastewater-informed and admissions-only Bayesian forecasts across US jurisdictions (K.E. Johnson et al., unpub. data, \url{https://doi.org/10.64898/2026.02.23.26346887}), and a New York State study found no added benefit in 363 forecasts made 1 week ahead for 10 regions (A.C. Keyel et al., unpub. data, \url{https://doi.org/10.64898/2026.09.08.26362558}).
+
+The value of wastewater may also depend on the surveillance network. The National Wastewater Surveillance System (NWSS) grew from 295 sites covering about 12\% of the US population in 2020 to \textgreater1,800 sites covering about 45\% in 2024 \citep{markcarew2026}, but coverage is uneven, and the monitored population over- or underrepresented some population groups in 27 of 32 states \citep{reckling2026}. A testing-contract transition in 2026 interrupted sampling at about 200 sites \citep{cdc2026}. Differences between laboratories, measurements below detection limits, and publication delays also make state-level signals harder to estimate.
+
+Studies of network reduction suggest that much of this coverage is redundant. Reducing the monitoring locations in Hong Kong from 120 to 18 preserved agreement with the full network (R\textsuperscript{2} \textgreater0.97) at much lower cost \citep{lo2025}, and small subsets of US treatment plants supported useful forecasts of state hospitalizations (G. Kaur et al., unpub. data, \url{https://doi.org/10.64898/2026.07.20.26358167}). Keeping a trend intact or selecting the most informative sites does not show how probabilistic forecasts respond to the losses that actually occur, such as random dropout, removal of particular kinds of sites, or loss of a whole state's network. Retrospective evaluation is also difficult because historical records contain data that were published after the forecast date or revised later.
+
+We evaluated whether wastewater improves 1- to 3-week-ahead forecasts of state COVID-19 hospital admissions in the United States, with wastewater data restricted to what would have been published by each forecast date during 2022–2026. We also measured how much of any improvement is lost to publication delays, how much wastewater adds when recent hospital data are missing, how forecasts respond when sampling sites are lost, and whether evaluation on revised hospital data overstates forecast skill.
+
+\section*{Methods}
+
+\subsection*{Study Design}
+
+We conducted a retrospective study that reproduced real-time forecasting. The models were refitted at every weekly forecast date with wastewater data restricted to what would have been published by that date, and their forecasts of state COVID-19 hospital admissions 1, 2, and 3 weeks ahead were scored against the admissions observed later. The research questions and hypotheses were fixed in a written protocol before any Bayesian forecast was scored, and the protocol and all departures from it are given in the Appendix (Appendix Table 1). This study used only publicly available, aggregated, deidentified surveillance data, so it did not constitute human subjects research and did not require institutional review board review.
+
+\subsection*{Data Sources and Study Population}
+
+Wastewater data were sample-level SARS-CoV-2 concentrations from treatment plants in NWSS. Samples from the WastewaterSCAN program were excluded because they are released under a separate noncommercial license. Hospital data were weekly COVID-19 admissions by state from the National Healthcare Safety Network (NHSN). Weeks ending May 11 through November 2, 2024, were excluded because reporting was voluntary and incomplete. Earlier published versions of these counts and the dates on which wastewater samples were first published came from the Delphi Epidata archive, and county population estimates came from the US Census Bureau. Dataset identifiers and links are listed in the Appendix.
+
+The analysis included the 45 states that had ≥1 NWSS site reporting in every week from October 2022 through May 2026, assessed before WastewaterSCAN samples were removed. Eight jurisdictions without continuous coverage were excluded (Appendix). The site-loss experiments used the 38 states that had ≥3 sites reporting in ≥95\% of weeks. Forecasts were made weekly from December 3, 2022, with wastewater data from October 2022 onward. Forecasts made before October 7, 2023, served only to build training data, and forecasts made from October 7, 2023, for weeks through May 30, 2026, were scored.
+
+\subsection*{Two-Stage Model}
+
+We used a 2-stage Bayesian model (Appendix Figure 1). Stage 1 combined each state's site-level samples into a weekly wastewater level with its uncertainty, and stage 2 forecast admissions from recent admissions with or without that level. A joint hierarchical model of wastewater and admissions already exists (K.E. Johnson et al., unpub. data, \url{https://doi.org/10.64898/2026.02.23.26346887}), but the 2-stage form isolates the contribution of wastewater in a matched comparison and is fast enough to refit under many site-loss scenarios. Both stages were fitted in Stan \citep{carpenter2017}, and the equations, priors, and sampler settings are given in the Appendix.
+
+Stage 1 modeled the log concentration of each sample in a 104-week window ending at the forecast date as the state's weekly level plus an offset for its site and laboratory method, because a change of method can shift measured concentrations. Measurement noise decreased with the population served, so smaller and noisier sites received less weight. Samples reported as not detected or at or below the limit of detection (LOD) entered as left-censored observations, and the weekly level followed a second-order random walk. Each fit gave the latest level relative to its mean over the previous 52 weeks, its posterior SD, and its change over the last 2 weeks. A state-week had no usable wastewater information when the newest sample was \textgreater21 days old or the posterior SD of the level exceeded 1.5, which affected ≈3\% of state-weeks in the scored period.
+
+Stage 2 modeled admissions in each state and target week with a negative binomial distribution whose log mean combined the latest log admissions, a partially pooled state intercept, and the 2 latest weekly changes in log admissions. The wastewater model added the stage 1 level, drawn from its posterior distribution so that its uncertainty carried into the forecast, and its 2-week change, each with slopes partially pooled across states. The admissions-only model omitted the wastewater terms and was otherwise identical, with the same priors and training rows. A separate model was fitted for each horizon on all earlier state-weeks whose target week had been observed by the forecast date, and each forecast consisted of 23 quantiles of the posterior predictive distribution.
+
+We compared 4 forecasts, namely the admissions-only model (A), the wastewater model with data as published by the forecast date (WR, real time), the wastewater model with every sample available on the day it was collected (WO, oracle), and a simple reference forecast (P) that adds the empirical distribution of past changes to the latest observed admissions, similar to the baseline of the CDC forecast hub.
+
+\subsection*{Real-Time Information and Hospital Data Blackout}
+
+Each forecast was dated by the Saturday that ends the latest admission week. The real-time setting used only wastewater samples published by the following Wednesday. Publication dates were archived only from February 2026, so each earlier sample was assigned a delay drawn from the delays observed in the archive, separately for state and CDC contract laboratories. The oracle setting used every sample collected by the end of the forecast week. NHSN publishes preliminary counts on the Wednesday after each week, so the information set matches a forecast made on that Wednesday. The main analysis used final hospital counts. A blackout scenario withheld the latest 4 weeks of admissions from models A and WR to represent an interruption in hospital reporting.
+
+\subsection*{Evaluation}
+
+Forecasts were scored with the weighted interval score, a proper score for quantile forecasts \citep{bracher2021,gneiting2007}, on the log(1 + admissions) scale so that states of different size contribute comparably \citep{bosse2023}. The main summary was the error ratio, the total weighted interval score of a wastewater model divided by that of the admissions-only model on the same state, date, and horizon combinations, so that values \textless1 indicate that wastewater reduced error. We calculated 90\% CIs with a moving-block bootstrap over forecast dates with 6-week blocks and 1,000 resamples \citep{kunsch1989}.
+
+Results were also broken down by epidemic phase, population coverage, and agreement between sites within a state, all defined before scoring. A target week was rising when admissions grew by \textgreater10\% in that week and the week before, falling when they fell by \textgreater10\% in both, and flat otherwise. Secondary scores were the absolute error of the forecast median, interval coverage, probability integral transform histograms, and a Brier score for high admissions (Appendix).
+
+\subsection*{Site-Loss Experiments}
+
+Stage 1 was refitted at each forecast date with the remaining sites, and the new wastewater inputs were combined with 400 saved posterior draws per state from the real-time stage 2 model. We removed 25\%, 50\%, 75\%, or 90\% of the sites active at each date, always keeping ≥1 site, in 4 orders, namely at random with 10 replicates, smallest population served first, lowest share of detectable samples first, and least useful first, following a published greedy selection method (G. Kaur et al., unpub. data, \url{https://doi.org/10.64898/2026.07.20.26358167}). A fifth scenario removed every site. These experiments used a lighter stage 1 on every second forecast date, and the reference that keeps every site was computed the same way.
+
+A state-week without usable wastewater received coded inputs describing a flat wastewater level, which can still shift the forecast, so a fallback rule that gives such rows the admissions-only forecast was added after the first site-loss results were seen and is reported beside the registered coding.
+
+\subsection*{First-Published Hospital Counts and Calibration}
+
+Models A and WR were also refitted at every second forecast date from December 7, 2024, with each admission count as it had been published by that date in both the inputs and the training targets, and these forecasts were scored against final counts. Intervals from both models were too narrow, so a sensitivity analysis refitted both with a state-specific dispersion parameter under an adoption rule fixed in advance (Appendix). All code was written in R, and the models were fitted with CmdStan 2.40.0 through the cmdstanr package, version 0.9.0. Convergence diagnostics are given in the Appendix.
+
+\section*{Results}
+
+\subsection*{Data and Surveillance Network}
+
+The 45 states contributed 357,709 wastewater samples from 1,562 sites (Table 1). A typical state had 16 sites reporting each week, and these sites served a median of 37\% of its residents, and coverage was \textless25\% in 14 states (Appendix Figure 2). Wastewater results were published a median of 12 days after collection (Appendix Figure 3), and first-published hospital counts were typically ≈4\% below the final counts (Appendix Figure 4).
+
+\subsection*{Value of Wastewater}
+
+The real-time wastewater model reduced forecast error by 3\%–5\%, with error ratios of 0.966 (90\% CI 0.954–0.976), 0.953 (90\% CI 0.933–0.969), and 0.948 (90\% CI 0.918–0.971) at 1, 2, and 3 weeks ahead (Table 2; Figure 1). The reference forecast was worse than model A (ratios 1.067, 1.038, and 1.028), so model A is a meaningful baseline. The gain at 2 and 3 weeks ahead came mainly from the 27\% of weeks in which admissions were rising or falling, with ratios of 0.90 in rising weeks and 0.92 in falling weeks, compared with 0.97–0.99 in flat weeks, whereas the ratio at 1 week was 0.97 in every phase (Figure 2). The point estimate favored wastewater in 40 of 45 states at 2 weeks ahead, and the gain showed no clear gradient with population coverage or with agreement between sites (Appendix Figure 5).
+
+\subsection*{Publication Delay and Missing Hospital Data}
+
+The oracle model had error ratios of 0.944, 0.928, and 0.924, so the publication delay removed 39\%, 35\%, and 32\% of the potential gain at 1, 2, and 3 weeks ahead (Table 2). Wastewater reduced error by 17\%, 16\%, and 15\% when the latest 4 weeks of admissions were withheld, and by 25\% in rising weeks at 1 week ahead (Figure 3).
+
+\subsection*{Secondary Scores and Calibration}
+
+The absolute error of the forecast median fell by 4\%–8\% with wastewater and by ≈20\% in a blackout (Appendix Table 2). Wastewater did not improve the Brier score for high admissions under normal reporting, but in a blackout it reduced the score by 11\%–14\% at the secondary threshold of 7.3 weekly admissions per 100,000 persons. Intervals from both models were too narrow, with 80\% intervals containing 74\%–76\% of outcomes and U-shaped, nearly symmetric probability integral transform histograms (Appendix Figures 6, 7). A state-specific dispersion improved coverage in only 1 of 6 model and horizon combinations, so the main model was kept, and the wastewater gain was unchanged (Appendix Figure 8).
+
+\subsection*{Site Loss}
+
+Random removal of sites changed skill little until most sites were gone (Table 3; Figure 4). The 2-week error ratio rose from 0.958 with every site to 0.964 with half the sites removed, which kept 85\% of the gain, and to 0.974 and 0.991 with 75\% and 90\% removed. Removing the sites with the lowest share of detectable samples first cost no more than random removal and sometimes less, whereas removing the smallest sites first cost slightly more at 50\% and 75\% (Appendix Table 3). Keeping the sites that had best tracked admissions retained nearly all of the gain, and a tenth of the sites chosen this way gave a 3-week ratio of 0.951, compared with 0.946 with all of them.
+
+Losing every site removed the gain, and under the registered coding it made forecasts 1.3\%–1.8\% worse than the admissions-only model, a penalty that the fallback rule removes by construction. Most of the gain, and most of its loss, occurred in rising and falling weeks (Figure 5). States whose sites agreed closely gained most with every site in the site-loss experiments (ratio 0.945 vs. 0.970 in the least coherent third) and lost most when sites were removed, the opposite of the direction stated in the protocol. Coverage of the 80\% intervals at 2 weeks fell from 75.8\% with every site to 72.9\% with none (Appendix Figure 9). The full model gave a 2-week error ratio with a 90\% CI \textless1 in 19 of the 38 states and \textgreater1 in none, and losing half the sites changed the ratio by \textless0.01 in 20 states (Figure 6).
+
+\subsection*{First-Published Hospital Counts}
+
+Both models had 5\%–13\% more error when fitted on hospital counts as first published than on final counts, and the difference was largest at 1 week ahead (Table 4; Figure 7). The wastewater gain did not shrink and was slightly larger, with WR to A ratios of 0.943, 0.922, and 0.914, compared with 0.953, 0.933, and 0.925 on final counts. The 90\% CI of this difference excluded zero at 1 and 2 weeks ahead and included zero at 3 weeks. The 80\% intervals contained 69\%–74\% of outcomes when the models were fitted on first-published counts.
+
+\section*{Discussion}
+
+Adding wastewater to an admissions-only model reduced the error of state COVID-19 admission forecasts by 3\%–5\% in real time, a small but consistent gain that held at every horizon and in 39 or 40 of 45 states. This finding is compatible with recent evaluations that found no clear benefit. The CDC wastewater-informed model ranked below its admissions-only counterpart among forecast hub models (K.E. Johnson et al., unpub. data, \url{https://doi.org/10.64898/2026.02.23.26346887}), and studies in New York (A.C. Keyel et al., unpub. data, \url{https://doi.org/10.64898/2026.09.08.26362558}) and Germany \citep{radermacher2025} found no clear improvement. A gain of this size is easily lost in a ranking of different models, in a single region, or at 1 week ahead, and detecting it here required a matched comparison pooled over 45 states and \textgreater100 forecast dates. Wastewater therefore adds a modest amount of information once recent admissions are known, mostly about the direction of change.
+
+The publication delay explains part of why the gain is small. Wastewater is thought to lead admissions by a few days to almost 2 weeks \citep{kaplan2021,schenk2024}, but NWSS results reached the public a median of 12 days after collection, so most of this lead is spent before the data can be used, and about one third of the potential gain was lost. Faster publication would therefore raise the value of the existing network without adding any sites. Wastewater was most useful when hospital data were missing. Such interruptions are real, because hospital reporting to NHSN became voluntary and incomplete during May–November 2024. Wastewater is collected independently of hospital reporting, so it can keep forecasts informative when that system fails, and we regard this backup role as the strongest public health argument for maintaining the network.
+
+The gain was also robust to the loss of sites. Half the sites could be removed at random with most of the gain retained, in line with network reduction studies in Hong Kong \citep{lo2025} and Germany \citep{exner2026} and with evidence from US treatment plants that a small subset of sites usually suffices (G. Kaur et al., unpub. data, \url{https://doi.org/10.64898/2026.07.20.26358167}). Our results extend that work to out-of-sample probabilistic forecasts of admissions and show that the order of removal matters, because keeping the sites that best tracked admissions retained nearly all of the gain with a tenth of the network. Partial loss of a network therefore costs little forecasting skill for health departments facing budget cuts or contract gaps \citep{cdc2026}, and this is the kind of evidence on site redundancy that the National Academies have called for \citep{nasem2024}. A model that kept receiving the coded placeholder after a state lost every site performed worse than the admissions-only model, so forecasting systems should switch to admissions alone when the wastewater input fails. The gain and its loss were concentrated in states whose sites agreed with each other, contrary to our hypothesis, plausibly because coherent networks give a clean signal that the model relies on.
+
+Evaluations on revised hospital data overstate real-time skill, because models fitted on counts as first published had 5\%–13\% more error. The relative gain from wastewater did not shrink, plausibly because wastewater is unaffected by hospital revisions, so our main estimates are conservative, and methods that forecast the revisions themselves \citep{tang2025} could reduce this penalty. Prediction intervals were too narrow in both models, and a state-specific dispersion did not correct them. The likely cause is uncertainty that the 2-stage design does not carry forward. Comparisons between models remain fair, but absolute coverage should not be relied on without recalibration.
+
+The first limitation of this study is that the 2-stage design is simpler than a joint model and does not propagate all stage 1 uncertainty. Publication delays before February 2026 were drawn from the 2026 delay distribution, which may not reflect earlier practice, and the analysis of first-published counts covers only December 2024 onward. The site-loss experiments used a lighter stage 1, of which 12.6\% of fits had a potential scale reduction factor \textgreater1.05, and they describe sites lost at the forecast date rather than the long-run effect of a smaller network on a refitted model. Epidemic phases were defined from realized admissions and cannot be used to switch models in real time, and the planned sensitivity analysis that keeps the 2024 gap weeks was not carried out. The study covers SARS-CoV-2 at the state level in a period of mostly low activity, excludes WastewaterSCAN data, and may not transfer to influenza or respiratory syncytial virus, whose wastewater signals are weaker.
+
+Wastewater surveillance improved state forecasts of COVID-19 hospital admissions by a small but consistent margin, gave much larger gains when hospital data were missing, and tolerated the loss of half its sites. Future work should carry wastewater uncertainty into the forecast through joint models, extend the evaluation to other pathogens, and model why sites leave the network, because exits are driven by contracts and budgets rather than chance.
+%%TEXT-END
+
+\section*{Acknowledgments}
+
+We thank the wastewater utilities, laboratories, and health departments that contribute data to NWSS, and the Delphi Group at Carnegie Mellon University for maintaining the Epidata archive of earlier data versions.
+
+This work received no specific funding.
+
+Claude (Anthropic) was used to help write and check the analysis code and to draft and edit the manuscript text. The authors reviewed all code and text and take full responsibility for the content.
+
+\section*{About the Author}
+
+Mr. Ansah is a doctoral student in the Department of Mathematics at Tulane University. His research interests include Bayesian spatiotemporal modeling, survival and time series analysis, machine learning, and iterative methods in numerical linear algebra. Mr. Frimpong is an MPhil student in Mathematical Statistics at Kwame Nkrumah University of Science and Technology, Kumasi, Ghana. His research interests include time series analysis, spatial and spatiotemporal statistics, statistical inference, stochastic processes, Bayesian modeling, causal inference, financial econometrics, and statistical machine learning.
+
+\renewcommand{\refname}{References}
+\bibliographystyle{vancouver}
+\bibliography{references}
+
+\bigskip
+\noindent Address for correspondence: Emmanuel Ansah, Department of Mathematics, Tulane University, Gibson Hall 424, 6823 St. Charles Ave, New Orleans, LA 70118, USA; email: eansah@tulane.edu
+
+\clearpage
+\noindent Table 1. Characteristics of the wastewater and hospital data for 45 states, United States, October 2022–May 2026*
+
+\begin{tabular}{lr}
+\toprule
+Characteristic & Value \\
+\midrule
+\textit{Wastewater, October 2022–May 2026} & \\
+Samples used & 357,709 \\
+Sites & 1,562 \\
+Site-method series & 3,170 \\
+Sites per state over the period, median (range) & 24 (5–172) \\
+Sites reporting per state-week, median (IQR) & 16 (8–33) \\
+Samples at or below the LOD, overall, \% & 17.7 \\
+Samples at or below the LOD, 2022 (Oct–Dec), \% & 3.3 \\
+Samples at or below the LOD, 2023, \% & 11.7 \\
+Samples at or below the LOD, 2024, \% & 17.4 \\
+Samples at or below the LOD, 2025, \% & 21.9 \\
+Samples at or below the LOD, 2026 (Jan–May), \% & 35.5 \\
+Population covered in a typical week, median state, \% (range) & 37 (0.7–80) \\
+States with coverage \textless25\%, no. & 14 \\
+Days from collection to publication, median & 12 \\
+Days from collection to publication, contract laboratories, median & 9 \\
+Days from collection to publication, state laboratories, median & 14 \\
+\textit{Hospital admissions, October 7, 2023–May 30, 2026†} & \\
+Weeks & 113 \\
+Total admissions & 1,071,883 \\
+Weekly admissions across the 45 states, median (range) & 7,472 (983–35,746) \\
+\textit{Forecast evaluation} & \\
+Scored forecast dates, 1, 2, and 3 weeks ahead & 109, 107, 105 \\
+States in site-loss experiments‡ & 38 \\
+\bottomrule
+\end{tabular}
+\normalsize
+
+\noindent{}*IQR, interquartile range; LOD, limit of detection. Wastewater excludes WastewaterSCAN samples.
+
+\noindent{}†Weeks ending May 11 through November 2, 2024, are excluded.
+
+\noindent{}‡States with ≥3 sites reporting in ≥95\% of weeks.
+
+\clearpage
+\noindent Table 2. Error ratio of the wastewater models against the admissions-only model for forecasts of COVID-19 hospital admissions, 45 states, United States, October 2023–May 2026*
+
+\footnotesize
+\begin{tabular}{p{0.06\textwidth}p{0.16\textwidth}p{0.16\textwidth}p{0.15\textwidth}p{0.16\textwidth}p{0.09\textwidth}}
+\toprule
+Weeks ahead & Real time, WR (90\% CI) & Oracle, WO (90\% CI) & Share of oracle gain lost to delay, \% (90\% CI) & 4-week blackout, WR (90\% CI) & 80\% interval coverage, A/WR, \% \\
+\midrule
+1 & 0.966 (0.954–0.976) & 0.944 (0.931–0.955) & 39 (30–48) & 0.829 (0.790–0.867) & 76/75 \\
+2 & 0.953 (0.933–0.969) & 0.928 (0.906–0.949) & 35 (26–44) & 0.839 (0.799–0.880) & 75/75 \\
+3 & 0.948 (0.918–0.971) & 0.924 (0.894–0.951) & 32 (20–45) & 0.847 (0.805–0.890) & 75/74 \\
+\bottomrule
+\end{tabular}
+\normalsize
+
+\noindent{}*Error ratio is the weighted interval score on log(1 + admissions) of the model divided by that of the admissions-only model on the same rows. Values \textless1 indicate that wastewater reduced error. A, admissions-only model; WO, wastewater model with every sample available on the day it was collected; WR, wastewater model with data as published by the forecast date.
+
+\clearpage
+\noindent Table 3. Error ratio against the admissions-only model as wastewater sampling sites are removed, 38 states, United States, October 2023–May 2026*
+
+\footnotesize
+\begin{tabular}{p{0.27\textwidth}p{0.11\textwidth}p{0.14\textwidth}p{0.14\textwidth}p{0.14\textwidth}}
+\toprule
+Removal order & Sites removed, \% & 1 week ahead & 2 weeks ahead & 3 weeks ahead \\
+\midrule
+None & 0 & 0.973 & 0.958 & 0.946 \\
+Random, mean of 10 replicates & 25 & 0.974 & 0.960 & 0.947 \\
+ & 50 & 0.976 & 0.964 & 0.950 \\
+ & 75 & 0.983 & 0.974 & 0.958 \\
+ & 90 & 0.998 & 0.991 & 0.975 \\
+Smallest population served first & 25 & 0.975 & 0.961 & 0.948 \\
+ & 50 & 0.982 & 0.968 & 0.957 \\
+ & 75 & 0.989 & 0.978 & 0.970 \\
+ & 90 & 0.994 & 0.981 & 0.973 \\
+Lowest share of detectable samples first & 25 & 0.973 & 0.955 & 0.944 \\
+ & 50 & 0.972 & 0.955 & 0.948 \\
+ & 75 & 0.981 & 0.970 & 0.961 \\
+ & 90 & 0.996 & 0.989 & 0.979 \\
+Least useful first & 25 & 0.974 & 0.959 & 0.946 \\
+ & 50 & 0.975 & 0.959 & 0.944 \\
+ & 75 & 0.980 & 0.965 & 0.945 \\
+ & 90 & 0.983 & 0.971 & 0.951 \\
+All sites, registered coding† & 100 & 1.018 & 1.013 & 1.016 \\
+All sites, fallback rule‡ & 100 & 1.000 & 1.000 & 1.000 \\
+\bottomrule
+\end{tabular}
+\normalsize
+
+\noindent{}*Every second scored forecast week, with a lighter stage 1 model for every scenario, including the scenario with no sites removed. Values \textless1 indicate that wastewater reduced error.
+
+\noindent{}†The model receives coded inputs that describe a flat wastewater level.
+
+\noindent{}‡Rows without usable wastewater input receive the admissions-only forecast.
+
+\clearpage
+\noindent Table 4. Error of forecasts fitted on hospital counts as first published compared with final counts, 45 states, United States, December 2024–May 2026*
+
+\footnotesize
+\begin{tabular}{p{0.08\textwidth}p{0.18\textwidth}p{0.18\textwidth}p{0.18\textwidth}p{0.18\textwidth}}
+\toprule
+Weeks ahead & A, error as published/final (90\% CI) & WR, error as published/final (90\% CI) & WR/A, as published (90\% CI) & WR/A, final (90\% CI) \\
+\midrule
+1 & 1.133 (1.087–1.190) & 1.121 (1.082–1.175) & 0.943 (0.930–0.956) & 0.953 (0.940–0.966) \\
+2 & 1.092 (1.033–1.144) & 1.079 (1.031–1.127) & 0.922 (0.900–0.946) & 0.933 (0.911–0.958) \\
+3 & 1.064 (1.014–1.105) & 1.050 (1.006–1.089) & 0.914 (0.892–0.935) & 0.925 (0.900–0.949) \\
+\bottomrule
+\end{tabular}
+\normalsize
+
+\noindent{}*Forty-three, 42, and 38 forecast dates at 1, 2, and 3 weeks ahead. Values \textgreater1 in the first 2 columns indicate more error with counts as first published. A, admissions-only model; WR, wastewater model with data as published by the forecast date.
+
+\clearpage
+%%LEGENDS-START
+\noindent Figure 1. Error ratio of the wastewater model against the admissions-only model for forecasts of COVID-19 hospital admissions 1–3 weeks ahead, 45 states, United States, October 2023–May 2026. Blue shows the model with wastewater results as published (real time) and orange the model with every sample available on the day it was collected (oracle). Points are estimates and bars are 90\% CIs. Values \textless1 indicate that wastewater reduced forecast error.
+
+\noindent Figure 2. Error ratio of the wastewater models against the admissions-only model by epidemic phase of the target week, 45 states, United States, October 2023–May 2026. A week was rising or falling when admissions changed by \textgreater10\% in that week and the week before, and flat otherwise. Blue shows real time and orange the oracle. Bars are 90\% CIs.
+
+\noindent Figure 3. Error ratio of the real-time wastewater model against the admissions-only model with normal reporting (blue) and with the latest 4 weeks of admissions withheld (green), 45 states, United States, October 2023–May 2026. Bars are 90\% CIs.
+
+\noindent Figure 4. Error ratio of the real-time wastewater model against the admissions-only model as wastewater sampling sites are removed in 4 orders, 38 states, United States, October 2023–May 2026. Blue shows random removal, with bars spanning the 10 random replicates, orange smallest population served first, green lowest share of detectable samples first, and purple least useful first. The horizontal axis is not to scale below 25\% of sites kept.
+
+\noindent Figure 5. Error ratio of the real-time wastewater model against the admissions-only model under random site removal, by epidemic phase of the target week, 38 states, United States, October 2023–May 2026. Orange shows rising weeks, gray flat weeks, and blue falling weeks.
+
+\noindent Figure 6. Error ratio of the real-time wastewater model against the admissions-only model 2 weeks ahead, by state, with all sites (blue), half the sites removed at random (orange), and no sites (gray crosses, registered coding), 38 states, United States, October 2023–May 2026. Gray lines join each state's estimates with all sites and with half the sites. Values \textless1 indicate that wastewater reduced forecast error in that state.
+
+\noindent Figure 7. Effect of fitting forecasts on hospital counts as first published rather than final counts, 45 states, United States, December 2024–May 2026. A) Error with counts as first published relative to final counts for the admissions-only model (dark gray) and the real-time wastewater model (blue). B) Error ratio of the real-time wastewater model against the admissions-only model when both are fitted on counts as first published (orange) and on final counts (dark gray). Bars are 90\% CIs.
+%%LEGENDS-END
+
+%%REVIEW-FIGS-START
+\clearpage
+\begin{center}
+\includegraphics[width=6.5in]{figures_eid/24_main_relative_wis.png}\par Figure 1\par\bigskip
+\includegraphics[width=6.5in]{figures_eid/25_relative_wis_by_phase.png}\par Figure 2
+\clearpage
+\includegraphics[width=6.5in]{figures_eid/26_blackout_relative_wis.png}\par Figure 3\par\bigskip
+\includegraphics[width=6.5in]{figures_eid/29_siteloss_curves.png}\par Figure 4
+\clearpage
+\includegraphics[width=6.5in]{figures_eid/30_siteloss_by_phase.png}\par Figure 5\par\bigskip
+\clearpage
+\includegraphics[height=7.5in]{figures_eid/31_siteloss_by_state.png}\par Figure 6
+\clearpage
+\includegraphics[width=5in]{figures_eid/32_vintage_check_A.png}\par Figure 7A\par\bigskip
+\includegraphics[width=5in]{figures_eid/32_vintage_check_B.png}\par Figure 7B
+\end{center}
+%%REVIEW-FIGS-END
+
+\end{document}

@@ -1,0 +1,22 @@
+section,label,value
+"Wastewater, October 2022-May 2026",Samples used,"357,709"
+"Wastewater, October 2022-May 2026",Sites,"1,562"
+"Wastewater, October 2022-May 2026",Site-method series,"3,170"
+"Wastewater, October 2022-May 2026","Sites per state over the period, median (range)",24 (5-172)
+"Wastewater, October 2022-May 2026","Sites reporting per state-week, median (IQR)",16 (8-33)
+"Wastewater, October 2022-May 2026","Samples at or below the LOD, overall, %",17.7
+"Wastewater, October 2022-May 2026","Samples at or below the LOD, 2022, %",3.3
+"Wastewater, October 2022-May 2026","Samples at or below the LOD, 2023, %",11.7
+"Wastewater, October 2022-May 2026","Samples at or below the LOD, 2024, %",17.4
+"Wastewater, October 2022-May 2026","Samples at or below the LOD, 2025, %",21.9
+"Wastewater, October 2022-May 2026","Samples at or below the LOD, 2026, %",35.5
+"Wastewater, October 2022-May 2026","Population covered in a typical week, median state, % (range)",37 (0.7-80)
+"Wastewater, October 2022-May 2026","States with coverage <25%, no.",14
+"Wastewater, October 2022-May 2026","Days from collection to publication, median",12
+"Wastewater, October 2022-May 2026","Days from collection to publication, contract laboratories, median",9
+"Wastewater, October 2022-May 2026","Days from collection to publication, state laboratories, median",14
+"Hospital admissions, October 7, 2023-May 30, 2026",Weeks,113
+"Hospital admissions, October 7, 2023-May 30, 2026",Total admissions,"1,071,883"
+"Hospital admissions, October 7, 2023-May 30, 2026","Weekly admissions across the 45 states, median (range)","7,472 (983-35,746)"
+Forecast evaluation,"Scored forecast dates, 1, 2, and 3 weeks ahead","109, 107, 105"
+Forecast evaluation,States in site-loss experiments,38

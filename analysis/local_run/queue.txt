@@ -1,0 +1,466 @@
+# stage 1 refits of flagged fits (M2 follow-up), 31 Oct 2026
+10_stage1_rolling.R AK realtime flagged 1000 1000 0.99
+10_stage1_rolling.R AL realtime flagged 1000 1000 0.99
+10_stage1_rolling.R AR realtime flagged 1000 1000 0.99
+10_stage1_rolling.R AZ realtime flagged 1000 1000 0.99
+10_stage1_rolling.R CA realtime flagged 1000 1000 0.99
+10_stage1_rolling.R CO realtime flagged 1000 1000 0.99
+10_stage1_rolling.R CT realtime flagged 1000 1000 0.99
+10_stage1_rolling.R DE realtime flagged 1000 1000 0.99
+10_stage1_rolling.R FL realtime flagged 1000 1000 0.99
+10_stage1_rolling.R GA realtime flagged 1000 1000 0.99
+10_stage1_rolling.R HI realtime flagged 1000 1000 0.99
+10_stage1_rolling.R IA realtime flagged 1000 1000 0.99
+10_stage1_rolling.R ID realtime flagged 1000 1000 0.99
+10_stage1_rolling.R IL realtime flagged 1000 1000 0.99
+10_stage1_rolling.R IN realtime flagged 1000 1000 0.99
+10_stage1_rolling.R KS realtime flagged 1000 1000 0.99
+10_stage1_rolling.R MA realtime flagged 1000 1000 0.99
+10_stage1_rolling.R MD realtime flagged 1000 1000 0.99
+10_stage1_rolling.R ME realtime flagged 1000 1000 0.99
+10_stage1_rolling.R MI realtime flagged 1000 1000 0.99
+10_stage1_rolling.R MN realtime flagged 1000 1000 0.99
+10_stage1_rolling.R MO realtime flagged 1000 1000 0.99
+10_stage1_rolling.R MT realtime flagged 1000 1000 0.99
+10_stage1_rolling.R NC realtime flagged 1000 1000 0.99
+10_stage1_rolling.R NE realtime flagged 1000 1000 0.99
+10_stage1_rolling.R NH realtime flagged 1000 1000 0.99
+10_stage1_rolling.R NJ realtime flagged 1000 1000 0.99
+10_stage1_rolling.R NM realtime flagged 1000 1000 0.99
+10_stage1_rolling.R NV realtime flagged 1000 1000 0.99
+10_stage1_rolling.R NY realtime flagged 1000 1000 0.99
+10_stage1_rolling.R OH realtime flagged 1000 1000 0.99
+10_stage1_rolling.R OR realtime flagged 1000 1000 0.99
+10_stage1_rolling.R PA realtime flagged 1000 1000 0.99
+10_stage1_rolling.R RI realtime flagged 1000 1000 0.99
+10_stage1_rolling.R SC realtime flagged 1000 1000 0.99
+10_stage1_rolling.R SD realtime flagged 1000 1000 0.99
+10_stage1_rolling.R TN realtime flagged 1000 1000 0.99
+10_stage1_rolling.R TX realtime flagged 1000 1000 0.99
+10_stage1_rolling.R UT realtime flagged 1000 1000 0.99
+10_stage1_rolling.R VA realtime flagged 1000 1000 0.99
+10_stage1_rolling.R VT realtime flagged 1000 1000 0.99
+10_stage1_rolling.R WA realtime flagged 1000 1000 0.99
+10_stage1_rolling.R WI realtime flagged 1000 1000 0.99
+10_stage1_rolling.R WV realtime flagged 1000 1000 0.99
+10_stage1_rolling.R WY realtime flagged 1000 1000 0.99
+10_stage1_rolling.R AK oracle flagged 1000 1000 0.99
+10_stage1_rolling.R AL oracle flagged 1000 1000 0.99
+10_stage1_rolling.R AR oracle flagged 1000 1000 0.99
+10_stage1_rolling.R AZ oracle flagged 1000 1000 0.99
+10_stage1_rolling.R CA oracle flagged 1000 1000 0.99
+10_stage1_rolling.R CO oracle flagged 1000 1000 0.99
+10_stage1_rolling.R CT oracle flagged 1000 1000 0.99
+10_stage1_rolling.R DE oracle flagged 1000 1000 0.99
+10_stage1_rolling.R FL oracle flagged 1000 1000 0.99
+10_stage1_rolling.R GA oracle flagged 1000 1000 0.99
+10_stage1_rolling.R HI oracle flagged 1000 1000 0.99
+10_stage1_rolling.R IA oracle flagged 1000 1000 0.99
+10_stage1_rolling.R ID oracle flagged 1000 1000 0.99
+10_stage1_rolling.R IL oracle flagged 1000 1000 0.99
+10_stage1_rolling.R IN oracle flagged 1000 1000 0.99
+10_stage1_rolling.R KS oracle flagged 1000 1000 0.99
+10_stage1_rolling.R MA oracle flagged 1000 1000 0.99
+10_stage1_rolling.R MD oracle flagged 1000 1000 0.99
+10_stage1_rolling.R ME oracle flagged 1000 1000 0.99
+10_stage1_rolling.R MI oracle flagged 1000 1000 0.99
+10_stage1_rolling.R MN oracle flagged 1000 1000 0.99
+10_stage1_rolling.R MO oracle flagged 1000 1000 0.99
+10_stage1_rolling.R MT oracle flagged 1000 1000 0.99
+10_stage1_rolling.R NC oracle flagged 1000 1000 0.99
+10_stage1_rolling.R NE oracle flagged 1000 1000 0.99
+10_stage1_rolling.R NH oracle flagged 1000 1000 0.99
+10_stage1_rolling.R NJ oracle flagged 1000 1000 0.99
+10_stage1_rolling.R NM oracle flagged 1000 1000 0.99
+10_stage1_rolling.R NV oracle flagged 1000 1000 0.99
+10_stage1_rolling.R NY oracle flagged 1000 1000 0.99
+10_stage1_rolling.R OH oracle flagged 1000 1000 0.99
+10_stage1_rolling.R OR oracle flagged 1000 1000 0.99
+10_stage1_rolling.R PA oracle flagged 1000 1000 0.99
+10_stage1_rolling.R RI oracle flagged 1000 1000 0.99
+10_stage1_rolling.R SC oracle flagged 1000 1000 0.99
+10_stage1_rolling.R SD oracle flagged 1000 1000 0.99
+10_stage1_rolling.R TN oracle flagged 1000 1000 0.99
+10_stage1_rolling.R TX oracle flagged 1000 1000 0.99
+10_stage1_rolling.R UT oracle flagged 1000 1000 0.99
+10_stage1_rolling.R VA oracle flagged 1000 1000 0.99
+10_stage1_rolling.R VT oracle flagged 1000 1000 0.99
+10_stage1_rolling.R WA oracle flagged 1000 1000 0.99
+10_stage1_rolling.R WI oracle flagged 1000 1000 0.99
+10_stage1_rolling.R WV oracle flagged 1000 1000 0.99
+10_stage1_rolling.R WY oracle flagged 1000 1000 0.99
+# stage 1 earlier forecast dates (Dec 2022 to Sept 2023) for stage 2 training, S2-D1
+10_stage1_rolling.R AK realtime all
+10_stage1_rolling.R AL realtime all
+10_stage1_rolling.R AR realtime all
+10_stage1_rolling.R AZ realtime all
+10_stage1_rolling.R CA realtime all
+10_stage1_rolling.R CO realtime all
+10_stage1_rolling.R CT realtime all
+10_stage1_rolling.R DE realtime all
+10_stage1_rolling.R FL realtime all
+10_stage1_rolling.R GA realtime all
+10_stage1_rolling.R HI realtime all
+10_stage1_rolling.R IA realtime all
+10_stage1_rolling.R ID realtime all
+10_stage1_rolling.R IL realtime all
+10_stage1_rolling.R IN realtime all
+10_stage1_rolling.R KS realtime all
+10_stage1_rolling.R MA realtime all
+10_stage1_rolling.R MD realtime all
+10_stage1_rolling.R ME realtime all
+10_stage1_rolling.R MI realtime all
+10_stage1_rolling.R MN realtime all
+10_stage1_rolling.R MO realtime all
+10_stage1_rolling.R MT realtime all
+10_stage1_rolling.R NC realtime all
+10_stage1_rolling.R NE realtime all
+10_stage1_rolling.R NH realtime all
+10_stage1_rolling.R NJ realtime all
+10_stage1_rolling.R NM realtime all
+10_stage1_rolling.R NV realtime all
+10_stage1_rolling.R NY realtime all
+10_stage1_rolling.R OH realtime all
+10_stage1_rolling.R OR realtime all
+10_stage1_rolling.R PA realtime all
+10_stage1_rolling.R RI realtime all
+10_stage1_rolling.R SC realtime all
+10_stage1_rolling.R SD realtime all
+10_stage1_rolling.R TN realtime all
+10_stage1_rolling.R TX realtime all
+10_stage1_rolling.R UT realtime all
+10_stage1_rolling.R VA realtime all
+10_stage1_rolling.R VT realtime all
+10_stage1_rolling.R WA realtime all
+10_stage1_rolling.R WI realtime all
+10_stage1_rolling.R WV realtime all
+10_stage1_rolling.R WY realtime all
+10_stage1_rolling.R AK oracle all
+10_stage1_rolling.R AL oracle all
+10_stage1_rolling.R AR oracle all
+10_stage1_rolling.R AZ oracle all
+10_stage1_rolling.R CA oracle all
+10_stage1_rolling.R CO oracle all
+10_stage1_rolling.R CT oracle all
+10_stage1_rolling.R DE oracle all
+10_stage1_rolling.R FL oracle all
+10_stage1_rolling.R GA oracle all
+10_stage1_rolling.R HI oracle all
+10_stage1_rolling.R IA oracle all
+10_stage1_rolling.R ID oracle all
+10_stage1_rolling.R IL oracle all
+10_stage1_rolling.R IN oracle all
+10_stage1_rolling.R KS oracle all
+10_stage1_rolling.R MA oracle all
+10_stage1_rolling.R MD oracle all
+10_stage1_rolling.R ME oracle all
+10_stage1_rolling.R MI oracle all
+10_stage1_rolling.R MN oracle all
+10_stage1_rolling.R MO oracle all
+10_stage1_rolling.R MT oracle all
+10_stage1_rolling.R NC oracle all
+10_stage1_rolling.R NE oracle all
+10_stage1_rolling.R NH oracle all
+10_stage1_rolling.R NJ oracle all
+10_stage1_rolling.R NM oracle all
+10_stage1_rolling.R NV oracle all
+10_stage1_rolling.R NY oracle all
+10_stage1_rolling.R OH oracle all
+10_stage1_rolling.R OR oracle all
+10_stage1_rolling.R PA oracle all
+10_stage1_rolling.R RI oracle all
+10_stage1_rolling.R SC oracle all
+10_stage1_rolling.R SD oracle all
+10_stage1_rolling.R TN oracle all
+10_stage1_rolling.R TX oracle all
+10_stage1_rolling.R UT oracle all
+10_stage1_rolling.R VA oracle all
+10_stage1_rolling.R VT oracle all
+10_stage1_rolling.R WA oracle all
+10_stage1_rolling.R WI oracle all
+10_stage1_rolling.R WV oracle all
+10_stage1_rolling.R WY oracle all
+BARRIER
+# stage 1 refit pass 2: flagged fits among the earlier dates
+10_stage1_rolling.R AK realtime flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R AL realtime flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R AR realtime flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R AZ realtime flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R CA realtime flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R CO realtime flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R CT realtime flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R DE realtime flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R FL realtime flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R GA realtime flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R HI realtime flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R IA realtime flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R ID realtime flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R IL realtime flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R IN realtime flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R KS realtime flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R MA realtime flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R MD realtime flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R ME realtime flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R MI realtime flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R MN realtime flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R MO realtime flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R MT realtime flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R NC realtime flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R NE realtime flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R NH realtime flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R NJ realtime flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R NM realtime flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R NV realtime flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R NY realtime flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R OH realtime flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R OR realtime flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R PA realtime flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R RI realtime flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R SC realtime flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R SD realtime flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R TN realtime flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R TX realtime flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R UT realtime flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R VA realtime flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R VT realtime flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R WA realtime flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R WI realtime flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R WV realtime flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R WY realtime flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R AK oracle flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R AL oracle flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R AR oracle flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R AZ oracle flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R CA oracle flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R CO oracle flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R CT oracle flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R DE oracle flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R FL oracle flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R GA oracle flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R HI oracle flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R IA oracle flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R ID oracle flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R IL oracle flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R IN oracle flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R KS oracle flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R MA oracle flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R MD oracle flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R ME oracle flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R MI oracle flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R MN oracle flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R MO oracle flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R MT oracle flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R NC oracle flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R NE oracle flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R NH oracle flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R NJ oracle flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R NM oracle flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R NV oracle flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R NY oracle flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R OH oracle flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R OR oracle flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R PA oracle flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R RI oracle flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R SC oracle flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R SD oracle flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R TN oracle flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R TX oracle flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R UT oracle flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R VA oracle flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R VT oracle flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R WA oracle flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R WI oracle flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R WV oracle flagged 1000 1000 0.99 pass2
+10_stage1_rolling.R WY oracle flagged 1000 1000 0.99 pass2
+BARRIER
+12_stage2_features.R
+BARRIER
+# stage 2 (M3): slow wastewater models first
+13_stage2_rolling.R WR 0 1
+13_stage2_rolling.R WO 0 1
+13_stage2_rolling.R WR 4 1
+13_stage2_rolling.R WR 0 2
+13_stage2_rolling.R WO 0 2
+13_stage2_rolling.R WR 4 2
+13_stage2_rolling.R WR 0 3
+13_stage2_rolling.R WO 0 3
+13_stage2_rolling.R WR 4 3
+BARRIER
+# M5 site loss, stage 1 (light): reference, ordered schemes, random replicates 1 to 5, then 6 to 10
+15_siteloss_stage1.R F0 0 1
+15_siteloss_stage1.R C1 0.25 1
+15_siteloss_stage1.R C1 0.5 1
+15_siteloss_stage1.R C1 0.75 1
+15_siteloss_stage1.R C1 0.9 1
+15_siteloss_stage1.R C2 0.25 1
+15_siteloss_stage1.R C2 0.5 1
+15_siteloss_stage1.R C2 0.75 1
+15_siteloss_stage1.R C2 0.9 1
+15_siteloss_stage1.R E 0.25 1
+15_siteloss_stage1.R E 0.5 1
+15_siteloss_stage1.R E 0.75 1
+15_siteloss_stage1.R E 0.9 1
+15_siteloss_stage1.R B 0.25 1
+15_siteloss_stage1.R B 0.5 1
+15_siteloss_stage1.R B 0.75 1
+15_siteloss_stage1.R B 0.9 1
+15_siteloss_stage1.R B 0.25 2
+15_siteloss_stage1.R B 0.5 2
+15_siteloss_stage1.R B 0.75 2
+15_siteloss_stage1.R B 0.9 2
+15_siteloss_stage1.R B 0.25 3
+15_siteloss_stage1.R B 0.5 3
+15_siteloss_stage1.R B 0.75 3
+15_siteloss_stage1.R B 0.9 3
+15_siteloss_stage1.R B 0.25 4
+15_siteloss_stage1.R B 0.5 4
+15_siteloss_stage1.R B 0.75 4
+15_siteloss_stage1.R B 0.9 4
+15_siteloss_stage1.R B 0.25 5
+15_siteloss_stage1.R B 0.5 5
+15_siteloss_stage1.R B 0.75 5
+15_siteloss_stage1.R B 0.9 5
+15_siteloss_stage1.R B 0.25 6
+15_siteloss_stage1.R B 0.5 6
+15_siteloss_stage1.R B 0.75 6
+15_siteloss_stage1.R B 0.9 6
+15_siteloss_stage1.R B 0.25 7
+15_siteloss_stage1.R B 0.5 7
+15_siteloss_stage1.R B 0.75 7
+15_siteloss_stage1.R B 0.9 7
+15_siteloss_stage1.R B 0.25 8
+15_siteloss_stage1.R B 0.5 8
+15_siteloss_stage1.R B 0.75 8
+15_siteloss_stage1.R B 0.9 8
+15_siteloss_stage1.R B 0.25 9
+15_siteloss_stage1.R B 0.5 9
+15_siteloss_stage1.R B 0.75 9
+15_siteloss_stage1.R B 0.9 9
+15_siteloss_stage1.R B 0.25 10
+15_siteloss_stage1.R B 0.5 10
+15_siteloss_stage1.R B 0.75 10
+15_siteloss_stage1.R B 0.9 10
+# A jobs moved here 1 Nov 2026: fitted on a second machine and copied back, so these lines finish at once (fallback: run here)
+13_stage2_rolling.R A 0 1
+13_stage2_rolling.R A 4 1
+13_stage2_rolling.R A 0 2
+13_stage2_rolling.R A 4 2
+13_stage2_rolling.R A 0 3
+13_stage2_rolling.R A 4 3
+# 2 Nov 2026: refit fits that lost a Stan output CSV on the Tulane PC (script 15 drops technical errors on resume)
+15_siteloss_stage1.R E 0.25 1 cleanup
+15_siteloss_stage1.R E 0.5 1 cleanup
+15_siteloss_stage1.R E 0.75 1 cleanup
+15_siteloss_stage1.R E 0.9 1 cleanup
+15_siteloss_stage1.R B 0.25 1 cleanup
+15_siteloss_stage1.R B 0.5 1 cleanup
+15_siteloss_stage1.R B 0.75 1 cleanup
+15_siteloss_stage1.R B 0.9 1 cleanup
+15_siteloss_stage1.R B 0.25 2 cleanup
+15_siteloss_stage1.R B 0.5 2 cleanup
+15_siteloss_stage1.R B 0.75 2 cleanup
+15_siteloss_stage1.R B 0.9 2 cleanup
+15_siteloss_stage1.R B 0.25 3 cleanup
+15_siteloss_stage1.R B 0.5 3 cleanup
+15_siteloss_stage1.R B 0.75 3 cleanup
+15_siteloss_stage1.R B 0.9 3 cleanup
+15_siteloss_stage1.R B 0.25 4 cleanup
+15_siteloss_stage1.R B 0.5 4 cleanup
+15_siteloss_stage1.R B 0.75 4 cleanup
+15_siteloss_stage1.R B 0.9 4 cleanup
+15_siteloss_stage1.R B 0.25 5 cleanup
+15_siteloss_stage1.R B 0.5 5 cleanup
+15_siteloss_stage1.R B 0.75 5 cleanup
+15_siteloss_stage1.R B 0.9 5 cleanup
+15_siteloss_stage1.R B 0.25 6 cleanup
+15_siteloss_stage1.R B 0.5 6 cleanup
+15_siteloss_stage1.R B 0.75 6 cleanup
+15_siteloss_stage1.R B 0.9 6 cleanup
+15_siteloss_stage1.R B 0.25 7 cleanup
+15_siteloss_stage1.R B 0.5 7 cleanup
+15_siteloss_stage1.R B 0.75 7 cleanup
+15_siteloss_stage1.R B 0.9 7 cleanup
+15_siteloss_stage1.R B 0.25 8 cleanup
+15_siteloss_stage1.R B 0.5 8 cleanup
+15_siteloss_stage1.R B 0.75 8 cleanup
+15_siteloss_stage1.R B 0.9 8 cleanup
+15_siteloss_stage1.R B 0.25 9 cleanup
+15_siteloss_stage1.R B 0.5 9 cleanup
+15_siteloss_stage1.R B 0.75 9 cleanup
+15_siteloss_stage1.R B 0.9 9 cleanup
+15_siteloss_stage1.R B 0.25 10 cleanup
+15_siteloss_stage1.R B 0.5 10 cleanup
+15_siteloss_stage1.R B 0.75 10 cleanup
+15_siteloss_stage1.R B 0.9 10 cleanup
+BARRIER
+# M5 site loss, forecasts and scores
+16_siteloss_forecast.R D
+16_siteloss_forecast.R F0_f0_r1
+16_siteloss_forecast.R C1_f0.25_r1
+16_siteloss_forecast.R C1_f0.5_r1
+16_siteloss_forecast.R C1_f0.75_r1
+16_siteloss_forecast.R C1_f0.9_r1
+16_siteloss_forecast.R C2_f0.25_r1
+16_siteloss_forecast.R C2_f0.5_r1
+16_siteloss_forecast.R C2_f0.75_r1
+16_siteloss_forecast.R C2_f0.9_r1
+16_siteloss_forecast.R E_f0.25_r1
+16_siteloss_forecast.R E_f0.5_r1
+16_siteloss_forecast.R E_f0.75_r1
+16_siteloss_forecast.R E_f0.9_r1
+16_siteloss_forecast.R B_f0.25_r1
+16_siteloss_forecast.R B_f0.5_r1
+16_siteloss_forecast.R B_f0.75_r1
+16_siteloss_forecast.R B_f0.9_r1
+16_siteloss_forecast.R B_f0.25_r2
+16_siteloss_forecast.R B_f0.5_r2
+16_siteloss_forecast.R B_f0.75_r2
+16_siteloss_forecast.R B_f0.9_r2
+16_siteloss_forecast.R B_f0.25_r3
+16_siteloss_forecast.R B_f0.5_r3
+16_siteloss_forecast.R B_f0.75_r3
+16_siteloss_forecast.R B_f0.9_r3
+16_siteloss_forecast.R B_f0.25_r4
+16_siteloss_forecast.R B_f0.5_r4
+16_siteloss_forecast.R B_f0.75_r4
+16_siteloss_forecast.R B_f0.9_r4
+16_siteloss_forecast.R B_f0.25_r5
+16_siteloss_forecast.R B_f0.5_r5
+16_siteloss_forecast.R B_f0.75_r5
+16_siteloss_forecast.R B_f0.9_r5
+16_siteloss_forecast.R B_f0.25_r6
+16_siteloss_forecast.R B_f0.5_r6
+16_siteloss_forecast.R B_f0.75_r6
+16_siteloss_forecast.R B_f0.9_r6
+16_siteloss_forecast.R B_f0.25_r7
+16_siteloss_forecast.R B_f0.5_r7
+16_siteloss_forecast.R B_f0.75_r7
+16_siteloss_forecast.R B_f0.9_r7
+16_siteloss_forecast.R B_f0.25_r8
+16_siteloss_forecast.R B_f0.5_r8
+16_siteloss_forecast.R B_f0.75_r8
+16_siteloss_forecast.R B_f0.9_r8
+16_siteloss_forecast.R B_f0.25_r9
+16_siteloss_forecast.R B_f0.5_r9
+16_siteloss_forecast.R B_f0.75_r9
+16_siteloss_forecast.R B_f0.9_r9
+16_siteloss_forecast.R B_f0.25_r10
+16_siteloss_forecast.R B_f0.5_r10
+16_siteloss_forecast.R B_f0.75_r10
+16_siteloss_forecast.R B_f0.9_r10
+# M6 (RQ3, exploratory): stage 2 refitted on admissions as published at the time, 3 Nov 2026
+18_vintage_stage2.R WR 1
+18_vintage_stage2.R WR 2
+18_vintage_stage2.R WR 3
+18_vintage_stage2.R A 1
+18_vintage_stage2.R A 2
+18_vintage_stage2.R A 3
+# calibration rerun (S2-D14), 4 Nov 2026: stage 2 with state-level dispersion, then scoring
+13_stage2_rolling.R WR:v2 0 1
+13_stage2_rolling.R WR:v2 0 2
+13_stage2_rolling.R WR:v2 0 3
+13_stage2_rolling.R A:v2 0 1
+13_stage2_rolling.R A:v2 0 2
+13_stage2_rolling.R A:v2 0 3
+BARRIER
+23_calib_score.R

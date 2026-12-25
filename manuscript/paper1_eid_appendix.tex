@@ -1,0 +1,246 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{newunicodechar}
+\usepackage{mathptmx}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\usepackage[numbers,round,comma,sort&compress]{natbib}
+\usepackage[hidelinks]{hyperref}
+\usepackage{url}
+\newunicodechar{≥}{\ensuremath{\geq}}
+\newunicodechar{≤}{\ensuremath{\leq}}
+\newunicodechar{≈}{\ensuremath{\approx}}
+\newunicodechar{−}{\ensuremath{-}}
+\renewcommand{\citenumfont}[1]{\textit{#1}}
+\renewcommand{\bibnumfmt}[1]{#1.}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\Normal}{\mathcal{N}}
+\newcommand{\HalfNormal}{\mathcal{N}^{+}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\urlstyle{same}
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{\z@}{14pt}{6pt}{\normalfont\large\bfseries}}
+\renewcommand\subsection{\@startsection{subsection}{2}{\z@}{10pt}{4pt}{\normalfont\normalsize\bfseries}}
+\makeatother
+
+\begin{document}
+
+\begin{center}
+{\large\bfseries Appendix}\\[4pt]
+Wastewater Surveillance and Robustness of State-Level COVID-19 Hospital Admission Forecasts to Site Loss, United States, 2022–2026
+\end{center}
+
+\section*{Protocol, Research Questions, and Hypotheses}
+
+The research questions and hypotheses were fixed in a written protocol before any Bayesian forecast was scored. The second and third questions were added after exploratory analysis but before any Bayesian model was fitted. The first question was whether adding wastewater improves forecasts over an admissions-only model, and we expected the improvement to be small on average and concentrated in weeks when admissions were rising or falling. The second was how much of this improvement is lost to the delay between sample collection and publication, and we expected the real-time model to do worse than an oracle that receives every sample on the day it is collected. The third was whether wastewater keeps forecasts useful when hospital reporting fails, and we expected the improvement to be clearly larger when the latest 4 weeks of admissions are missing. The fourth concerned the loss of sampling sites. We expected skill to change little under random site loss until few sites remain, the removal of the smallest or lowest-detection sites first to cost no more than random removal, and the loss of every site in a state to return skill to the admissions-only level. We also expected, as an exploratory hypothesis, larger losses in rising weeks and in states whose sites disagree with each other. The fifth question, also exploratory, was whether evaluation on revised hospital data overstates skill compared with evaluation on data as first published. Departures from the protocol are listed in Appendix Table 1.
+
+\begin{table}[H]
+\small
+\caption*{Appendix Table 1. Departures from the study protocol, forecasting study of COVID-19 hospital admissions, 45 states, United States, 2022–2026}
+\begin{tabular}{p{0.33\textwidth}p{0.6\textwidth}}
+\toprule
+Protocol & What was done \\
+\midrule
+Random forest comparator & Dropped before scoring. The reference forecast is reported instead. \\
+Phases defined as surge onset, peak, decline, and quiet & Rising, flat, and falling, defined from realized admissions before scoring. \\
+Replay of real site exits & Not run. The main real-time analysis already uses the network as it was at each date, and the large contract-driven exit in September 2023 precedes the scored period. \\
+Random removal with 200 replicates, fractions 10\%–75\% & 10 replicates (spread \textless0.01) and fractions 25\%, 50\%, 75\%, and 90\%. \\
+Full stage 1 model in every site-loss scenario & Lighter stage 1 model (52-week window, shorter chains), with the reference scenario computed the same way. \\
+Intervals by bootstrap over dates & Moving-block bootstrap with 6-week blocks, adopted after a review of the finished results. Point estimates were unchanged. \\
+No rule for unusable wastewater input & Fallback to the admissions-only forecast, added after the first site-loss results were seen and reported beside the registered coding. \\
+Single dispersion parameter & State-specific dispersion run as a sensitivity analysis under an adoption rule fixed in advance. Not adopted. \\
+Sensitivity analysis keeping the 2024 gap weeks & Not done. Stated as a limitation. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section*{Data Sources}
+
+All data are public and were downloaded on October 30, 2026. Wastewater data are the Centers for Disease Control and Prevention (CDC) National Wastewater Surveillance System (NWSS) sample-level SARS-CoV-2 concentration data (data.cdc.gov dataset j9g8-acpt, \url{https://data.cdc.gov/d/j9g8-acpt}), from which samples from the WastewaterSCAN program were removed. Hospital data are the National Healthcare Safety Network weekly hospital respiratory data by state (data.cdc.gov dataset ua7e-t2fy, \url{https://data.cdc.gov/d/ua7e-t2fy}). Archived earlier versions of the hospital counts and the first-release dates of wastewater samples came from the Delphi Epidata application programming interface (\url{https://delphi.cmu.edu/epidata/v5/}), and county population estimates came from the US Census Bureau (Vintage 2025). Oklahoma, Kentucky, Louisiana, Mississippi, North Dakota, the District of Columbia, Guam, and the US Virgin Islands lacked ≥1 reporting NWSS site in every week from October 2022 through May 2026 and were excluded.
+
+\section*{Two-Stage Model}
+
+Appendix Figure 1 shows the structure of the model.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[node distance=7mm and 9mm, box/.style={draw, rounded corners, align=center, font=\small, inner sep=5pt, text width=4.3cm}, arr/.style={-{Stealth[length=2.5mm]}, thick}]
+\node[box] (ww) {NWSS sample-level SARS-CoV-2 concentrations, published by the forecast date};
+\node[box, below=of ww] (s1) {\textbf{Stage 1} (per state and forecast date)\\ censored measurements, site-method offsets, noise falling with population served, smooth weekly level};
+\node[box, below=of s1] (feat) {Latest level relative to the past 52 weeks, its uncertainty, and its 2-week change};
+\node[box, right=of ww] (hosp) {NHSN weekly COVID-19 admissions by state (final counts in the main analysis, first-published counts in the sensitivity analysis)};
+\node[box, below=of hosp] (s2) {\textbf{Stage 2} (per horizon)\\ negative binomial model with partially pooled state intercepts and wastewater slopes};
+\node[box, below=of s2] (fc) {Forecast quantiles 1, 2, and 3 weeks ahead, scored against the admissions-only model};
+\draw[arr] (ww) -- (s1);
+\draw[arr] (s1) -- (feat);
+\draw[arr] (feat.east) -- (s2.west);
+\draw[arr] (hosp) -- (s2);
+\draw[arr] (s2) -- (fc);
+\end{tikzpicture}
+\caption*{Appendix Figure 1. Structure of the 2-stage Bayesian model. Arrows show the flow of data and model outputs. NHSN, National Healthcare Safety Network; NWSS, National Wastewater Surveillance System.}
+\end{figure}
+
+\subsection*{Stage 1}
+
+The log concentration $y_i$ of sample $i$, fitted separately for each state and forecast date, taken in week $w$ of a 104-week window ending at the forecast date and belonging to site-method series $k$ (a combination of site and laboratory method), is modeled as
+\[
+  y_i \sim \Normal\!\left(\mu_{w} + \eta_{k},\ \sigma_i^2\right),
+  \qquad \log\sigma_i = a_0 + a_1 \log\!\left(n_i/10^5\right),
+\]
+where $\mu_w$ is the state's weekly wastewater level, $\eta_k$ is an offset for differences between sites and laboratory methods, and $n_i$ is the population served by the site. Samples reported as not detected or at or below the limit of detection (LOD) contribute $\Pr\{Y_i \le \log \mathrm{LOD}_i\} = \Phi\big((\log\mathrm{LOD}_i - \mu_{w} - \eta_{k})/\sigma_i\big)$. The level follows a second-order random walk,
+\[
+  \mu_1 \sim \Normal(\bar y, 5^2),\quad \mu_2-\mu_1 \sim \Normal(0,1),\quad
+  \mu_w - 2\mu_{w-1} + \mu_{w-2} \sim \Normal(0,\tau^2),\ w=3,\dots,104,
+\]
+where $\bar y$ is the mean log concentration in the window. The offsets are $\eta_k = s_\eta z_k$ with $\sum_k z_k = 0$ and $z_k\sim\Normal(0,1)$, which identifies the level. Priors are $\tau\sim\HalfNormal(0,0.3^2)$, $s_\eta\sim\HalfNormal(0,5^2)$, $a_0\sim\Normal(0,1.5^2)$, and $a_1\sim\Normal(0,0.5^2)$. The size-dependent noise follows exploratory analysis, which found that, after removing each site's trend, a typical site serving \textless10,000 persons varied by a factor of ≈2.4 from week to week, compared with ≈1.5 for sites serving \textgreater1 million persons. The quantities passed to stage 2 for state $s$ and forecast week $t$ are
+\[
+  L_{st} = \E[\mu_t] - \tfrac{1}{52}\textstyle\sum_{w=t-51}^{t}\E[\mu_w],\qquad
+  \sigma_{st} = \mathrm{sd}(\mu_t),\qquad
+  C_{st} = \E[\mu_t]-\E[\mu_{t-2}].
+\]
+Because $L$ and $C$ are differences within a single fit, they are less sensitive to sites entering or leaving the window. A state-week had no usable wastewater information when the newest sample was \textgreater21 days old or $\sigma_{st}>1.5$. Nearly half of these state-weeks were in Tennessee, which has no NWSS samples outside WastewaterSCAN from September 2024 to July 2026, and their stage 2 inputs were set to $L=0$, $C=0$, and $\sigma=0.001$.
+
+\subsection*{Stage 2}
+
+Admissions $A_{s,t+h}$ in state $s$ in week $t+h$, for a forecast made in week $t$ at horizon $h\in\{1,2,3\}$, follow a negative binomial distribution with mean $m_{s,t,h}$ and variance $m+m^2/\phi$, where
+\[
+\begin{aligned}
+  \log m_{s,t,h} ={}& x_{s,t-b} + \alpha_0 + \sigma_\alpha z_s + \beta_1 \Delta_{1,st} + \beta_2 \Delta_{2,st}\\
+   &+ (\gamma_1 + \sigma_1 u_s)\,\tilde L_{st} + (\gamma_2 + \sigma_2 v_s)\,C_{st},
+   \qquad \tilde L_{st}\sim\Normal(L_{st},\sigma_{st}^2).
+\end{aligned}
+\]
+Here $x_{s,t}=\log(1+A_{s,t})$, $\Delta_{1,st}$ and $\Delta_{2,st}$ are the 2 latest weekly changes in $x$, and $b$ is the number of most recent weeks of admissions that are unavailable, with $b=0$ under normal reporting and $b=4$ in the blackout scenario. The latent $\tilde L_{st}$ carries the stage 1 uncertainty into stage 2. The posterior SD of $C$ is not stored by stage 1, so $C$ enters as observed. The admissions-only model (A) drops the second line and is otherwise identical. Priors are $\alpha_0,\beta_1,\beta_2,\gamma_1,\gamma_2\sim\Normal(0,1)$, $\sigma_\alpha,\sigma_1,\sigma_2\sim\HalfNormal(0,0.5^2)$, $z_s,u_s,v_s\sim\Normal(0,1)$, and $\phi^{-1/2}\sim\HalfNormal(0,1)$. The training rows at forecast date $t$ were all state-weeks from December 3, 2022, whose target week had been observed by the forecast date ($t'+h \le t-b$) and whose inputs and target fell outside the 2024 reporting gap. The forecast quantiles are the 1\%, 2.5\%, 5\%, 10\%, 15\%, \dots, 90\%, 95\%, 97.5\%, and 99\% levels.
+
+\subsection*{Publication Delays and Reference Forecast}
+
+Each forecast is dated by the Saturday $t$ that ends the latest admission week, and the real-time setting used only wastewater samples published by $t+4$ days. Publication delays were drawn once per sample from the empirical distribution observed in the Delphi archive during February–September 2026, separately for state laboratories (median ≈14 days) and CDC contract laboratories (median ≈9 days), and the same draws were used at every forecast date, so each forecast saw a consistent history. Samples analyzed by Biobot before 2024 used the contract-laboratory distribution. The reference forecast P is the latest observed log admissions plus the symmetrized empirical distribution of past changes over the same span (horizon plus blackout weeks), pooled across all states in the panel.
+
+\section*{Evaluation}
+
+The weighted interval score (WIS) of a forecast $F$ with median $q_{0.5}$ and $K=11$ central prediction intervals $[l_k,u_k]$ at levels $1-\alpha_k$ is \citep{bracher2021}
+\[
+  \mathrm{WIS}(F,y)=\frac{1}{K+1/2}\Big(\tfrac12|y-q_{0.5}|+\sum_{k=1}^{K}\frac{\alpha_k}{2}\,\mathrm{IS}_{\alpha_k}(y)\Big),
+\]
+\[
+  \mathrm{IS}_{\alpha}(y)=(u-l)+\tfrac{2}{\alpha}(l-y)\,\mathbb{1}\{y<l\}+\tfrac{2}{\alpha}(y-u)\,\mathbb{1}\{y>u\},
+\]
+with the $\log(1+y)$ transformation applied to both quantiles and outcomes. The error ratio of model $M$ is $\theta_M = \sum_{r}\mathrm{WIS}_M(r)/\sum_{r}\mathrm{WIS}_A(r)$ over the state, forecast date, and horizon combinations $r$ scored for both models, and the share of the oracle gain lost to publication delay is $(\theta_{WR}-\theta_{WO})/(1-\theta_{WO})$. The moving-block bootstrap resampled blocks of 6 consecutive forecast dates, with all states of a date kept together \citep{kunsch1989}. Block lengths of 1, 4, 6, 8, and 12 weeks were compared, and intervals widened up to ≈4 weeks and were stable after that. Analyses fitted only every second week used blocks of 3 dates.
+
+Population coverage was grouped as \textless25\%, 25\%–50\%, and \textgreater50\%. Agreement within a state was the median correlation of each site's series with the rest of its state, grouped in tertiles. Epidemic phase was defined from realized admissions, so it describes when the gain occurs rather than something known at the forecast date. Probability integral transform values were computed by interpolating the forecast distribution linearly between quantiles. The Brier score used the 90th percentile of weekly admissions per 100,000 persons in the training weeks ending December 3, 2022, through September 30, 2023 (10.4 per 100,000), as the primary threshold and the 75th percentile (7.3 per 100,000) as the secondary threshold, with forecast probabilities clamped to 0.01 and 0.99. Appendix Table 2 gives the secondary scores.
+
+\begin{table}[H]
+\small
+\caption*{Appendix Table 2. Secondary scores, ratio of the real-time wastewater model to the admissions-only model on the same rows, 45 states, United States, October 2023–May 2026*}
+\begin{tabular}{p{0.31\textwidth}p{0.19\textwidth}p{0.19\textwidth}p{0.19\textwidth}}
+\toprule
+Score & 1 week ahead (90\% CI) & 2 weeks ahead (90\% CI) & 3 weeks ahead (90\% CI) \\
+\midrule
+Absolute error, normal reporting & 0.960 (0.931–0.988) & 0.940 (0.899–0.968) & 0.921 (0.868–0.957) \\
+Absolute error, 4-week blackout & 0.798 (0.713–0.877) & 0.798 (0.718–0.884) & 0.801 (0.708–0.888) \\
+Brier, primary threshold, normal & 1.012 (0.948–1.057) & 0.982 (0.890–1.034) & 0.944 (0.822–1.045) \\
+Brier, primary threshold, blackout & 0.913 (0.851–1.025) & 0.918 (0.808–1.024) & 0.895 (0.749–1.024) \\
+Brier, secondary threshold, normal & 1.022 (1.004–1.048) & 1.002 (0.946–1.046) & 0.974 (0.885–1.042) \\
+Brier, secondary threshold, blackout & 0.892 (0.823–0.959) & 0.874 (0.799–0.942) & 0.859 (0.759–0.941) \\
+\bottomrule
+\end{tabular}
+
+\footnotesize *Values \textless1 indicate that wastewater improved the score. CIs are from the moving-block bootstrap.
+\end{table}
+
+\section*{Site-Loss Experiments}
+
+Random removal used a fixed random order of sites per state, so the same sites stayed removed over time. The order by share of detectable samples used only data up to the forecast date. The least-useful-first order followed a greedy selection that adds sites one at a time to best match log admissions over the fit window (G. Kaur et al., unpub. data, \url{https://doi.org/10.64898/2026.07.20.26358167}) and removed the last added first, with sites having \textless8 weeks of data removed before all others. The lighter stage 1 used a 52-week window and 4 chains of 300 warm-up and 300 sampling draws with target acceptance 0.95. Scenarios were scored on 54 forecast dates at 1 and 2 weeks ahead and 52 at 3 weeks, and ordered removals were compared with random removal through paired differences bootstrapped within dates (Appendix Table 3). The ratios with 90\% of sites removed at random changed by ≤0.002 under the fallback rule, because only ≈9\% of those rows had no usable input.
+
+\begin{table}[H]
+\small
+\caption*{Appendix Table 3. Difference in error ratio between each ordered removal and random removal at the same fraction of sites removed, 38 states, United States, October 2023–May 2026*}
+\begin{tabular}{p{0.25\textwidth}p{0.09\textwidth}p{0.17\textwidth}p{0.17\textwidth}p{0.17\textwidth}}
+\toprule
+Removal order & Removed, \% & 1 week ahead (90\% CI) & 2 weeks ahead (90\% CI) & 3 weeks ahead (90\% CI) \\
+\midrule
+Smallest population served first & 25 & 0.001 (−0.002 to 0.004) & 0.000 (−0.002 to 0.004) & 0.002 (−0.002 to 0.006) \\
+ & 50 & 0.006 (0.002–0.010) & 0.004 (−0.003 to 0.009) & 0.007 (0.000–0.013) \\
+ & 75 & 0.007 (0.001–0.012) & 0.003 (−0.005 to 0.010) & 0.011 (0.002–0.019) \\
+ & 90 & −0.004 (−0.011 to 0.003) & −0.010 (−0.024 to −0.003) & −0.002 (−0.016 to 0.007) \\
+Lowest share of detectable samples first & 25 & −0.001 (−0.005 to 0.002) & −0.005 (−0.009 to −0.001) & −0.003 (−0.007 to 0.002) \\
+ & 50 & −0.003 (−0.009 to 0.001) & −0.010 (−0.016 to −0.004) & −0.002 (−0.010 to 0.005) \\
+ & 75 & −0.002 (−0.009 to 0.004) & −0.004 (−0.015 to 0.008) & 0.003 (−0.011 to 0.018) \\
+ & 90 & −0.002 (−0.007 to 0.004) & −0.002 (−0.012 to 0.009) & 0.004 (−0.011 to 0.021) \\
+Least useful first & 25 & 0.000 (−0.005 to 0.005) & −0.002 (−0.007 to 0.004) & −0.001 (−0.006 to 0.006) \\
+ & 50 & 0.000 (−0.007 to 0.006) & −0.005 (−0.012 to 0.001) & −0.005 (−0.013 to 0.001) \\
+ & 75 & −0.003 (−0.010 to 0.004) & −0.009 (−0.016 to −0.002) & −0.013 (−0.021 to −0.006) \\
+ & 90 & −0.015 (−0.023 to −0.007) & −0.020 (−0.028 to −0.010) & −0.024 (−0.033 to −0.012) \\
+\bottomrule
+\end{tabular}
+
+\footnotesize *Negative values indicate that the ordered removal lost less skill than random removal. Paired 90\% CIs are from the moving-block bootstrap.
+\end{table}
+
+\section*{First-Published Hospital Counts}
+
+A count for week $w$ is known at forecast date $t$ at lag $\ell=(t-w)/7+1$ weeks. We used the archived version at the largest fetched lag not exceeding $\ell$ (lags 1, 2, 3, 4, 6, and 8), and the final count beyond lag 8 or where no version existed. The wastewater inputs were the unchanged real-time inputs.
+
+\section*{Calibration Sensitivity Analysis}
+
+Models A and WR were refitted with a dispersion parameter that varies by state and is partially pooled. A rule fixed before the rerun allowed this version to replace the main model only if it brought 80\% interval coverage closer to 80\% for both models at every horizon without worsening WIS by \textgreater1\%. The rule was not met.
+
+\section*{Computation and Diagnostics}
+
+All code was written in R (version 4.6.1 on Linux and 4.6.2 on Windows), and models were fitted in Stan \citep{carpenter2017} with CmdStan 2.40.0 through cmdstanr 0.9.0. Stage 1 used 4 chains of 500 warm-up and 500 sampling draws (target acceptance 0.95), and fits with any weekly-level potential scale reduction factor ($\hat R$) \textgreater1.05 or with divergent transitions were refitted with 1,000 warm-up and 1,000 sampling draws and target acceptance 0.99. Stage 2 used 4 chains of 500 draws (target acceptance 0.9). An earlier stage 1 without the sum-to-zero constraint did not converge and was replaced before any forecast was produced, and an implementation with integrated nested Laplace approximation (R-INLA) was piloted and set aside because it failed in some states. About 8\% of the first stage 1 fits were flagged, mostly in small states such as Utah, Delaware, Tennessee, Maine, and Arkansas. A level $\hat R$ \textgreater1.05 remained after refitting in 205 real-time and 198 oracle state-weeks (2.5\% of all state-weeks). The 1,581 stage 2 fits had 1 divergent fit and no $\hat R$ \textgreater1.05. The site-loss experiments required 140,980 lighter stage 1 fits, of which 351 were skipped by design because \textless5 samples remained and 12.6\% had a level $\hat R$ \textgreater1.05. The 255 fits on first-published counts had $\hat R$ ≤1.014 and no divergences, and the 642 calibration-sensitivity fits had no divergences and $\hat R$ ≤1.046.
+
+\section*{Appendix Figures}
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.75\textwidth]{figures_eid/13_population_coverage_by_state.png}
+\caption*{Appendix Figure 2. Share of each state's residents served by NWSS wastewater treatment plants reporting in a week, 45 states, United States, October 2022–May 2026. Dots show the median week and lines the range from the lowest to the highest week. Shares are capped at 100\% because sewersheds can overlap. NWSS, National Wastewater Surveillance System.}
+\end{figure}
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.75\textwidth]{figures_eid/15_nwss_reporting_delay.png}
+\caption*{Appendix Figure 3. Cumulative share of wastewater samples published by days since collection, for the CDC contract laboratory (Verily) and for state or territorial laboratories, from the Delphi archive, February–September 2026.}
+\end{figure}
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.75\textwidth]{figures_eid/14_nhsn_revisions.png}
+\caption*{Appendix Figure 4. Difference between first-published and final weekly COVID-19 admission counts, as a percentage of the final count, by weeks since the end of the data week. The line shows the median and the band the 10th to 90th percentiles across state-weeks.}
+\end{figure}
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.75\textwidth]{figures_eid/28_by_state_coverage.png}
+\caption*{Appendix Figure 5. Error ratio of the real-time wastewater model against the admissions-only model 2 weeks ahead, by state, against the percentage of residents covered by wastewater sites. Values \textless1 indicate that wastewater reduced forecast error.}
+\end{figure}
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.85\textwidth]{figures_eid/27_calibration.png}
+\caption*{Appendix Figure 6. Share of outcomes inside the forecast intervals against the nominal level of the intervals, for each model and horizon. Points below the diagonal indicate intervals that are too narrow.}
+\end{figure}
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.85\textwidth]{figures_eid/33_pit_histograms.png}
+\caption*{Appendix Figure 7. Probability integral transform histograms for the admissions-only model, the wastewater model in real time and with oracle data, and the reference forecast. The dashed line marks a calibrated forecast, and higher bars at both ends indicate intervals that are too narrow.}
+\end{figure}
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.85\textwidth]{figures_eid/35_calibration_rerun.png}
+\caption*{Appendix Figure 8. Interval coverage against nominal level with 1 dispersion parameter for all states and with a state-specific dispersion parameter, for the admissions-only and real-time wastewater models. Circles, triangles, and squares show forecasts 1, 2, and 3 weeks ahead.}
+\end{figure}
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.85\textwidth]{figures_eid/34_siteloss_coverage.png}
+\caption*{Appendix Figure 9. Coverage of the 80\% forecast intervals as wastewater sites are removed in 4 orders, 38 states. The dashed line marks 80\%, and the solid line shows the coverage of the admissions-only model.}
+\end{figure}
+
+\renewcommand{\refname}{Appendix References}
+\bibliographystyle{vancouver}
+\bibliography{references}
+
+\end{document}

@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+title: "Wastewater Surveillance and Robustness of State-Level COVID-19 Hospital Admission Forecasts to Site Loss, United States, 2022–2026"
+abstract: "Code, results and manuscript for a study of whether SARS-CoV-2 wastewater data improve weekly forecasts of COVID-19 hospital admissions in 45 US states, how much of the improvement is lost to publication delays and to the loss of sampling sites, and how much wastewater adds when hospital reporting is interrupted."
+type: software
+authors:
+  - family-names: Ansah
+    given-names: Emmanuel
+    affiliation: "Department of Mathematics, Tulane University, New Orleans, Louisiana, USA"
+    email: eansah@tulane.edu
+  - family-names: Frimpong
+    given-names: Emmanuel Kofi
+    affiliation: "Kwame Nkrumah University of Science and Technology, Kumasi, Ghana"
+    orcid: "https://orcid.org/0009-0004-0404-514X"
+repository-code: "https://github.com/emmanuelansah/wastewater-covid-forecast-site-loss"
+license:
+  - MIT
+  - CC-BY-4.0
+version: 1.0.0
+keywords:
+  - COVID-19
+  - SARS-CoV-2
+  - wastewater-based epidemiology
+  - forecasting
+  - hospital admissions
+  - Bayesian modeling
+  - public health surveillance

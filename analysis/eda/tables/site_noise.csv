@@ -1,0 +1,1639 @@
+state,site,key,n_weeks,noise,pop,size
+KS,553,553|2|copies/l wastewater|raw wastewater,230,0.786506228388691,40000,10k to 100k
+KS,554,554|2|copies/l wastewater|raw wastewater,221,0.805499253193821,95000,10k to 100k
+FL,315,315|2|copies/l wastewater|raw wastewater,200,0.266485511002745,463672,100k to 1M
+FL,314,314|2|copies/l wastewater|raw wastewater,200,0.265478462768819,59587,10k to 100k
+FL,312,312|2|copies/l wastewater|raw wastewater,199,0.227851468762538,80000,10k to 100k
+FL,313,313|2|copies/l wastewater|raw wastewater,199,0.26676326338103,277823,100k to 1M
+CA,176,176|1|copies/g dry sludge|primary sludge,193,0.0919710601877129,1500000,over 1M
+CA,175,175|1|copies/g dry sludge|primary sludge,193,0.127164202432193,236000,100k to 1M
+CA,140,140|1|copies/g dry sludge|primary sludge,193,0.0797724279642911,1480000,over 1M
+CA,173,173|1|copies/g dry sludge|primary sludge,193,0.118687156170233,153000,100k to 1M
+CA,147,147|1|copies/g dry sludge|primary sludge,193,0.110265680810991,250000,100k to 1M
+CA,170,170|1|copies/g dry sludge|primary sludge,193,0.132166915718645,199000,100k to 1M
+CA,174,174|1|copies/g dry sludge|raw wastewater,193,0.133379745181397,110338,100k to 1M
+CA,125,125|1|copies/g dry sludge|primary sludge,193,0.204776990031815,91000,10k to 100k
+AL,7,7|1|copies/g dry sludge|post grit removal,192,0.327835932007185,200000,100k to 1M
+AL,6,6|1|copies/g dry sludge|post grit removal,192,0.202844910469025,225000,100k to 1M
+MN,993,993|1|copies/g dry sludge|post grit removal,192,0.165508777337555,70000,10k to 100k
+KS,545,545|1|copies/g dry sludge|post grit removal,192,0.175424815663684,80000,10k to 100k
+KS,552,552|1|copies/g dry sludge|primary sludge,192,0.15666569182523,47000,10k to 100k
+FL,316,316|1|copies/g dry sludge|post grit removal,192,0.209442306851223,90000,10k to 100k
+MT,1147,1147|999|copies/l wastewater|raw wastewater,192,0.272005067321346,37125,10k to 100k
+IL,430,430|1|copies/l wastewater|raw wastewater,192,0.20550433607841,217106,100k to 1M
+IL,413,413|1|copies/l wastewater|raw wastewater,192,0.291312463520535,1134897,over 1M
+IL,419,419|1|copies/l wastewater|raw wastewater,192,0.236814159323091,1263110,over 1M
+IL,423,423|1|copies/l wastewater|raw wastewater,192,0.247894334165364,1127737,over 1M
+IL,417,417|1|copies/l wastewater|raw wastewater,192,0.197990071612125,110394,100k to 1M
+IL,441,441|1|copies/g dry sludge|primary sludge,192,0.142058550451188,63000,10k to 100k
+IL,429,429|1|copies/l wastewater|raw wastewater,192,0.235070711296096,1127736,over 1M
+IL,431,431|1|copies/l wastewater|raw wastewater,192,0.205919812017139,270647,100k to 1M
+WI,2133,2133|2|copies/l wastewater|raw wastewater,192,0.15037520228556,85000,10k to 100k
+WI,2156,2156|2|copies/l wastewater|raw wastewater,192,0.166771140198993,63500,10k to 100k
+WI,2129,2129|2|copies/l wastewater|raw wastewater,192,0.201045112832882,5000,under 10k
+WI,2177,2177|2|copies/l wastewater|raw wastewater,192,0.18159692210912,78300,10k to 100k
+WI,2152,2152|2|copies/l wastewater|raw wastewater,192,0.172794934212273,27000,10k to 100k
+WI,2172,2172|2|copies/l wastewater|raw wastewater,192,0.19922160308326,22000,10k to 100k
+WI,2178,2178|2|copies/l wastewater|raw wastewater,192,0.175390639964865,19300,10k to 100k
+WI,2113,2113|2|copies/l wastewater|raw wastewater,192,0.0907932951922665,391815,100k to 1M
+WI,2146,2146|2|copies/l wastewater|raw wastewater,192,0.164087612325154,72810,10k to 100k
+WI,2140,2140|2|copies/l wastewater|raw wastewater,192,0.239968620229792,3500,under 10k
+WI,2159,2159|2|copies/l wastewater|raw wastewater,192,0.151211573057476,13000,10k to 100k
+WI,2122,2122|2|copies/l wastewater|raw wastewater,192,0.194946900160922,28000,10k to 100k
+WI,2138,2138|2|copies/l wastewater|raw wastewater,192,0.170479739529604,42350,10k to 100k
+WI,2124,2124|2|copies/l wastewater|raw wastewater,192,0.13211059927233,77714,10k to 100k
+WI,2174,2174|2|copies/l wastewater|raw wastewater,192,0.22958687643866,4500,under 10k
+WI,2130,2130|2|copies/l wastewater|raw wastewater,192,0.183023587926052,23660,10k to 100k
+WI,2111,2111|2|copies/l wastewater|raw wastewater,192,0.382752908671139,3100,under 10k
+WI,2132,2132|2|copies/l wastewater|raw wastewater,192,0.153190439640477,122000,100k to 1M
+WI,2127,2127|2|copies/l wastewater|raw wastewater,192,0.183595894130465,11000,10k to 100k
+TX,1848,1848|1|copies/g dry sludge|primary sludge,192,0.170902800294796,200000,100k to 1M
+CA,183,183|1|copies/g dry sludge|post grit removal,192,0.219083369499355,121000,100k to 1M
+CA,113,113|1|copies/g dry sludge|post grit removal,192,0.183669255423255,4000000,over 1M
+CA,111,111|1|copies/l wastewater|raw wastewater,192,0.254996719057626,13200,10k to 100k
+CA,121,121|1|copies/g dry sludge|post grit removal,192,0.206182744246858,53000,10k to 100k
+CA,135,135|1|copies/l wastewater|raw wastewater,192,0.228590954487405,1800000,over 1M
+CA,114,114|1|copies/g dry sludge|post grit removal,192,0.164864537834438,3500000,over 1M
+CA,139,139|1|copies/g dry sludge|primary sludge,192,0.156720334067139,91765,10k to 100k
+CA,164,164|1|copies/g dry sludge|primary sludge,192,0.218674531803692,31037,10k to 100k
+CA,171,171|1|copies/g dry sludge|post grit removal,192,0.276159810287238,69290,10k to 100k
+CA,144,144|1|copies/l wastewater|raw wastewater,192,0.160100754396625,325000,100k to 1M
+IL,418,418|1|copies/l wastewater|raw wastewater,192,0.297914720240459,13098,10k to 100k
+PA,1771,1771|10|copies/l wastewater|raw wastewater,192,0.137243277026538,90000,10k to 100k
+PA,1775,1775|1|copies/g dry sludge|post grit removal,192,0.178825664261859,125000,100k to 1M
+CA,179,179|1|copies/g dry sludge|post grit removal,192,0.236486841734797,160000,100k to 1M
+MI,845,845|1|copies/g dry sludge|primary sludge,192,0.116581277254732,90000,10k to 100k
+MI,954,954|1|copies/g dry sludge|post grit removal,192,0.294781587663548,125000,100k to 1M
+MT,1146,1146|999|copies/l wastewater|raw wastewater,191,0.408876615404442,2273,under 10k
+IL,409,409|1|copies/l wastewater|raw wastewater,191,0.314201656714836,91041,10k to 100k
+IL,483,483|1|copies/l wastewater|raw wastewater,191,0.270125332584104,43768,10k to 100k
+WI,2157,2157|2|copies/l wastewater|raw wastewater,191,0.203309184190606,19680,10k to 100k
+CA,184,184|1|copies/g dry sludge|post grit removal,191,0.169514791097019,230000,100k to 1M
+CA,145,145|1|copies/g dry sludge|post grit removal,191,0.224830157327809,2200000,over 1M
+CA,118,118|1|copies/g dry sludge|post grit removal,191,0.335690274201683,104250,100k to 1M
+CA,148,148|1|copies/l wastewater|raw wastewater,191,0.203983461771574,750000,100k to 1M
+CA,130,130|1|copies/g dry sludge|primary sludge,191,0.163566363728587,83300,10k to 100k
+GA,326,326|1|copies/g dry sludge|post grit removal,191,0.361480893554148,12818,10k to 100k
+GA,336,336|1|copies/g dry sludge|post grit removal,191,0.212506880856762,84486,10k to 100k
+GA,337,337|1|copies/g dry sludge|primary sludge,191,0.186255112554929,189593,100k to 1M
+UT,1950,1950|1|copies/g dry sludge|post grit removal,191,0.155401274770009,115000,100k to 1M
+IN,523,523|1|copies/g dry sludge|post grit removal,190,0.294652866197592,56090,10k to 100k
+IL,444,444|1|copies/l wastewater|raw wastewater,190,0.349296462319932,3064,under 10k
+WI,2104,2104|2|copies/l wastewater|raw wastewater,190,0.28334134787266,8200,under 10k
+WI,2162,2162|2|copies/l wastewater|raw wastewater,190,0.187288522549158,70000,10k to 100k
+CO,214,214|1|copies/g dry sludge|post grit removal,190,0.213526308323941,35000,10k to 100k
+MO,1125,1125|2|copies/l wastewater|raw wastewater,190,0.288357049112252,115895,100k to 1M
+MO,1126,1126|2|copies/l wastewater|raw wastewater,190,0.283781035416276,451367,100k to 1M
+CA,193,193|1|copies/g dry sludge|primary sludge,190,0.204457080785953,68000,10k to 100k
+CO,215,215|1|copies/g dry sludge|post grit removal,189,0.243730709711554,25000,10k to 100k
+IL,482,482|1|copies/l wastewater|raw wastewater,189,0.350967110034794,25202,10k to 100k
+IL,491,491|1|copies/l wastewater|raw wastewater,189,0.29322362525544,23650,10k to 100k
+IL,470,470|1|copies/l wastewater|raw wastewater,189,0.310061129210872,88500,10k to 100k
+IL,405,405|1|copies/l wastewater|raw wastewater,189,0.400151846998376,7555,under 10k
+IL,439,439|1|copies/l wastewater|raw wastewater,189,0.232392493295887,164781,100k to 1M
+IL,438,438|1|copies/g dry sludge|post grit removal,189,0.200410103635446,86000,10k to 100k
+ID,386,386|1|copies/g dry sludge|primary sludge,189,0.169665281023133,50540,10k to 100k
+OR,1747,1747|1|copies/l wastewater|raw wastewater,189,0.386964258395082,18775,10k to 100k
+NC,1463,1463|1|copies/g dry sludge|post grit removal,189,0.261633856732795,92000,10k to 100k
+IL,453,453|1|copies/l wastewater|raw wastewater,189,0.261333891603684,80000,10k to 100k
+MI,972,972|3|copies/l wastewater|raw wastewater,189,0.158886130728686,1482000,over 1M
+MI,970,970|3|copies/l wastewater|raw wastewater,189,0.135302360121831,492000,100k to 1M
+MI,967,967|3|copies/l wastewater|raw wastewater,189,0.148782998940739,840600,100k to 1M
+IN,505,505|1|copies/g dry sludge|post grit removal,188,0.222681683255978,25000,10k to 100k
+IN,506,506|1|copies/g dry sludge|post grit removal,188,0.214951974489867,25000,10k to 100k
+IL,487,487|1|copies/l wastewater|raw wastewater,188,0.274664003872618,85593,10k to 100k
+IL,463,463|1|copies/l wastewater|raw wastewater,188,0.280956041554847,15360,10k to 100k
+IL,461,461|1|copies/l wastewater|raw wastewater,188,0.317268146128686,36552,10k to 100k
+IL,460,460|1|copies/l wastewater|raw wastewater,188,0.304903411558863,15052,10k to 100k
+IL,459,459|1|copies/l wastewater|raw wastewater,188,0.338080187400888,15115,10k to 100k
+WI,2134,2134|2|copies/l wastewater|raw wastewater,188,0.247998729077924,9700,under 10k
+MO,1127,1127|2|copies/l wastewater|raw wastewater,188,0.259258521275261,66738,10k to 100k
+MO,1124,1124|2|copies/l wastewater|raw wastewater,188,0.385749666754821,24174,10k to 100k
+MO,1128,1128|2|copies/l wastewater|raw wastewater,188,0.234483403252472,174537,100k to 1M
+CA,97,97|1|copies/l wastewater|raw wastewater,188,0.130812307286003,487300,100k to 1M
+GA,347,347|1|copies/l wastewater|raw wastewater,188,0.259894471295017,32000,10k to 100k
+IL,462,462|1|copies/l wastewater|raw wastewater,188,0.369163754623023,4288,under 10k
+MO,1123,1123|2|copies/l wastewater|raw wastewater,188,0.284397163746,149112,100k to 1M
+MN,1017,1017|1|copies/g dry sludge|primary sludge,187,0.136756693047519,120000,100k to 1M
+IN,529,529|1|copies/g dry sludge|post grit removal,187,0.222603817303275,130000,100k to 1M
+IL,435,435|1|copies/l wastewater|raw wastewater,187,0.359015977230516,65000,10k to 100k
+IL,497,497|1|copies/l wastewater|raw wastewater,187,0.317115694099846,18678,10k to 100k
+IL,464,464|1|copies/l wastewater|raw wastewater,187,0.348214795912898,10240,10k to 100k
+WI,2151,2151|2|copies/l wastewater|raw wastewater,187,0.306921087218552,15900,10k to 100k
+WI,2175,2175|2|copies/l wastewater|raw wastewater,187,0.210377792495817,8000,under 10k
+WV,2071,2071|1|copies/l wastewater|raw wastewater,187,0.226979737376841,56000,10k to 100k
+MO,1139,1139|2|copies/l wastewater|raw wastewater,187,0.332912091741695,306647,100k to 1M
+CA,143,143|1|copies/g dry sludge|primary sludge,187,0.191297494953164,890000,100k to 1M
+CA,137,137|1|copies/l wastewater|raw wastewater,187,0.526919123962345,4217,under 10k
+NC,1469,1469|1|copies/l wastewater|raw wastewater,187,0.198728499027028,116390,100k to 1M
+UT,1935,1935|1|copies/g dry sludge|primary sludge,187,0.134519161927126,600000,100k to 1M
+MI,895,895|1|copies/g dry sludge|post grit removal,187,0.245361795108319,140000,100k to 1M
+AL,8,8|1|copies/g dry sludge|post grit removal,186,0.252058297875805,95000,10k to 100k
+IL,443,443|1|copies/l wastewater|raw wastewater,186,0.371258935084681,13506,10k to 100k
+IL,407,407|1|copies/l wastewater|raw wastewater,186,0.337080519445924,5615,under 10k
+IL,449,449|1|copies/l wastewater|raw wastewater,186,0.341729928626072,56317,10k to 100k
+IL,456,456|1|copies/l wastewater|raw wastewater,186,0.213712087202461,126629,100k to 1M
+GA,338,338|1|copies/g dry sludge|post grit removal,186,0.197442186902985,190000,100k to 1M
+MI,787,787|1|copies/l wastewater|post grit removal,186,0.188068653584292,12600,10k to 100k
+ME,700,700|1|copies/g dry sludge|post grit removal,185,0.204557781297896,65000,10k to 100k
+AL,4,4|1|copies/g dry sludge|post grit removal,185,0.412427357044018,30000,10k to 100k
+IL,499,499|1|copies/l wastewater|raw wastewater,185,0.289570345220099,353599,100k to 1M
+IL,406,406|1|copies/l wastewater|raw wastewater,185,0.334303237620209,5400,under 10k
+IL,451,451|1|copies/l wastewater|raw wastewater,185,0.270825471106531,23000,10k to 100k
+IL,454,454|1|copies/l wastewater|raw wastewater,185,0.250477503944762,55735,10k to 100k
+WI,2167,2167|2|copies/l wastewater|raw wastewater,185,0.149701067502895,30000,10k to 100k
+WV,2080,2080|1|copies/l wastewater|raw wastewater,185,0.266011474799803,49500,10k to 100k
+MO,1110,1110|2|copies/l wastewater|raw wastewater,185,0.492492010263695,12855,10k to 100k
+PA,1777,1777|1|copies/g dry sludge|post grit removal,185,0.196839247954658,220000,100k to 1M
+MO,1103,1103|2|copies/l wastewater|raw wastewater,185,0.407291604430457,12000,10k to 100k
+IL,433,433|1|copies/l wastewater|raw wastewater,185,0.317125915911301,40438,10k to 100k
+AL,5,5|1|copies/g dry sludge|post grit removal,184,0.226059572948455,77000,10k to 100k
+IL,455,455|1|copies/l wastewater|raw wastewater,184,0.323801619448924,105208,100k to 1M
+IL,471,471|1|copies/l wastewater|raw wastewater,184,0.489494052903761,4480,under 10k
+WI,2135,2135|2|copies/l wastewater|raw wastewater,184,0.198509308342537,34500,10k to 100k
+MO,1057,1057|2|copies/l wastewater|raw wastewater,184,0.425876356015254,12000,10k to 100k
+MO,1056,1056|2|copies/l wastewater|raw wastewater,184,0.529772206316007,13940,10k to 100k
+KY,568,568|1|copies/g dry sludge|primary sludge,184,0.253463341888295,426007,100k to 1M
+OR,1752,1752|1|copies/l wastewater|raw wastewater,184,0.341344684219148,220000,100k to 1M
+CA,129,129|1|copies/l wastewater|raw wastewater,184,0.213604809278279,20256,10k to 100k
+NH,2442,2442|1|copies/g dry sludge|post grit removal,183,0.227690281373509,30000,10k to 100k
+IL,477,477|1|copies/l wastewater|raw wastewater,183,0.250673024739882,131000,100k to 1M
+IL,411,411|1|copies/l wastewater|raw wastewater,183,0.385562647848294,12663,10k to 100k
+IL,498,498|1|copies/l wastewater|raw wastewater,183,0.297537228310159,50458,10k to 100k
+IL,408,408|1|copies/l wastewater|raw wastewater,183,0.357092551569074,5446,under 10k
+IL,484,484|1|copies/l wastewater|raw wastewater,183,0.357844430946003,26150,10k to 100k
+WV,2074,2074|1|copies/l wastewater|raw wastewater,183,0.316166591586801,7000,under 10k
+MO,1066,1066|2|copies/l wastewater|raw wastewater,183,0.289913734818701,22818,10k to 100k
+MO,1045,1045|2|copies/l wastewater|raw wastewater,183,0.295154135677648,123180,100k to 1M
+CA,188,188|1|copies/g dry sludge|post grit removal,183,0.235241865821661,86000,10k to 100k
+OR,1731,1731|1|copies/l wastewater|raw wastewater,183,0.349848380346759,37725,10k to 100k
+OR,1757,1757|1|copies/l wastewater|raw wastewater,183,0.36744915170366,34615,10k to 100k
+OR,1753,1753|1|copies/l wastewater|raw wastewater,183,0.39147939895437,40000,10k to 100k
+OR,1755,1755|1|copies/l wastewater|raw wastewater,183,0.441309819893271,40000,10k to 100k
+NC,1473,1473|1|copies/g dry sludge|post grit removal,183,0.325671022122659,25000,10k to 100k
+NC,1461,1461|1|copies/l wastewater|raw wastewater,183,0.183970852662362,142000,100k to 1M
+OR,1754,1754|1|copies/l wastewater|raw wastewater,183,0.368868186094606,9900,under 10k
+IL,492,492|1|copies/l wastewater|raw wastewater,182,0.360075475603341,32540,10k to 100k
+IL,442,442|1|copies/l wastewater|raw wastewater,182,0.309117574383223,12384,10k to 100k
+IL,447,447|1|copies/l wastewater|raw wastewater,182,0.431773737652397,3460,under 10k
+WI,2170,2170|2|copies/l wastewater|raw wastewater,182,0.2134719599797,16000,10k to 100k
+NJ,1215,1215|1|copies/g dry sludge|primary sludge,182,0.16657680538816,52672,10k to 100k
+NJ,1206,1206|1|copies/g dry sludge|primary sludge,182,0.214601428283104,1500000,over 1M
+MO,1049,1049|2|copies/l wastewater|raw wastewater,182,0.278392972338033,41153,10k to 100k
+MO,1079,1079|2|copies/l wastewater|raw wastewater,182,0.278826163346426,34403,10k to 100k
+TX,1912,1912|1|copies/g dry sludge|post grit removal,182,0.307427890129937,60000,10k to 100k
+TX,1922,1922|1|copies/g dry sludge|primary sludge,182,0.209470155336531,90000,10k to 100k
+GA,340,340|1|copies/g dry sludge|post grit removal,182,0.254286750719075,105160,100k to 1M
+GA,341,341|1|copies/g dry sludge|post grit removal,182,0.2751517563096,70887,10k to 100k
+GA,339,339|1|copies/g dry sludge|post grit removal,182,0.222180869473482,600000,100k to 1M
+OR,1738,1738|1|copies/l wastewater|raw wastewater,182,0.34021460979491,57785,10k to 100k
+OR,1716,1716|1|copies/l wastewater|raw wastewater,182,0.334987487086639,58856,10k to 100k
+MI,886,886|1|copies/g dry sludge|primary sludge,182,0.177126196623978,75000,10k to 100k
+IA,541,541|1|copies/g dry sludge|post grit removal,181,0.27196525424825,25529,10k to 100k
+OH,1622,1622|1|copies/g dry sludge|primary sludge,181,0.157784363973241,174000,100k to 1M
+IL,485,485|1|copies/l wastewater|raw wastewater,181,0.301602450918009,26150,10k to 100k
+IL,452,452|1|copies/l wastewater|raw wastewater,181,0.304144655575163,39153,10k to 100k
+MA,742,742|1|copies/g dry sludge|primary sludge,181,0.141401825377747,2400000,over 1M
+MO,1070,1070|2|copies/l wastewater|raw wastewater,181,0.401414260587814,12000,10k to 100k
+TX,1919,1919|1|copies/g dry sludge|post grit removal,181,0.278283026162731,120000,100k to 1M
+TX,1911,1911|1|copies/g dry sludge|post grit removal,181,0.255254082047727,140000,100k to 1M
+TX,1921,1921|1|copies/g dry sludge|post grit removal,181,0.311675417348569,140000,100k to 1M
+CA,194,194|1|copies/g dry sludge|post grit removal,181,0.278490372115302,59000,10k to 100k
+IL,457,457|1|copies/l wastewater|raw wastewater,181,0.334837669366157,18768,10k to 100k
+MO,1137,1137|2|copies/l wastewater|raw wastewater,181,0.370356249578374,8082,under 10k
+IL,495,495|1|copies/l wastewater|raw wastewater,180,0.395056694477508,10836,10k to 100k
+WI,2164,2164|2|copies/l wastewater|raw wastewater,180,0.372948118689975,4400,under 10k
+OR,1735,1735|1|copies/l wastewater|raw wastewater,180,0.34430828968635,8865,under 10k
+OR,1734,1734|1|copies/l wastewater|raw wastewater,180,0.351200286445326,235155,100k to 1M
+IA,540,540|1|copies/g dry sludge|primary sludge,179,0.206099347640753,24400,10k to 100k
+MO,1073,1073|2|copies/l wastewater|raw wastewater,179,0.277871653054105,490000,100k to 1M
+CA,106,106|1|copies/l wastewater|raw wastewater,179,0.18739506200769,168750,100k to 1M
+GA,346,346|1|copies/g dry sludge|primary sludge,179,0.200640696406694,278000,100k to 1M
+OR,1717,1717|1|copies/l wastewater|raw wastewater,179,0.394356347749414,14206,10k to 100k
+MI,811,811|1|copies/l wastewater|post grit removal,179,0.214384889707715,14000,10k to 100k
+OH,1678,1678|1|copies/g dry sludge|primary sludge,178,0.148503253038465,365000,100k to 1M
+IL,432,432|1|copies/l wastewater|raw wastewater,178,0.311273568809873,45000,10k to 100k
+WV,2073,2073|1|copies/l wastewater|raw wastewater,178,0.352172828862212,4500,under 10k
+WV,2093,2093|1|copies/l wastewater|raw wastewater,178,0.170281093986212,48328,10k to 100k
+MD,736,736|1|copies/g dry sludge|post grit removal,178,0.251885863794118,55000,10k to 100k
+MD,737,737|1|copies/g dry sludge|post grit removal,178,0.285668542979021,90000,10k to 100k
+TX,1847,1847|1|copies/g dry sludge|post grit removal,178,0.390441248630841,17300,10k to 100k
+OR,2521,2521|1|copies/l wastewater|raw wastewater,178,0.342324747981643,92850,10k to 100k
+IL,494,494|1|copies/l wastewater|raw wastewater,177,0.293017478665591,30479,10k to 100k
+WI,2131,2131|2|copies/l wastewater|raw wastewater,177,0.282062993683014,4400,under 10k
+WV,2072,2072|1|copies/l wastewater|raw wastewater,177,0.295318714303153,7200,under 10k
+MO,1060,1060|2|copies/l wastewater|raw wastewater,177,0.40346664505305,4512,under 10k
+CA,127,127|1|copies/g dry sludge|post grit removal,177,0.227403373722808,262000,100k to 1M
+IA,533,533|1|copies/g dry sludge|primary sludge,176,0.208489684997035,29300,10k to 100k
+IL,465,465|1|copies/l wastewater|raw wastewater,176,0.370717497495541,15947,10k to 100k
+ID,372,372|1|copies/g dry sludge|post grit removal,176,0.203186963684968,206629,100k to 1M
+ID,370,370|1|copies/g dry sludge|post grit removal,176,0.218450790281251,97237,10k to 100k
+MO,1074,1074|2|copies/l wastewater|raw wastewater,176,0.367002795696928,25000,10k to 100k
+IA,539,539|1|copies/g dry sludge|post grit removal,175,0.256539398744903,27400,10k to 100k
+IA,536,536|1|copies/g dry sludge|post grit removal,175,0.286059457441824,23000,10k to 100k
+MN,1002,1002|101|copies/l wastewater|raw wastewater,175,0.389907432715541,18544,10k to 100k
+KS,556,556|1|copies/g dry sludge|primary sludge,175,0.209705163483013,90000,10k to 100k
+WI,2141,2141|2|copies/l wastewater|raw wastewater,175,0.199222783143777,470007,100k to 1M
+WI,2142,2142|2|copies/l wastewater|raw wastewater,175,0.167625728228108,615934,100k to 1M
+CA,138,138|1|copies/g dry sludge|post grit removal,175,0.195566179329674,350000,100k to 1M
+IL,401,401|1|copies/l wastewater|raw wastewater,175,0.315288703176355,25134,10k to 100k
+MI,798,798|1|copies/g dry sludge|post grit removal,175,0.229987214028895,30623,10k to 100k
+MN,1016,1016|101|copies/l wastewater|raw wastewater,174,0.408044676830961,13947,10k to 100k
+NY,1330,1330|22|copies/l wastewater|raw wastewater,174,0.214968912987179,524955,100k to 1M
+NY,1415,1415|22|copies/l wastewater|raw wastewater,174,0.401377642206312,7741,under 10k
+NY,1329,1329|22|copies/l wastewater|raw wastewater,174,0.261209880326339,611349,100k to 1M
+IL,400,400|1|copies/l wastewater|raw wastewater,174,0.25374126860187,50695,10k to 100k
+NJ,1213,1213|1|copies/l wastewater|post grit removal,174,0.198782822361805,880000,100k to 1M
+NJ,1202,1202|1|copies/l wastewater|raw wastewater,174,0.24942749707384,564563,100k to 1M
+NJ,1208,1208|1|copies/l wastewater|raw wastewater,174,0.159116465089238,145000,100k to 1M
+OR,1736,1736|1|copies/l wastewater|raw wastewater,174,0.350323016869978,10400,10k to 100k
+MN,1025,1025|101|copies/l wastewater|raw wastewater,173,0.2095999433719,450074,100k to 1M
+MN,996,996|101|copies/l wastewater|raw wastewater,173,0.248045667013375,185832,100k to 1M
+MN,997,997|101|copies/l wastewater|raw wastewater,173,0.206759096325662,255624,100k to 1M
+MN,1011,1011|101|copies/l wastewater|raw wastewater,173,0.46261605054743,13628,10k to 100k
+DE,290,290|1|copies/g dry sludge|primary sludge,173,0.229181018197699,13172,10k to 100k
+KS,557,557|1|copies/g dry sludge|post grit removal,173,0.279270814561584,15000,10k to 100k
+FL,309,309|1|copies/g dry sludge|post grit removal,173,0.19211891253562,776150,100k to 1M
+IL,448,448|1|copies/l wastewater|raw wastewater,173,0.254903726593901,11290,10k to 100k
+IL,478,478|1|copies/l wastewater|raw wastewater,173,0.433835537361229,6448,under 10k
+NJ,1224,1224|1|copies/l wastewater|raw wastewater,173,0.221702700606525,1300000,over 1M
+GA,348,348|1|copies/l wastewater|raw wastewater,173,0.327756966114879,10000,under 10k
+OR,1722,1722|1|copies/l wastewater|raw wastewater,173,0.393809646976095,9975,under 10k
+MI,911,911|1|copies/l wastewater|raw wastewater,173,0.305800848894072,3842,under 10k
+MI,788,788|1|copies/l wastewater|raw wastewater,173,0.296824805572587,13500,10k to 100k
+MN,1028,1028|101|copies/l wastewater|raw wastewater,172,0.256226204658585,120961,100k to 1M
+MN,1007,1007|101|copies/l wastewater|raw wastewater,172,0.406303560408175,5885,under 10k
+KS,551,551|2|copies/l wastewater|raw wastewater,172,0.497125708786268,39712,10k to 100k
+NY,1332,1332|22|copies/l wastewater|raw wastewater,172,0.318874828871818,24041,10k to 100k
+IL,490,490|1|copies/l wastewater|raw wastewater,172,0.420375887874762,5329,under 10k
+IL,488,488|1|copies/l wastewater|raw wastewater,172,0.247500388676223,102000,100k to 1M
+OR,1732,1732|1|copies/l wastewater|raw wastewater,172,0.386564872711682,20840,10k to 100k
+MO,1041,1041|2|copies/l wastewater|raw wastewater,172,0.412098847522227,9100,under 10k
+MN,1027,1027|101|copies/l wastewater|raw wastewater,171,0.326640452828301,25835,10k to 100k
+MN,1030,1030|101|copies/l wastewater|raw wastewater,171,0.271970363586003,30355,10k to 100k
+WV,2087,2087|1|copies/l wastewater|raw wastewater,171,0.252549196928667,50000,10k to 100k
+TX,1908,1908|1|copies/g dry sludge|post grit removal,171,0.270047621812149,65000,10k to 100k
+TX,1909,1909|1|copies/g dry sludge|post grit removal,171,0.268434572629732,70000,10k to 100k
+MN,1021,1021|101|copies/l wastewater|raw wastewater,170,0.177816665639754,1955095,over 1M
+NY,1335,1335|22|copies/l wastewater|raw wastewater,170,0.285353202968868,20616,10k to 100k
+IL,445,445|1|copies/l wastewater|raw wastewater,170,0.481681616122622,4700,under 10k
+VT,1965,1965|1|copies/g dry sludge|primary sludge,170,0.146256860584148,30000,10k to 100k
+MI,796,796|1|copies/l wastewater|raw wastewater,170,0.313312753872485,6500,under 10k
+MN,998,998|101|copies/l wastewater|raw wastewater,169,0.243315943274563,22154,10k to 100k
+MN,991,991|101|copies/l wastewater|raw wastewater,169,0.450312879395693,11786,10k to 100k
+MN,1018,1018|101|copies/l wastewater|raw wastewater,169,0.566716242080812,14119,10k to 100k
+KS,555,555|1|copies/g dry sludge|primary sludge,169,0.279819196817314,35000,10k to 100k
+FL,308,308|1|copies/g dry sludge|post grit removal,169,0.233272238464504,829725,100k to 1M
+NY,1421,1421|22|copies/l wastewater|raw wastewater,169,0.253795926920514,278775,100k to 1M
+VT,1975,1975|1|copies/g dry sludge|primary sludge,169,0.209122525117969,10100,10k to 100k
+MA,760,760|1|copies/g dry sludge|post grit removal,169,0.246067218341058,250000,100k to 1M
+GA,329,329|1|copies/l wastewater|raw wastewater,169,0.28273164817152,113079,100k to 1M
+IL,489,489|1|copies/l wastewater|raw wastewater,169,0.344999378442233,50000,10k to 100k
+MN,1029,1029|101|copies/l wastewater|raw wastewater,168,0.205408278836913,114148,100k to 1M
+MN,1004,1004|101|copies/l wastewater|raw wastewater,168,0.287185160782553,12971,10k to 100k
+IL,437,437|1|copies/l wastewater|raw wastewater,168,0.279393793248669,45000,10k to 100k
+IL,476,476|1|copies/l wastewater|raw wastewater,168,0.342635703964304,23818,10k to 100k
+VA,2005,2005|1|copies/g dry sludge|primary sludge,168,0.235210060296194,100000,10k to 100k
+WI,2119,2119|2|copies/l wastewater|raw wastewater,168,0.174744144966749,10757,10k to 100k
+WI,2123,2123|2|copies/l wastewater|raw wastewater,168,0.225237199545806,16000,10k to 100k
+NJ,1204,1204|1|copies/g dry sludge|post grit removal,168,0.233449367175749,50000,10k to 100k
+OR,1729,1729|1|copies/l wastewater|raw wastewater,168,0.345265155047695,21105,10k to 100k
+VA,2006,2006|1|copies/g dry sludge|primary sludge,168,0.190179559429969,50000,10k to 100k
+MN,1024,1024|101|copies/l wastewater|raw wastewater,167,0.441810107304854,130086,100k to 1M
+MN,1022,1022|101|copies/l wastewater|raw wastewater,167,0.303527028394163,22502,10k to 100k
+MO,1120,1120|2|copies/l wastewater|raw wastewater,167,0.320059630083173,44852,10k to 100k
+NV,1179,1179|1|copies/g dry sludge|post grit removal,166,0.20854257603162,1250000,over 1M
+NY,1416,1416|22|copies/l wastewater|raw wastewater,166,0.422163772305753,6280,under 10k
+IL,486,486|1|copies/l wastewater|raw wastewater,166,0.26706840734749,32289,10k to 100k
+OK,1702,1702|1|copies/l wastewater|raw wastewater,166,0.340101964272575,36790,10k to 100k
+TX,1857,1857|1|copies/g dry sludge|primary sludge,166,0.266076687036548,186000,100k to 1M
+GA,334,334|1|copies/l wastewater|raw wastewater,166,0.324654474466976,38111,10k to 100k
+GA,342,342|1|copies/l wastewater|raw wastewater,166,0.244172968663034,650000,100k to 1M
+OR,2243,2243|1|copies/l wastewater|raw wastewater,166,0.387762155437453,27748,10k to 100k
+OR,1733,1733|1|copies/l wastewater|raw wastewater,166,0.404624660037848,8925,under 10k
+MN,1006,1006|101|copies/l wastewater|raw wastewater,165,0.477340659962362,3772,under 10k
+MO,1093,1093|2|copies/l wastewater|raw wastewater,165,0.377429769983663,9000,under 10k
+PA,1780,1780|3|copies/l wastewater|raw wastewater,165,0.228357444769639,30000,10k to 100k
+PA,1762,1762|3|copies/l wastewater|raw wastewater,165,0.17724137262193,48000,10k to 100k
+PA,1761,1761|3|copies/l wastewater|raw wastewater,165,0.23483576056278,7000,under 10k
+PA,1760,1760|3|copies/l wastewater|raw wastewater,165,0.180209743855611,900000,100k to 1M
+PA,1765,1765|3|copies/l wastewater|raw wastewater,165,0.21886551155906,43482,10k to 100k
+MN,1000,1000|101|copies/l wastewater|raw wastewater,164,0.369243325964741,23378,10k to 100k
+VT,1966,1966|1|copies/g dry sludge|post grit removal,164,0.257650238398354,16000,10k to 100k
+NJ,1217,1217|1|copies/g dry sludge|post grit removal,164,0.262768855027752,50000,10k to 100k
+MO,1075,1075|2|copies/l wastewater|raw wastewater,164,0.323346789743134,61250,10k to 100k
+MN,1010,1010|101|copies/l wastewater|raw wastewater,164,0.54884351307244,5173,under 10k
+NC,1476,1476|1|copies/l wastewater|raw wastewater,164,0.155280052545714,68685,10k to 100k
+NC,1481,1481|1|copies/l wastewater|raw wastewater,164,0.133245176044768,82158,10k to 100k
+MO,1050,1050|2|copies/l wastewater|raw wastewater,164,0.331013544177258,33540,10k to 100k
+MI,833,833|1|copies/g dry sludge|post grit removal,164,0.248256989406008,21690,10k to 100k
+MN,1014,1014|101|copies/l wastewater|raw wastewater,163,0.434974163300116,9140,under 10k
+IL,440,440|1|copies/l wastewater|raw wastewater,163,0.341064026462907,18800,10k to 100k
+WI,2112,2112|2|copies/l wastewater|raw wastewater,163,0.271130212010887,11000,10k to 100k
+WV,2082,2082|1|copies/l wastewater|raw wastewater,163,0.359742724935718,9000,under 10k
+NC,1479,1479|1|copies/l wastewater|raw wastewater,163,0.136816876088976,120000,100k to 1M
+AR,69,69|1|copies/g dry sludge|post grit removal,162,0.33826534241186,15000,10k to 100k
+SD,1832,1832|1|copies/g dry sludge|post grit removal,162,0.27899893831589,20000,10k to 100k
+NJ,2636,2636|1|copies/g dry sludge|primary sludge,162,0.186580596152181,100000,10k to 100k
+AZ,52,52|4|copies/l wastewater|raw wastewater,162,0.384598604049446,18039,10k to 100k
+OK,1708,1708|1|copies/l wastewater|raw wastewater,162,0.396277314649699,16738,10k to 100k
+OR,1720,1720|1|copies/l wastewater|raw wastewater,162,0.375395873626647,11326,10k to 100k
+IN,510,510|1|copies/g dry sludge|primary sludge,161,0.141423935641556,86000,10k to 100k
+NY,1336,1336|22|copies/l wastewater|raw wastewater,161,0.284964338153305,8288,under 10k
+NC,1459,1459|1|copies/l wastewater|raw wastewater,161,0.181992798538902,151589,100k to 1M
+NC,1492,1492|1|copies/l wastewater|raw wastewater,161,0.337067223877611,15527,10k to 100k
+OR,1730,1730|1|copies/l wastewater|raw wastewater,161,0.326054321548583,133708,100k to 1M
+MN,1003,1003|1|copies/g dry sludge|primary sludge,160,0.162562967285745,16000,10k to 100k
+NJ,1203,1203|1|copies/l wastewater|raw wastewater,160,0.391118831993271,19980,10k to 100k
+OK,1713,1713|1|copies/l wastewater|raw wastewater,160,0.373689180164141,36495,10k to 100k
+OK,1699,1699|1|copies/l wastewater|raw wastewater,160,0.375739220067976,122837,100k to 1M
+MO,1055,1055|2|copies/l wastewater|raw wastewater,160,0.260352950625501,76759,10k to 100k
+NC,1468,1468|1|copies/l wastewater|raw wastewater,160,0.184302094273614,135821,100k to 1M
+NJ,1218,1218|1|copies/l wastewater|raw wastewater,159,0.247727492687537,24530,10k to 100k
+OK,1707,1707|1|copies/l wastewater|raw wastewater,159,0.413878279409159,48134,10k to 100k
+CA,190,190|1|copies/l wastewater|raw wastewater,159,0.225977184577758,250000,100k to 1M
+OR,1746,1746|1|copies/l wastewater|raw wastewater,159,0.379707541381055,16555,10k to 100k
+OR,1744,1744|1|copies/l wastewater|raw wastewater,159,0.301553305487412,662235,100k to 1M
+AK,13,13|1|copies/g dry sludge|post grit removal,158,0.264150969767143,220000,100k to 1M
+NY,1331,1331|22|copies/l wastewater|raw wastewater,158,0.287351847116319,27494,10k to 100k
+OK,1705,1705|1|copies/l wastewater|raw wastewater,158,0.348137736564773,57288,10k to 100k
+MO,1132,1132|2|copies/l wastewater|raw wastewater,158,0.450897786690883,17000,10k to 100k
+GA,349,349|1|copies/l wastewater|raw wastewater,158,0.426864015025818,8000,under 10k
+GA,335,335|1|copies/l wastewater|raw wastewater,158,0.241994009450839,44000,10k to 100k
+NY,1417,1417|22|copies/l wastewater|raw wastewater,157,0.426711715920063,28183,10k to 100k
+NJ,2637,2637|1|copies/g dry sludge|post grit removal,157,0.217382937800488,130000,100k to 1M
+MO,1138,1138|2|copies/l wastewater|raw wastewater,157,0.379037894498305,8000,under 10k
+NC,1478,1478|1|copies/l wastewater|raw wastewater,157,0.133183397859924,182501,100k to 1M
+ME,712,712|1|copies/g dry sludge|primary sludge,156,0.271977754720216,40000,10k to 100k
+DE,281,281|2|copies/l wastewater|raw wastewater,156,0.216532129043287,17145,10k to 100k
+DE,289,289|2|copies/l wastewater|raw wastewater,156,0.24444167241108,75000,10k to 100k
+DE,283,283|2|copies/l wastewater|raw wastewater,156,0.112706051879882,539000,100k to 1M
+WV,2101,2101|1|copies/l wastewater|raw wastewater,156,0.502669537326838,13156,10k to 100k
+OK,1701,1701|1|copies/l wastewater|raw wastewater,156,0.418247262296937,49583,10k to 100k
+DE,286,286|2|copies/l wastewater|raw wastewater,155,0.107283711637789,130000,100k to 1M
+DE,287,287|2|copies/l wastewater|raw wastewater,155,0.481181155087732,4392,under 10k
+DE,284,284|2|copies/l wastewater|raw wastewater,155,0.324341210178558,7000,under 10k
+IL,496,496|1|copies/l wastewater|raw wastewater,155,0.486048908277625,3425,under 10k
+NJ,1219,1219|1|copies/l wastewater|raw wastewater,155,0.167694557631881,90000,10k to 100k
+NJ,1205,1205|1|copies/l wastewater|raw wastewater,155,0.376302873729921,30000,10k to 100k
+WV,2092,2092|1|copies/l wastewater|raw wastewater,155,0.459573167783666,2000,under 10k
+MO,1061,1061|2|copies/l wastewater|raw wastewater,155,0.360571363140167,11300,10k to 100k
+GA,330,330|1|copies/l wastewater|raw wastewater,155,0.233037102768448,190000,100k to 1M
+MI,860,860|1|copies/l wastewater|raw wastewater,155,0.211972822398989,145000,100k to 1M
+MI,809,809|1|copies/l wastewater|post grit removal,155,0.253805298302283,8976,under 10k
+DE,288,288|2|copies/l wastewater|raw wastewater,154,0.190401028239101,4050,under 10k
+TN,1837,1837|1|copies/g dry sludge|post grit removal,154,0.220026517044464,400000,100k to 1M
+WV,2077,2077|1|copies/l wastewater|raw wastewater,154,0.337633146624025,26498,10k to 100k
+OK,1709,1709|1|copies/l wastewater|raw wastewater,154,0.407169678663482,7488,under 10k
+HI,360,360|1|copies/g dry sludge|post grit removal,153,0.231847718697086,390000,100k to 1M
+HI,359,359|1|copies/g dry sludge|post grit removal,153,0.231322432755007,300000,100k to 1M
+WI,2139,2139|2|copies/l wastewater|raw wastewater,153,0.171964322726003,11000,10k to 100k
+WV,2102,2102|1|copies/l wastewater|raw wastewater,153,0.488358971161235,6071,under 10k
+MI,951,951|1|copies/l wastewater|raw wastewater,153,0.325496686953085,3412,under 10k
+NJ,1222,1222|1|copies/l wastewater|raw wastewater,152,0.463764606997494,7000,under 10k
+WV,2096,2096|1|copies/l wastewater|raw wastewater,152,0.53398867495777,700,under 10k
+MO,1085,1085|2|copies/l wastewater|raw wastewater,152,0.406732839708997,11883,10k to 100k
+MO,1097,1097|2|copies/l wastewater|raw wastewater,152,0.484212103614745,4000,under 10k
+NC,1483,1483|1|copies/l wastewater|raw wastewater,152,0.204230789577711,58361,10k to 100k
+NJ,1200,1200|1|copies/l wastewater|raw wastewater,151,0.341739620515955,12000,10k to 100k
+NJ,1225,1225|1|copies/l wastewater|post grit removal,151,0.196086664495066,204148,100k to 1M
+WV,2086,2086|1|copies/l wastewater|raw wastewater,151,0.370103885567554,12000,10k to 100k
+MO,1086,1086|2|copies/l wastewater|raw wastewater,151,0.410442905725594,14477,10k to 100k
+CA,172,172|1|copies/l wastewater|raw wastewater,151,0.194790471245831,77600,10k to 100k
+OR,1740,1740|1|copies/l wastewater|raw wastewater,151,0.346622152668257,26273,10k to 100k
+NC,1501,1501|1|copies/l wastewater|raw wastewater,151,0.153719413199697,550000,100k to 1M
+NC,1484,1484|1|copies/l wastewater|raw wastewater,151,0.114027447018799,67743,10k to 100k
+NC,1486,1486|1|copies/l wastewater|raw wastewater,151,0.15529462257062,78141,10k to 100k
+NC,1470,1470|1|copies/l wastewater|raw wastewater,151,0.216726878009268,14320,10k to 100k
+NC,1450,1450|1|copies/l wastewater|raw wastewater,151,0.197194602463636,173000,100k to 1M
+FL,307,307|1|copies/g dry sludge|post grit removal,150,0.270455747144837,212065,100k to 1M
+NY,1334,1334|22|copies/l wastewater|raw wastewater,150,0.386982281827379,5824,under 10k
+OK,1698,1698|1|copies/l wastewater|raw wastewater,150,0.395542473876998,16463,10k to 100k
+TX,1855,1855|1|copies/g dry sludge|post grit removal,150,0.279076050781435,270000,100k to 1M
+TX,1856,1856|1|copies/g dry sludge|post grit removal,150,0.190780358311833,630000,100k to 1M
+NC,1499,1499|1|copies/l wastewater|raw wastewater,150,0.112185362521254,84189,10k to 100k
+OR,1748,1748|1|copies/l wastewater|raw wastewater,150,0.382891752108218,17500,10k to 100k
+NC,1487,1487|1|copies/l wastewater|raw wastewater,150,0.177437882996209,108105,100k to 1M
+WV,2103,2103|1|copies/l wastewater|raw wastewater,150,0.337559263591683,48050,10k to 100k
+PA,2690,2690|2|copies/l wastewater|raw wastewater,149,0.132403913604693,1004057,over 1M
+PA,2691,2691|2|copies/l wastewater|raw wastewater,149,0.136430319318807,291524,100k to 1M
+NC,1453,1453|1|copies/l wastewater|raw wastewater,149,0.35888415604247,3500,under 10k
+NC,1457,1457|1|copies/l wastewater|raw wastewater,149,0.119428448890053,75886,10k to 100k
+NC,1503,1503|1|copies/l wastewater|raw wastewater,149,0.287994499713224,7776,under 10k
+NC,1462,1462|1|copies/l wastewater|raw wastewater,149,0.207317387452847,178000,100k to 1M
+MI,912,912|1|copies/l wastewater|raw wastewater,149,0.203850796137073,40000,10k to 100k
+MI,904,904|1|copies/l wastewater|raw wastewater,149,0.278324165541028,25000,10k to 100k
+OR,2520,2520|1|copies/l wastewater|raw wastewater,149,0.369155427634583,13739,10k to 100k
+MO,1064,1064|2|copies/l wastewater|raw wastewater,149,0.379871030154289,15000,10k to 100k
+NE,1162,1162|1|copies/g dry sludge|post grit removal,148,0.22023067314027,60000,10k to 100k
+NE,1164,1164|1|copies/g dry sludge|post grit removal,148,0.225731957106139,240000,100k to 1M
+NY,1420,1420|22|copies/l wastewater|raw wastewater,148,0.382660233419233,24147,10k to 100k
+NY,1378,1378|1|copies/g dry sludge|post grit removal,148,0.277215504999847,30000,10k to 100k
+NJ,1211,1211|1|copies/l wastewater|raw wastewater,148,0.402146377809307,9440,under 10k
+PA,2692,2692|2|copies/l wastewater|raw wastewater,148,0.0977521750727565,517309,100k to 1M
+GA,327,327|1|copies/l wastewater|raw wastewater,148,0.316372707892393,60000,10k to 100k
+NC,1505,1505|1|copies/l wastewater|raw wastewater,148,0.260536935305649,49384,10k to 100k
+NC,1500,1500|1|copies/l wastewater|raw wastewater,148,0.142191812437645,74331,10k to 100k
+NC,1485,1485|1|copies/l wastewater|raw wastewater,148,0.307302967932647,41819,10k to 100k
+MO,1119,1119|2|copies/l wastewater|raw wastewater,148,0.334994263418144,60000,10k to 100k
+FL,319,319|1|copies/g dry sludge|post grit removal,147,0.284185606648241,94218,10k to 100k
+FL,318,318|1|copies/g dry sludge|post grit removal,147,0.231550928953171,89847,10k to 100k
+TN,1838,1838|1|copies/g dry sludge|post grit removal,147,0.207317685788441,400000,100k to 1M
+IL,434,434|1|copies/l wastewater|raw wastewater,147,0.271191063336008,59805,10k to 100k
+IL,436,436|1|copies/l wastewater|raw wastewater,147,0.279646939786757,76324,10k to 100k
+WV,2098,2098|1|copies/l wastewater|raw wastewater,147,0.460481139039147,4900,under 10k
+MI,789,789|1|copies/l wastewater|post grit removal,147,0.299576724485783,3200,under 10k
+IL,410,410|1|copies/l wastewater|raw wastewater,146,0.298300078509356,52000,10k to 100k
+NJ,1216,1216|1|copies/l wastewater|raw wastewater,146,0.204145115670539,47357,10k to 100k
+CA,165,165|1|copies/l wastewater|post grit removal,146,0.167048520218908,47545,10k to 100k
+NC,1472,1472|1|copies/l wastewater|raw wastewater,146,0.29483106712878,13296,10k to 100k
+MO,1102,1102|2|copies/l wastewater|raw wastewater,146,0.319719282921354,15906,10k to 100k
+NY,1414,1414|22|copies/l wastewater|raw wastewater,145,0.461706752084765,3349,under 10k
+NJ,1223,1223|1|copies/l wastewater|raw wastewater,145,0.30825271756644,7751,under 10k
+CA,103,103|1|copies/l wastewater|post grit removal,145,0.244892842741485,45000,10k to 100k
+WY,2182,2182|1|copies/l wastewater|raw wastewater,145,0.201138587498689,19000,10k to 100k
+MN,1019,1019|101|copies/l wastewater|raw wastewater,144,0.553367091415204,8749,under 10k
+OR,1743,1743|1|copies/l wastewater|raw wastewater,144,0.400216469238146,10840,10k to 100k
+NC,1502,1502|1|copies/l wastewater|raw wastewater,144,0.166226838514375,30655,10k to 100k
+NC,1489,1489|1|copies/l wastewater|raw wastewater,144,0.169171552542306,89616,10k to 100k
+OR,1728,1728|1|copies/l wastewater|raw wastewater,143,0.404520311988624,7800,under 10k
+NC,1475,1475|1|copies/l wastewater|raw wastewater,143,0.296198749718892,8459,under 10k
+IN,509,509|0|copies/l wastewater|raw wastewater,142,0.253855587607586,35000,10k to 100k
+NJ,1220,1220|1|copies/l wastewater|post grit removal,142,0.236473616918808,54000,10k to 100k
+CA,182,182|1|copies/l wastewater|raw wastewater,142,0.227571920750258,60000,10k to 100k
+CA,95,95|1|copies/l wastewater|post grit removal,142,0.244889266222202,44000,10k to 100k
+OR,1719,1719|1|copies/l wastewater|raw wastewater,142,0.393968419386626,26298,10k to 100k
+OR,1741,1741|1|copies/l wastewater|raw wastewater,142,0.322762809921918,229000,100k to 1M
+OR,1742,1742|1|copies/l wastewater|raw wastewater,142,0.428709976457744,10520,10k to 100k
+NJ,1221,1221|1|copies/l wastewater|raw wastewater,142,0.408550679848929,5500,under 10k
+MN,1026,1026|101|copies/l wastewater|raw wastewater,141,0.538702016875316,11212,10k to 100k
+IN,520,520|0|copies/l wastewater|raw wastewater,141,0.170367533004871,800000,100k to 1M
+CA,96,96|1|copies/l wastewater|raw wastewater,141,0.155561968711075,101299,100k to 1M
+CA,189,189|1|copies/l wastewater|raw wastewater,141,0.207732702487812,70000,10k to 100k
+CA,98,98|1|copies/l wastewater|raw wastewater,141,0.166957964840678,218281,100k to 1M
+ME,694,694|1|copies/g dry sludge|post grit removal,140,0.255080476151349,60000,10k to 100k
+IN,524,524|0|copies/l wastewater|raw wastewater,140,0.269367062018285,10000,under 10k
+KS,548,548|2|copies/l wastewater|raw wastewater,140,0.438095776715856,112076,100k to 1M
+KS,2211,2211|2|copies/l wastewater|raw wastewater,140,0.375685718981524,42235,10k to 100k
+KS,549,549|2|copies/l wastewater|raw wastewater,140,0.353889502117661,150442,100k to 1M
+KS,550,550|2|copies/l wastewater|raw wastewater,140,0.39330415111568,54985,10k to 100k
+NY,1447,1447|11|copies/l wastewater|raw wastewater,140,0.476376790709166,40301,10k to 100k
+WV,2079,2079|1|copies/l wastewater|raw wastewater,140,0.448168616774329,17000,10k to 100k
+WA,2062,2062|8|copies/l wastewater|raw wastewater,140,0.16028157449373,225000,100k to 1M
+WA,2035,2035|8|copies/l wastewater|raw wastewater,140,0.251115053792777,35550,10k to 100k
+OK,1704,1704|1|copies/l wastewater|raw wastewater,140,0.290185849456036,107331,100k to 1M
+NY,1281,1281|42|copies/l wastewater|raw wastewater,140,0.400184956779468,142478,100k to 1M
+OH,1595,1595|19|copies/l wastewater|raw wastewater,139,0.249376366866472,17000,10k to 100k
+OH,1673,1673|19|copies/l wastewater|raw wastewater,139,0.189380921195657,25000,10k to 100k
+OH,1543,1543|19|copies/l wastewater|raw wastewater,139,0.321402344109547,13000,10k to 100k
+OH,1589,1589|19|copies/l wastewater|raw wastewater,139,0.20171331184955,41273,10k to 100k
+OH,1564,1564|19|copies/l wastewater|raw wastewater,139,0.213516363008112,143000,100k to 1M
+OH,1539,1539|19|copies/l wastewater|raw wastewater,139,0.278138985744584,313158,100k to 1M
+OH,1688,1688|19|copies/l wastewater|raw wastewater,139,0.184345262134129,27000,10k to 100k
+OH,1548,1548|19|copies/l wastewater|raw wastewater,139,0.271669515538913,14000,10k to 100k
+OH,1544,1544|19|copies/l wastewater|raw wastewater,139,0.202166420499133,19900,10k to 100k
+OH,1555,1555|19|copies/l wastewater|raw wastewater,139,0.1815045056998,654817,100k to 1M
+OH,1540,1540|19|copies/l wastewater|raw wastewater,139,0.294302372554239,524154,100k to 1M
+OH,1683,1683|19|copies/l wastewater|raw wastewater,139,0.217667893539583,24677,10k to 100k
+OH,1607,1607|19|copies/l wastewater|raw wastewater,139,0.239369729560741,72000,10k to 100k
+OH,1677,1677|19|copies/l wastewater|raw wastewater,139,0.194056973345945,85000,10k to 100k
+OH,1679,1679|19|copies/l wastewater|raw wastewater,139,0.214253123515729,54037,10k to 100k
+OH,1527,1527|19|copies/l wastewater|raw wastewater,139,0.182569433039995,65000,10k to 100k
+OH,1538,1538|19|copies/l wastewater|raw wastewater,139,0.256458670042981,12362,10k to 100k
+OH,1549,1549|19|copies/l wastewater|raw wastewater,139,0.199355704777316,645940,100k to 1M
+OH,1665,1665|19|copies/l wastewater|raw wastewater,139,0.246133508050293,52000,10k to 100k
+OH,1641,1641|19|copies/l wastewater|raw wastewater,139,0.199272429924715,65000,10k to 100k
+OH,1511,1511|19|copies/l wastewater|raw wastewater,139,0.244305608609773,31430,10k to 100k
+OH,1524,1524|19|copies/l wastewater|raw wastewater,139,0.199953881748529,13169,10k to 100k
+OH,1569,1569|19|copies/l wastewater|raw wastewater,139,0.215847310912437,488000,100k to 1M
+OH,1542,1542|19|copies/l wastewater|raw wastewater,139,0.230480520070684,103379,100k to 1M
+OH,1638,1638|19|copies/l wastewater|raw wastewater,139,0.195967973833325,226729,100k to 1M
+OH,1690,1690|19|copies/l wastewater|raw wastewater,139,0.268693391222198,8655,under 10k
+NY,1364,1364|11|copies/l wastewater|raw wastewater,139,0.513358293702496,6369,under 10k
+NY,1393,1393|11|copies/l wastewater|raw wastewater,139,0.517962339514045,36527,10k to 100k
+WI,2125,2125|2|copies/l wastewater|raw wastewater,139,0.136029640804827,65000,10k to 100k
+NJ,1201,1201|1|copies/l wastewater|raw wastewater,139,0.20076717142088,250000,100k to 1M
+WA,2044,2044|8|copies/l wastewater|raw wastewater,139,0.289883570445978,10000,under 10k
+WA,2063,2063|8|copies/l wastewater|raw wastewater,139,0.181366768871101,120000,100k to 1M
+OH,1634,1634|19|copies/l wastewater|raw wastewater,139,0.184655831286307,86586,10k to 100k
+OH,1545,1545|19|copies/l wastewater|raw wastewater,139,0.243147287825149,55000,10k to 100k
+OH,1514,1514|19|copies/l wastewater|raw wastewater,139,0.264307499969485,24536,10k to 100k
+OH,1604,1604|19|copies/l wastewater|raw wastewater,139,0.167341794920303,45000,10k to 100k
+OH,1649,1649|19|copies/l wastewater|raw wastewater,139,0.279711813232576,7000,under 10k
+OH,1635,1635|19|copies/l wastewater|raw wastewater,139,0.278009722770789,4800,under 10k
+MN,1005,1005|101|copies/l wastewater|raw wastewater,138,0.505416357439598,9611,under 10k
+IN,504,504|0|copies/l wastewater|raw wastewater,138,0.305691427730713,21000,10k to 100k
+KS,547,547|2|copies/l wastewater|raw wastewater,138,0.393529739465463,66377,10k to 100k
+OH,1508,1508|19|copies/l wastewater|raw wastewater,138,0.184982565989468,61000,10k to 100k
+OH,1630,1630|19|copies/l wastewater|raw wastewater,138,0.212791776573543,36000,10k to 100k
+OH,1652,1652|19|copies/l wastewater|raw wastewater,138,0.248542298913557,13965,10k to 100k
+OH,1682,1682|19|copies/l wastewater|raw wastewater,138,0.266212800644029,13572,10k to 100k
+OH,1559,1559|19|copies/l wastewater|raw wastewater,138,0.306762199922769,4100,under 10k
+OH,1674,1674|19|copies/l wastewater|raw wastewater,138,0.260705243111003,20366,10k to 100k
+OH,1611,1611|19|copies/l wastewater|raw wastewater,138,0.191523554613256,110000,100k to 1M
+OH,1613,1613|19|copies/l wastewater|raw wastewater,138,0.187827099531045,322446,100k to 1M
+OH,1535,1535|19|copies/l wastewater|raw wastewater,138,0.182140832586595,60000,10k to 100k
+OH,1691,1691|19|copies/l wastewater|raw wastewater,138,0.199518426806084,32000,10k to 100k
+NY,1365,1365|11|copies/l wastewater|raw wastewater,138,0.477848242366611,27434,10k to 100k
+NY,1445,1445|11|copies/l wastewater|raw wastewater,138,0.493411892893428,523765,100k to 1M
+NY,1442,1442|11|copies/l wastewater|raw wastewater,138,0.523846662054327,94095,10k to 100k
+WA,2065,2065|8|copies/l wastewater|raw wastewater,138,0.209133754602188,33000,10k to 100k
+WA,2068,2068|8|copies/l wastewater|raw wastewater,138,0.221543724539561,117072,100k to 1M
+WA,2067,2067|8|copies/l wastewater|raw wastewater,138,0.224125962060887,35812,10k to 100k
+WA,2042,2042|8|copies/l wastewater|raw wastewater,138,0.294377392240643,24180,10k to 100k
+WA,2053,2053|8|copies/l wastewater|raw wastewater,138,0.212019857246633,43000,10k to 100k
+NY,1443,1443|11|copies/l wastewater|raw wastewater,138,0.489854119821156,44876,10k to 100k
+OH,1557,1557|19|copies/l wastewater|raw wastewater,137,0.254639423989113,6000,under 10k
+OH,1537,1537|19|copies/l wastewater|raw wastewater,137,0.232514823433027,12000,10k to 100k
+OH,1534,1534|19|copies/l wastewater|raw wastewater,137,0.41140690656656,3500,under 10k
+OH,1602,1602|19|copies/l wastewater|raw wastewater,137,0.243793321078301,20000,10k to 100k
+OH,1592,1592|19|copies/l wastewater|raw wastewater,137,0.260538517925783,8500,under 10k
+NY,1278,1278|11|copies/l wastewater|raw wastewater,137,0.4156938990409,38207,10k to 100k
+NY,1282,1282|42|copies/l wastewater|raw wastewater,137,0.82069906214374,431141,100k to 1M
+WA,2064,2064|8|copies/l wastewater|raw wastewater,137,0.165781624667196,119790,100k to 1M
+WA,2061,2061|1|copies/g dry sludge|post grit removal,137,0.389582748496658,10150,10k to 100k
+AZ,65,65|4|copies/l wastewater|raw wastewater,137,0.38438701253913,8271,under 10k
+NY,1441,1441|11|copies/l wastewater|raw wastewater,137,0.483634798074518,78683,10k to 100k
+IN,514,514|0|copies/l wastewater|raw wastewater,136,0.182180372956572,5800,under 10k
+OH,1657,1657|19|copies/l wastewater|raw wastewater,136,0.204088945957225,29000,10k to 100k
+OH,1647,1647|19|copies/l wastewater|raw wastewater,136,0.183260551511933,47500,10k to 100k
+OH,1693,1693|19|copies/l wastewater|raw wastewater,136,0.296852279114943,6700,under 10k
+NY,1298,1298|31|copies/l wastewater|raw wastewater,136,1.09559147908818,16459,10k to 100k
+NY,1270,1270|11|copies/l wastewater|raw wastewater,136,0.54598933613568,26950,10k to 100k
+WY,2181,2181|1|copies/l wastewater|raw wastewater,136,0.17598563566063,74600,10k to 100k
+WV,2069,2069|1|copies/l wastewater|raw wastewater,136,0.43404565366627,4555,under 10k
+MO,1112,1112|2|copies/l wastewater|raw wastewater,136,0.560081552435484,8000,under 10k
+NY,1287,1287|42|copies/l wastewater|raw wastewater,136,0.371916053535028,83961,10k to 100k
+CA,100,100|1|copies/l wastewater|raw wastewater,136,0.344811500484594,15372,10k to 100k
+MI,913,913|1|copies/l wastewater|raw wastewater,136,0.183358190503235,125000,100k to 1M
+CT,268,268|1|copies/g dry sludge|post grit removal,136,0.144855286911827,140000,100k to 1M
+NY,1395,1395|11|copies/l wastewater|raw wastewater,135,0.577445621601958,207430,100k to 1M
+NY,1382,1382|11|copies/l wastewater|raw wastewater,135,0.838838965050781,4480,under 10k
+NY,1323,1323|11|copies/l wastewater|raw wastewater,135,0.415601000784986,487322,100k to 1M
+NY,1324,1324|11|copies/l wastewater|raw wastewater,135,0.507804968402906,155096,100k to 1M
+NY,1256,1256|11|copies/l wastewater|raw wastewater,135,0.537697064925581,31814,10k to 100k
+WA,2045,2045|8|copies/l wastewater|post grit removal,135,0.190702686469319,896000,100k to 1M
+WA,2058,2058|8|copies/l wastewater|post grit removal,135,0.202632620700056,288000,100k to 1M
+WA,2059,2059|8|copies/l wastewater|raw wastewater,135,0.267738978474737,173800,100k to 1M
+WA,2047,2047|8|copies/l wastewater|raw wastewater,135,0.250169183700145,21761,10k to 100k
+WA,2046,2046|8|copies/l wastewater|post grit removal,135,0.232900935860401,789000,100k to 1M
+WA,2052,2052|8|copies/l wastewater|post grit removal,135,0.170663421291588,295855,100k to 1M
+WA,2040,2040|8|copies/l wastewater|raw wastewater,135,0.282716820538738,73000,10k to 100k
+OR,1745,1745|1|copies/l wastewater|raw wastewater,135,0.355996606828727,45600,10k to 100k
+OH,1600,1600|19|copies/l wastewater|raw wastewater,134,0.225686340396161,18000,10k to 100k
+OH,1663,1663|19|copies/l wastewater|raw wastewater,134,0.284421914433805,8400,under 10k
+NY,1300,1300|31|copies/l wastewater|raw wastewater,134,1.42068654451908,4191,under 10k
+NY,1367,1367|11|copies/l wastewater|raw wastewater,134,0.568572360964342,42921,10k to 100k
+WA,2060,2060|8|copies/l wastewater|raw wastewater,134,0.346892799333508,7125,under 10k
+NY,1431,1431|1|copies/g dry sludge|post grit removal,134,0.346877452811044,90000,10k to 100k
+OH,1590,1590|19|copies/l wastewater|raw wastewater,133,0.262773200653023,8500,under 10k
+NY,1359,1359|11|copies/l wastewater|raw wastewater,133,0.740824879136555,50727,10k to 100k
+WY,2180,2180|1|copies/l wastewater|raw wastewater,133,0.412115366859057,8298,under 10k
+WA,2056,2056|8|copies/l wastewater|raw wastewater,133,0.24043897728351,37650,10k to 100k
+TX,2530,2530|1|copies/l wastewater|raw wastewater,133,0.35650523569762,16800,10k to 100k
+NY,1366,1366|11|copies/l wastewater|raw wastewater,133,0.460290521806414,36227,10k to 100k
+IA,543,543|2|copies/l wastewater|raw wastewater,132,0.1866334541821,110000,100k to 1M
+NY,1357,1357|11|copies/l wastewater|raw wastewater,132,0.719257593770596,242377,100k to 1M
+NY,1315,1315|11|copies/l wastewater|raw wastewater,132,0.708527720286593,15688,10k to 100k
+NY,1371,1371|11|copies/l wastewater|raw wastewater,132,0.453406294988199,6729,under 10k
+NY,1419,1419|22|copies/l wastewater|raw wastewater,132,0.440679027781666,5789,under 10k
+NY,1356,1356|11|copies/l wastewater|raw wastewater,132,0.707601969486026,39352,10k to 100k
+MT,1149,1149|999|copies/l wastewater|raw wastewater,132,0.834214601176196,8700,under 10k
+IL,472,472|1|copies/l wastewater|raw wastewater,132,0.332789827701417,26000,10k to 100k
+WY,2183,2183|1|copies/l wastewater|raw wastewater,132,0.242410120161608,12000,10k to 100k
+WA,2055,2055|8|copies/l wastewater|raw wastewater,132,0.284457830883731,35600,10k to 100k
+WA,2057,2057|8|copies/l wastewater|raw wastewater,132,0.336225744215715,20000,10k to 100k
+MO,1040,1040|2|copies/l wastewater|raw wastewater,132,0.533580819672125,3300,under 10k
+CA,93,93|2|copies/l wastewater|post grit removal,132,0.25068049481004,60000,10k to 100k
+GA,333,333|1|copies/l wastewater|raw wastewater,132,0.278796610120197,37256,10k to 100k
+CA,115,115|2|copies/l wastewater|raw wastewater,132,0.159902640366761,75000,10k to 100k
+CT,270,270|2|copies/l wastewater|raw wastewater,132,0.1988811838732,45878,10k to 100k
+PA,1764,1764|3|copies/l wastewater|raw wastewater,132,0.238473319090912,5191,under 10k
+PA,2429,2429|3|copies/l wastewater|raw wastewater,132,0.242409384142203,8255,under 10k
+ME,710,710|2|copies/l wastewater|post grit removal,131,0.538240944668508,1500,under 10k
+ME,716,716|2|copies/l wastewater|post grit removal,131,0.399230928616261,8700,under 10k
+ME,702,702|2|copies/l wastewater|post grit removal,131,0.29568256457042,8500,under 10k
+ME,722,722|2|copies/l wastewater|post grit removal,131,0.33135028941154,20000,10k to 100k
+NH,1183,1183|2|copies/l wastewater|post grit removal,131,0.306050359941556,6500,under 10k
+NY,1446,1446|11|copies/l wastewater|raw wastewater,131,0.471150472909563,26651,10k to 100k
+NY,1325,1325|11|copies/l wastewater|raw wastewater,131,0.513991562617259,43074,10k to 100k
+NY,1418,1418|22|copies/l wastewater|raw wastewater,131,0.457704518739027,7499,under 10k
+NY,1355,1355|11|copies/l wastewater|raw wastewater,131,0.598602765722142,16168,10k to 100k
+NY,2563,2563|11|copies/l wastewater|raw wastewater,131,0.677559600208488,6264,under 10k
+NY,1291,1291|11|copies/l wastewater|raw wastewater,131,0.892735781736998,3076,under 10k
+NY,1401,1401|11|copies/l wastewater|raw wastewater,131,0.501987421067039,10794,10k to 100k
+NY,1284,1284|42|copies/l wastewater|raw wastewater,131,0.898310818760493,17983,10k to 100k
+WA,2037,2037|8|copies/l wastewater|post grit removal,131,0.153124956203193,162100,100k to 1M
+MD,734,734|2|copies/l wastewater|raw wastewater,131,0.287484001272023,3000,under 10k
+TX,1858,1858|1|copies/g dry sludge|post grit removal,131,0.246406051547327,421700,100k to 1M
+NY,1432,1432|11|copies/l wastewater|raw wastewater,131,0.514233881898373,26599,10k to 100k
+FL,304,304|2|copies/l wastewater|post grit removal,131,0.0932840886221484,207000,100k to 1M
+VA,1987,1987|2|copies/l wastewater|post grit removal,131,0.196528265003819,60000,10k to 100k
+ME,698,698|2|copies/l wastewater|post grit removal,130,0.376159463418385,5000,under 10k
+NY,1397,1397|11|copies/l wastewater|raw wastewater,130,0.756345032169628,10890,10k to 100k
+WA,2039,2039|8|copies/l wastewater|raw wastewater,130,0.204787836515634,81140,10k to 100k
+MO,1046,1046|2|copies/l wastewater|raw wastewater,130,0.362803877162135,27000,10k to 100k
+CA,166,166|2|copies/l wastewater|post grit removal,130,0.387755831466111,39000,10k to 100k
+CA,162,162|2|copies/l wastewater|post grit removal,130,0.296078021306013,14465,10k to 100k
+LA,639,639|1|copies/g dry sludge|post grit removal,130,0.238319822344056,333406,100k to 1M
+PA,1790,1790|2|copies/l wastewater|post grit removal,130,0.298501590458819,13000,10k to 100k
+CA,128,128|2|copies/l wastewater|post grit removal,130,0.24726274906835,16000,10k to 100k
+MI,885,885|1|copies/l wastewater|raw wastewater,130,0.252301631627594,68000,10k to 100k
+MI,858,858|1|copies/l wastewater|raw wastewater,130,0.277757905790116,40000,10k to 100k
+MI,861,861|1|copies/l wastewater|post grit removal,130,0.170324425518509,265000,100k to 1M
+WA,2038,2038|8|copies/l wastewater|raw wastewater,130,0.230906204695719,120000,100k to 1M
+NY,1368,1368|11|copies/l wastewater|raw wastewater,130,0.528217285312745,8568,under 10k
+AR,68,68|2|copies/l wastewater|raw wastewater,129,0.302153731151572,19000,10k to 100k
+IA,535,535|2|copies/l wastewater|raw wastewater,129,0.161291835213595,75000,10k to 100k
+HI,357,357|2|copies/l wastewater|post grit removal,129,0.234696749820099,32604,10k to 100k
+NH,1198,1198|2|copies/l wastewater|post grit removal,129,0.446915926019733,6000,under 10k
+NY,1354,1354|11|copies/l wastewater|raw wastewater,129,0.677902723477538,30613,10k to 100k
+NY,1408,1408|11|copies/l wastewater|raw wastewater,129,0.614116351008062,6961,under 10k
+VA,2025,2025|2|copies/l wastewater|post grit removal,129,0.354408128259016,33458,10k to 100k
+TX,2527,2527|1|copies/l wastewater|raw wastewater,129,0.334850328161532,21500,10k to 100k
+PA,1792,1792|2|copies/l wastewater|post grit removal,129,0.352000714627149,13000,10k to 100k
+MI,857,857|1|copies/l wastewater|raw wastewater,129,0.284819641620018,7000,under 10k
+MI,884,884|1|copies/l wastewater|raw wastewater,129,0.227280574400949,15000,10k to 100k
+MI,921,921|1|copies/l wastewater|raw wastewater,129,0.275078039820962,3670,under 10k
+AR,80,80|2|copies/l wastewater|post grit removal,128,0.247951020247737,30377,10k to 100k
+AR,83,83|2|copies/l wastewater|raw wastewater,128,0.192621924743737,18463,10k to 100k
+NY,1361,1361|11|copies/l wastewater|raw wastewater,128,0.784286518902342,25965,10k to 100k
+MO,1076,1076|2|copies/l wastewater|raw wastewater,128,0.358568373525725,367300,100k to 1M
+TX,2528,2528|1|copies/l wastewater|raw wastewater,128,0.348591889266634,21500,10k to 100k
+NC,1460,1460|2|copies/l wastewater|post grit removal,128,0.271528315555747,10000,under 10k
+CA,112,112|2|copies/l wastewater|post grit removal,128,0.154250964559858,200000,100k to 1M
+PA,1768,1768|2|copies/l wastewater|raw wastewater,128,0.225509505168095,45000,10k to 100k
+NY,1412,1412|11|copies/l wastewater|raw wastewater,127,0.615990420746118,5162,under 10k
+MI,859,859|1|copies/l wastewater|raw wastewater,127,0.30759988824196,41000,10k to 100k
+AL,9,9|2|copies/l wastewater|post grit removal,126,0.292479457615318,70000,10k to 100k
+MS,1033,1033|1|copies/g dry sludge|post grit removal,126,0.330294999073842,19008,10k to 100k
+MS,1034,1034|1|copies/g dry sludge|post grit removal,126,0.258007732427191,34333,10k to 100k
+MN,1023,1023|101|copies/l wastewater|raw wastewater,126,0.557682554059281,5879,under 10k
+IA,2212,2212|1|copies/l wastewater|raw wastewater,126,0.189401524377682,141344,100k to 1M
+NY,1444,1444|11|copies/l wastewater|raw wastewater,126,0.503312538620693,31046,10k to 100k
+NY,1254,1254|11|copies/l wastewater|raw wastewater,126,0.568385339543484,38726,10k to 100k
+MN,1008,1008|101|copies/l wastewater|raw wastewater,126,0.205207846833564,21015,10k to 100k
+NY,1285,1285|42|copies/l wastewater|raw wastewater,126,0.880681199495021,24461,10k to 100k
+CA,160,160|2|copies/l wastewater|raw wastewater,126,0.422747898074982,6031,under 10k
+GA,353,353|1|copies/l wastewater|post grit removal,126,0.281728815839877,198000,100k to 1M
+MO,1039,1039|2|copies/l wastewater|raw wastewater,126,0.363926897748969,11500,10k to 100k
+NY,1339,1339|42|copies/l wastewater|raw wastewater,126,0.946068033171505,48196,10k to 100k
+FL,324,324|2|copies/l wastewater|post grit removal,125,0.212354891853957,95000,10k to 100k
+SD,1829,1829|2|copies/l wastewater|post grit removal,125,0.221734925666807,14000,10k to 100k
+MA,740,740|2|copies/l wastewater|post grit removal,125,0.326679527936314,55000,10k to 100k
+WA,2041,2041|8|copies/l wastewater|raw wastewater,125,0.393146687909754,8475,under 10k
+SC,1820,1820|2|copies/l wastewater|post grit removal,125,0.288765569532552,48000,10k to 100k
+MI,782,782|1|copies/l wastewater|raw wastewater,125,0.415472238434072,15000,10k to 100k
+MI,779,779|1|copies/l wastewater|raw wastewater,125,0.268547909867642,6546,under 10k
+ME,708,708|2|copies/l wastewater|post grit removal,124,0.415920147628984,7000,under 10k
+NH,1195,1195|2|copies/l wastewater|raw wastewater,124,0.284969406912663,40000,10k to 100k
+WV,2084,2084|1|copies/l wastewater|raw wastewater,124,0.738642471081541,1091,under 10k
+NY,1297,1297|11|copies/l wastewater|raw wastewater,124,0.486692289824131,23379,10k to 100k
+CA,131,131|1|copies/l wastewater|raw wastewater,124,0.157796863660439,50000,10k to 100k
+MI,922,922|1|copies/l wastewater|raw wastewater,124,0.198685861433153,20000,10k to 100k
+MI,792,792|1|copies/l wastewater|post grit removal,124,0.245776777464265,7900,under 10k
+MI,946,946|1|copies/l wastewater|post grit removal,124,0.193741477200218,40000,10k to 100k
+MI,768,768|1|copies/l wastewater|post grit removal,124,0.266591771643876,5500,under 10k
+MI,923,923|1|copies/l wastewater|raw wastewater,124,0.188256450891959,25000,10k to 100k
+NY,1439,1439|11|copies/l wastewater|raw wastewater,124,0.778284977556532,8931,under 10k
+AK,14,14|2|copies/l wastewater|post grit removal,123,0.333458870451905,23000,10k to 100k
+NH,1188,1188|2|copies/l wastewater|raw wastewater,123,0.147387229665534,172000,100k to 1M
+NY,1346,1346|11|copies/l wastewater|raw wastewater,123,0.551307201483479,27849,10k to 100k
+NY,1410,1410|11|copies/l wastewater|raw wastewater,123,0.582232089320406,5941,under 10k
+OK,1706,1706|1|copies/l wastewater|raw wastewater,123,0.290131399973082,442168,100k to 1M
+NY,1429,1429|11|copies/l wastewater|raw wastewater,123,0.762472362256491,3750,under 10k
+LA,655,655|1|copies/g dry sludge|post grit removal,123,0.272360176054956,50591,10k to 100k
+NC,1504,1504|2|copies/l wastewater|post grit removal,123,0.24635494331777,26000,10k to 100k
+MI,773,773|1|copies/l wastewater|post grit removal,123,0.196709857087766,20000,10k to 100k
+MI,769,769|1|copies/l wastewater|raw wastewater,123,0.355986578174783,8320,under 10k
+IA,2462,2462|1|copies/l wastewater|raw wastewater,122,0.388763847336702,5904,under 10k
+NH,1185,1185|2|copies/l wastewater|raw wastewater,122,0.379865435179965,10000,under 10k
+NH,1197,1197|2|copies/l wastewater|raw wastewater,122,0.332962886019167,14638,10k to 100k
+NH,1189,1189|2|copies/l wastewater|raw wastewater,122,0.418847964128203,26632,10k to 100k
+NY,1304,1304|11|copies/l wastewater|raw wastewater,122,0.535078705617709,13924,10k to 100k
+NH,1186,1186|2|copies/l wastewater|raw wastewater,122,0.299756634295511,11000,10k to 100k
+OK,1714,1714|1|copies/l wastewater|raw wastewater,122,0.471701712473552,11998,10k to 100k
+TX,1867,1867|2|copies/l wastewater|post grit removal,122,0.180357727447698,115000,100k to 1M
+NY,1262,1262|11|copies/l wastewater|raw wastewater,122,0.580466773231782,18085,10k to 100k
+NY,1375,1375|31|copies/l wastewater|raw wastewater,122,1.5161815362256,6191,under 10k
+NH,1184,1184|2|copies/l wastewater|raw wastewater,122,0.210922442018943,30000,10k to 100k
+HI,362,362|2|copies/l wastewater|raw wastewater,121,0.253891606144892,19000,10k to 100k
+NH,1193,1193|2|copies/l wastewater|raw wastewater,121,0.418003834048217,3500,under 10k
+NY,1272,1272|11|copies/l wastewater|raw wastewater,121,0.681345401504402,3581,under 10k
+WY,2184,2184|2|copies/l wastewater|post grit removal,121,0.207865834015657,13000,10k to 100k
+NY,1266,1266|11|copies/l wastewater|raw wastewater,121,0.523456244395071,20893,10k to 100k
+MI,891,891|1|copies/l wastewater|raw wastewater,121,0.384241221559821,3460,under 10k
+IA,2246,2246|1|copies/l wastewater|raw wastewater,120,0.269672427846986,137210,100k to 1M
+NY,1430,1430|11|copies/l wastewater|raw wastewater,120,0.785755103155387,9770,under 10k
+NY,1277,1277|11|copies/l wastewater|raw wastewater,120,0.690393610286385,21516,10k to 100k
+MT,1144,1144|999|copies/l wastewater|raw wastewater,120,0.497574936092926,10000,under 10k
+WV,2088,2088|1|copies/l wastewater|raw wastewater,120,0.545097774864399,5515,under 10k
+NH,1192,1192|2|copies/l wastewater|raw wastewater,120,0.230973502306183,20000,10k to 100k
+MO,1063,1063|2|copies/l wastewater|raw wastewater,120,0.460027057524739,7936,under 10k
+TX,1868,1868|2|copies/l wastewater|post grit removal,120,0.279671432705793,115000,100k to 1M
+TX,1917,1917|2|copies/l wastewater|raw wastewater,120,0.311972648589613,30000,10k to 100k
+CT,272,272|2|copies/l wastewater|raw wastewater,120,0.156103576137955,52268,10k to 100k
+PA,2428,2428|3|copies/l wastewater|raw wastewater,120,0.20276803407161,53620,10k to 100k
+MI,990,990|1|copies/l wastewater|post grit removal,120,0.351864031754034,10450,10k to 100k
+HI,361,361|2|copies/l wastewater|raw wastewater,119,0.222450635549326,47000,10k to 100k
+HI,358,358|2|copies/l wastewater|post grit removal,119,0.201241386945392,101000,100k to 1M
+NY,1305,1305|11|copies/l wastewater|raw wastewater,119,0.501825516885637,26270,10k to 100k
+NY,1405,1405|11|copies/l wastewater|raw wastewater,119,0.535300913035034,78444,10k to 100k
+NY,1398,1398|11|copies/l wastewater|raw wastewater,119,0.643716413883178,4115,under 10k
+NY,1389,1389|11|copies/l wastewater|raw wastewater,119,0.446166942361291,79699,10k to 100k
+NY,1261,1261|11|copies/l wastewater|raw wastewater,119,0.656228231409941,38037,10k to 100k
+WV,2075,2075|1|copies/l wastewater|raw wastewater,119,0.490079259453013,564,under 10k
+NY,1404,1404|11|copies/l wastewater|raw wastewater,119,0.479833634161938,152482,100k to 1M
+CA,102,102|1|copies/l wastewater|raw wastewater,119,0.208519591803933,650000,100k to 1M
+NC,1490,1490|2|copies/l wastewater|post grit removal,119,0.262195963955077,32000,10k to 100k
+CT,278,278|2|copies/l wastewater|post grit removal,119,0.264938213580876,41000,10k to 100k
+HI,369,369|2|copies/l wastewater|post grit removal,118,0.231537487513531,58900,10k to 100k
+HI,367,367|2|copies/l wastewater|post grit removal,118,0.16738022660247,46800,10k to 100k
+HI,368,368|2|copies/l wastewater|post grit removal,118,0.172059743575709,50700,10k to 100k
+NY,1314,1314|11|copies/l wastewater|raw wastewater,118,0.658695822823454,4730,under 10k
+NY,1369,1369|11|copies/l wastewater|raw wastewater,118,0.666633286007787,6563,under 10k
+NY,1313,1313|11|copies/l wastewater|raw wastewater,118,0.632700375725911,3953,under 10k
+NY,1381,1381|11|copies/l wastewater|raw wastewater,118,0.919241970237401,19383,10k to 100k
+VA,1993,1993|2|copies/l wastewater|post grit removal,118,0.229812310662971,63000,10k to 100k
+MD,726,726|2|copies/l wastewater|post grit removal,118,0.379707664513395,89319,10k to 100k
+MD,731,731|2|copies/l wastewater|post grit removal,118,0.173568180125299,78365,10k to 100k
+OK,1696,1696|1|copies/l wastewater|raw wastewater,118,0.474322120613546,24623,10k to 100k
+CA,180,180|1|copies/g dry sludge|post grit removal,118,0.224586287956458,60000,10k to 100k
+NC,1491,1491|2|copies/l wastewater|post grit removal,118,0.198900041270009,21000,10k to 100k
+OK,1695,1695|1|copies/l wastewater|raw wastewater,118,0.424225324096118,18589,10k to 100k
+ME,703,703|2|copies/l wastewater|post grit removal,117,0.318869623261711,6000,under 10k
+IA,2634,2634|1|copies/l wastewater|raw wastewater,117,0.336957106640718,520000,100k to 1M
+OH,1687,1687|19|copies/l wastewater|raw wastewater,117,0.327119612341648,15284,10k to 100k
+MD,729,729|2|copies/l wastewater|post grit removal,117,0.158567621341941,150078,100k to 1M
+MD,730,730|2|copies/l wastewater|post grit removal,117,0.198754361085081,22660,10k to 100k
+NY,1370,1370|11|copies/l wastewater|raw wastewater,117,0.743270487307843,28914,10k to 100k
+CA,136,136|1|copies/l wastewater|raw wastewater,117,0.192289053724805,108444,100k to 1M
+GA,332,332|1|copies/l wastewater|raw wastewater,117,0.278705882439603,66000,10k to 100k
+NM,1243,1243|2|copies/l wastewater|post grit removal,117,0.227232002530129,87000,10k to 100k
+NY,1327,1327|11|copies/l wastewater|raw wastewater,117,0.502001427136745,19679,10k to 100k
+NC,1495,1495|2|copies/l wastewater|post grit removal,116,0.418101056944376,10000,under 10k
+NY,1394,1394|11|copies/l wastewater|raw wastewater,116,0.406447592924552,53437,10k to 100k
+NY,1406,1406|11|copies/l wastewater|raw wastewater,116,0.837123416779633,5326,under 10k
+IL,480,480|1|copies/l wastewater|raw wastewater,116,0.43820741880497,6814,under 10k
+WI,2207,2207|2|copies/l wastewater|raw wastewater,116,0.274096687547141,4264,under 10k
+WV,2091,2091|1|copies/l wastewater|raw wastewater,116,0.40674721519585,8168,under 10k
+WA,2033,2033|8|copies/l wastewater|raw wastewater,116,0.267094821926632,15000,10k to 100k
+NY,1384,1384|52|copies/l wastewater|raw wastewater,116,0.369754834117822,894311,100k to 1M
+NY,1309,1309|52|copies/l wastewater|raw wastewater,116,0.235457479352704,647635,100k to 1M
+NY,1308,1308|52|copies/l wastewater|raw wastewater,116,0.204293014508675,318262,100k to 1M
+NY,1311,1311|52|copies/l wastewater|raw wastewater,116,0.25584582796597,923524,100k to 1M
+NY,1388,1388|52|copies/l wastewater|raw wastewater,116,0.183542588490174,1173448,over 1M
+NY,1251,1251|52|copies/l wastewater|raw wastewater,116,0.156602137933687,781885,100k to 1M
+NY,1310,1310|52|copies/l wastewater|raw wastewater,116,0.168257386613315,1227810,over 1M
+MD,728,728|2|copies/l wastewater|post grit removal,116,0.288773638808841,11802,10k to 100k
+MO,1091,1091|2|copies/l wastewater|raw wastewater,116,0.414323100906644,3979,under 10k
+CA,177,177|2|copies/l wastewater|primary sludge,116,0.188432717757175,164000,100k to 1M
+AR,70,70|2|copies/l wastewater|raw wastewater,116,0.356540236459219,38000,10k to 100k
+CA,178,178|2|copies/l wastewater|post grit removal,116,0.165823407734432,94000,10k to 100k
+MO,1116,1116|2|copies/l wastewater|raw wastewater,116,0.405468187052144,58777,10k to 100k
+NY,1263,1263|11|copies/l wastewater|raw wastewater,116,0.7000873685882,6734,under 10k
+NH,1187,1187|2|copies/l wastewater|raw wastewater,115,0.36037083060058,7000,under 10k
+NY,1279,1279|11|copies/l wastewater|raw wastewater,115,0.516212626060487,13856,10k to 100k
+NY,1283,1283|42|copies/l wastewater|raw wastewater,115,0.888663202218199,6908,under 10k
+MN,994,994|101|copies/l wastewater|raw wastewater,115,0.430071125416229,10787,10k to 100k
+NM,1226,1226|2|copies/l wastewater|post grit removal,115,0.118233344806982,650000,100k to 1M
+CA,101,101|2|copies/l wastewater|post grit removal,115,0.238319734022575,30000,10k to 100k
+MO,1117,1117|2|copies/l wastewater|raw wastewater,115,0.310376979611147,47758,10k to 100k
+CA,161,161|2|copies/l wastewater|post grit removal,115,0.351292055032025,15000,10k to 100k
+NY,1307,1307|11|copies/l wastewater|raw wastewater,114,0.813983790989052,4077,under 10k
+NY,1312,1312|52|copies/l wastewater|raw wastewater,114,0.25420147195385,257556,100k to 1M
+MD,727,727|2|copies/l wastewater|post grit removal,114,0.368956348512591,91838,10k to 100k
+OK,2204,2204|1|copies/l wastewater|raw wastewater,114,0.483170710364975,6623,under 10k
+CA,108,108|1|copies/l wastewater|raw wastewater,114,0.279192950420303,56000,10k to 100k
+VT,1976,1976|2|copies/l wastewater|raw wastewater,114,0.598640299941192,6000,under 10k
+MI,831,831|1|copies/l wastewater|post grit removal,114,0.449931653205938,5000,under 10k
+NE,1152,1152|3|copies/l wastewater|raw wastewater,113,0.281735734053025,24692,10k to 100k
+NE,1174,1174|3|copies/l wastewater|raw wastewater,113,0.19126577477579,15932,10k to 100k
+NE,1153,1153|3|copies/l wastewater|raw wastewater,113,0.210873755859291,33790,10k to 100k
+NE,1169,1169|3|copies/l wastewater|raw wastewater,113,0.25171389691212,27000,10k to 100k
+OH,1598,1598|19|copies/l wastewater|raw wastewater,113,0.192795224760695,17864,10k to 100k
+NY,1244,1244|11|copies/l wastewater|raw wastewater,113,0.688165713801292,80922,10k to 100k
+NY,1392,1392|52|copies/l wastewater|raw wastewater,113,0.269082798265294,224516,100k to 1M
+OK,1711,1711|1|copies/l wastewater|raw wastewater,113,0.329261901835005,181670,100k to 1M
+NY,1437,1437|11|copies/l wastewater|raw wastewater,113,0.675974029012688,12260,10k to 100k
+KY,585,585|0|copies/l wastewater|raw wastewater,113,0.224788792050645,67233,10k to 100k
+KY,581,581|0|copies/l wastewater|raw wastewater,113,0.295500391196627,7500,under 10k
+MI,952,952|1|copies/l wastewater|raw wastewater,113,0.320726606857041,3000,under 10k
+NY,1425,1425|11|copies/l wastewater|raw wastewater,113,0.56786417735507,4925,under 10k
+MO,1058,1058|2|copies/l wastewater|raw wastewater,113,0.253322084741464,35300,10k to 100k
+ME,714,714|2|copies/l wastewater|raw wastewater,112,0.635942868727252,1000,under 10k
+NE,1176,1176|3|copies/l wastewater|raw wastewater,112,0.278167779733924,8000,under 10k
+NY,1269,1269|11|copies/l wastewater|raw wastewater,112,0.772659637500422,6374,under 10k
+NY,1338,1338|42|copies/l wastewater|raw wastewater,112,0.82286050701429,38971,10k to 100k
+NY,2561,2561|42|copies/l wastewater|raw wastewater,112,0.535212107052143,71131,10k to 100k
+NY,1296,1296|11|copies/l wastewater|raw wastewater,112,0.732130956369897,7175,under 10k
+NY,1435,1435|11|copies/l wastewater|raw wastewater,112,0.643359600454792,23462,10k to 100k
+MT,1150,1150|999|copies/l wastewater|raw wastewater,112,0.25998342280412,35000,10k to 100k
+MA,743,743|7|copies/l wastewater|raw wastewater,112,0.123324843711116,1375228,over 1M
+MO,1081,1081|2|copies/l wastewater|post grit removal,112,0.362749317373489,48000,10k to 100k
+KY,562,562|0|copies/l wastewater|raw wastewater,112,0.202930047209162,28837,10k to 100k
+CT,271,271|2|copies/l wastewater|raw wastewater,112,0.193895339697013,72914,10k to 100k
+NY,1399,1399|11|copies/l wastewater|raw wastewater,112,0.481148867077313,14475,10k to 100k
+AR,71,71|2|copies/l wastewater|post grit removal,111,0.268062386673062,25000,10k to 100k
+ME,709,709|2|copies/l wastewater|raw wastewater,111,0.398202782963757,2222,under 10k
+NE,1156,1156|3|copies/l wastewater|raw wastewater,111,0.209542552300717,200000,100k to 1M
+NE,1172,1172|3|copies/l wastewater|raw wastewater,111,0.154364268636416,600000,100k to 1M
+NE,1171,1171|3|copies/l wastewater|raw wastewater,111,0.265864549327928,23000,10k to 100k
+NY,1448,1448|11|copies/l wastewater|raw wastewater,111,0.816830069543278,3448,under 10k
+NY,1391,1391|52|copies/l wastewater|raw wastewater,111,0.250153509340471,243910,100k to 1M
+NY,1385,1385|52|copies/l wastewater|raw wastewater,111,0.176635690967529,735054,100k to 1M
+OK,1710,1710|1|copies/l wastewater|raw wastewater,111,0.33132170023949,112025,100k to 1M
+MO,1068,1068|2|copies/l wastewater|raw wastewater,111,0.399363215240218,9118,under 10k
+NE,1155,1155|3|copies/l wastewater|raw wastewater,110,0.329513063367709,28000,10k to 100k
+NY,1400,1400|11|copies/l wastewater|raw wastewater,110,0.482546104204906,4705,under 10k
+NY,1402,1402|11|copies/l wastewater|raw wastewater,110,0.42441512241395,22552,10k to 100k
+WV,2090,2090|1|copies/l wastewater|raw wastewater,110,0.466645579906216,36000,10k to 100k
+NY,1386,1386|52|copies/l wastewater|raw wastewater,110,0.294549100375844,117991,100k to 1M
+CA,2199,2199|2|copies/l wastewater|post grit removal,110,0.264973748294664,13754,10k to 100k
+NY,1440,1440|11|copies/l wastewater|raw wastewater,110,0.675466783083876,5145,under 10k
+NE,1158,1158|3|copies/l wastewater|post grit removal,109,0.167807005731617,52000,10k to 100k
+NY,1337,1337|52|copies/l wastewater|raw wastewater,109,0.218521820268333,649549,100k to 1M
+CA,94,94|1|copies/l wastewater|raw wastewater,109,0.19348933245491,740000,100k to 1M
+KY,578,578|0|copies/l wastewater|raw wastewater,109,0.226979810005813,37000,10k to 100k
+MI,910,910|1|copies/l wastewater|post grit removal,109,0.343867340217253,21000,10k to 100k
+MI,945,945|1|copies/l wastewater|post grit removal,109,0.339725432712441,6300,under 10k
+MI,814,814|1|copies/l wastewater|raw wastewater,109,0.319928694488095,4000,under 10k
+TX,1866,1866|2|copies/l wastewater|raw wastewater,108,0.206236200247317,15000,10k to 100k
+NY,1424,1424|11|copies/l wastewater|raw wastewater,108,0.757123470158839,6639,under 10k
+NY,1264,1264|11|copies/l wastewater|raw wastewater,107,0.671052442492943,5532,under 10k
+VA,1978,1978|2|copies/l wastewater|post grit removal,107,0.474520270057322,15000,10k to 100k
+MI,888,888|1|copies/l wastewater|post grit removal,107,0.208888911458997,8680,under 10k
+NY,1380,1380|11|copies/l wastewater|raw wastewater,106,0.443111695442451,8849,under 10k
+NY,1247,1247|11|copies/l wastewater|raw wastewater,106,0.737433115758979,109426,100k to 1M
+NY,1449,1449|11|copies/l wastewater|raw wastewater,106,0.781322814019011,5339,under 10k
+OR,1726,1726|1|copies/l wastewater|raw wastewater,106,0.273766581727931,30000,10k to 100k
+NY,1276,1276|11|copies/l wastewater|raw wastewater,105,0.713501274037022,14525,10k to 100k
+WY,2208,2208|1|copies/l wastewater|raw wastewater,105,0.252789601182371,32363,10k to 100k
+WY,2209,2209|1|copies/l wastewater|raw wastewater,105,0.213460421246033,32000,10k to 100k
+WV,2085,2085|1|copies/l wastewater|raw wastewater,105,0.725040214332401,610,under 10k
+KY,2210,2210|0|copies/l wastewater|raw wastewater,105,0.268797196124948,230259,100k to 1M
+MI,794,794|1|copies/l wastewater|raw wastewater,105,0.161994393348784,95000,10k to 100k
+MI,966,966|1|copies/l wastewater|post grit removal,105,0.135546079563192,330000,100k to 1M
+MO,1053,1053|2|copies/l wastewater|raw wastewater,105,0.237443395438327,20000,10k to 100k
+AK,16,16|2|copies/l wastewater|raw wastewater,104,0.333804648407449,22000,10k to 100k
+NY,1258,1258|11|copies/l wastewater|raw wastewater,104,0.474378708393297,12616,10k to 100k
+NY,1316,1316|11|copies/l wastewater|raw wastewater,104,0.633061709751686,5361,under 10k
+KY,583,583|0|copies/l wastewater|raw wastewater,104,0.338783447178763,32160,10k to 100k
+NY,1317,1317|11|copies/l wastewater|raw wastewater,104,0.733831393810421,3288,under 10k
+NY,1362,1362|11|copies/l wastewater|raw wastewater,103,0.594942339032637,17936,10k to 100k
+RI,2232,2232|2|copies/l wastewater|post grit removal,103,0.466744573326995,5000,under 10k
+TX,1914,1914|2|copies/l wastewater|post grit removal,103,0.162984736904845,539116,100k to 1M
+TX,1915,1915|2|copies/l wastewater|raw wastewater,103,0.121502078317877,529541,100k to 1M
+SC,1819,1819|2|copies/l wastewater|post grit removal,103,0.336743979473491,12000,10k to 100k
+NC,1471,1471|1|copies/l wastewater|raw wastewater,103,0.191333490760326,43633,10k to 100k
+MA,741,741|2|copies/l wastewater|raw wastewater,103,0.154377434052826,228285,100k to 1M
+MO,1067,1067|2|copies/l wastewater|raw wastewater,103,0.284647601045943,151966,100k to 1M
+ME,713,713|2|copies/l wastewater|post grit removal,102,0.309956719573677,20000,10k to 100k
+NY,1396,1396|11|copies/l wastewater|raw wastewater,102,0.62334217434872,12676,10k to 100k
+NY,1246,1246|11|copies/l wastewater|raw wastewater,102,0.452284916647595,31023,10k to 100k
+CA,2347,2347|1|copies/g dry sludge|post grit removal,102,0.196327640229002,97000,10k to 100k
+SC,1816,1816|2|copies/l wastewater|post grit removal,102,0.378770663953173,12000,10k to 100k
+OK,1712,1712|1|copies/l wastewater|raw wastewater,102,0.366210932130761,147101,100k to 1M
+MN,995,995|101|copies/l wastewater|raw wastewater,101,0.510639944821362,49117,10k to 100k
+CO,205,205|4|copies/l wastewater|raw wastewater,101,0.335776653520609,89383,10k to 100k
+CO,223,223|4|copies/l wastewater|raw wastewater,101,0.442665753221663,102204,100k to 1M
+WI,2107,2107|2|copies/l wastewater|raw wastewater,101,0.154176536472297,43000,10k to 100k
+WI,2108,2108|2|copies/l wastewater|raw wastewater,101,0.151019946666985,189000,100k to 1M
+CO,224,224|4|copies/l wastewater|raw wastewater,101,0.507246530844475,303855,100k to 1M
+CO,260,260|4|copies/l wastewater|raw wastewater,101,0.363398466497329,35643,10k to 100k
+WY,2780,2780|1|copies/l wastewater|raw wastewater,101,0.211075497926416,32000,10k to 100k
+CO,203,203|4|copies/l wastewater|raw wastewater,101,0.329990596537851,247443,100k to 1M
+CO,252,252|4|copies/l wastewater|raw wastewater,101,0.351997012636131,96515,10k to 100k
+CO,246,246|4|copies/l wastewater|raw wastewater,100,0.543130362731068,29643,10k to 100k
+NE,1160,1160|3|copies/l wastewater|raw wastewater,100,0.336333458272871,3700,under 10k
+CO,249,249|4|copies/l wastewater|raw wastewater,100,0.461277526698075,5500,under 10k
+CO,229,229|4|copies/l wastewater|raw wastewater,100,0.476987231149207,16714,10k to 100k
+NY,1321,1321|11|copies/l wastewater|raw wastewater,100,0.618899587142477,9207,under 10k
+CO,264,264|4|copies/l wastewater|raw wastewater,100,0.350572138937626,83319,10k to 100k
+WI,2171,2171|2|copies/l wastewater|raw wastewater,100,0.151428622593737,51000,10k to 100k
+WI,2154,2154|2|copies/l wastewater|raw wastewater,100,0.17040763766583,139000,100k to 1M
+MA,752,752|7|copies/l wastewater|raw wastewater,100,0.0876632890883323,1075656,over 1M
+CO,195,195|4|copies/l wastewater|raw wastewater,100,0.389620410702515,268004,100k to 1M
+KY,2236,2236|1|copies/l wastewater|raw wastewater,100,0.197849584719462,121386,100k to 1M
+NY,1255,1255|11|copies/l wastewater|raw wastewater,100,0.321305215308463,17760,10k to 100k
+KY,2238,2238|1|copies/l wastewater|raw wastewater,100,0.210917924466875,164960,100k to 1M
+DC,300,300|2|copies/l wastewater|post grit removal,99,0.252395015087945,1600000,over 1M
+SC,1823,1823|1|copies/l wastewater|raw wastewater,99,0.306514684002856,8825,under 10k
+NY,1387,1387|52|copies/l wastewater|raw wastewater,99,0.208807802570435,457817,100k to 1M
+SC,1825,1825|1|copies/l wastewater|raw wastewater,99,0.228404084613477,60000,10k to 100k
+CA,2348,2348|1|copies/g dry sludge|post grit removal,99,0.167834589382565,130000,100k to 1M
+CO,255,255|4|copies/l wastewater|raw wastewater,99,0.408197679775979,15000,10k to 100k
+CO,213,213|4|copies/l wastewater|raw wastewater,99,0.450887983177153,60571,10k to 100k
+MI,786,786|1|copies/l wastewater|post grit removal,99,0.286816680371247,3042,under 10k
+CO,201,201|4|copies/l wastewater|raw wastewater,98,0.480316854628117,18364,10k to 100k
+IN,530,530|0|copies/l wastewater|raw wastewater,98,0.270636985178364,60000,10k to 100k
+CO,232,232|4|copies/l wastewater|raw wastewater,98,0.504870343143921,23429,10k to 100k
+CO,198,198|4|copies/l wastewater|raw wastewater,98,0.343801997363625,345454,100k to 1M
+CO,199,199|4|copies/l wastewater|raw wastewater,98,0.334930287686085,709904,100k to 1M
+CO,253,253|4|copies/l wastewater|raw wastewater,98,0.365456252602867,43741,10k to 100k
+CT,275,275|2|copies/l wastewater|post grit removal,98,0.14355787439194,233000,100k to 1M
+NY,1407,1407|11|copies/l wastewater|raw wastewater,98,0.739248449819574,3656,under 10k
+NY,1377,1377|11|copies/l wastewater|raw wastewater,98,0.540201280992188,12117,10k to 100k
+IN,522,522|0|copies/l wastewater|raw wastewater,97,0.281772413813908,28350,10k to 100k
+IN,507,507|0|copies/l wastewater|raw wastewater,97,0.160188516860533,67000,10k to 100k
+FL,322,322|2|copies/l wastewater|raw wastewater,97,0.21714762829485,100000,10k to 100k
+NY,1319,1319|11|copies/l wastewater|raw wastewater,97,0.840132913755964,4908,under 10k
+NY,1293,1293|11|copies/l wastewater|raw wastewater,97,0.837238977828486,3263,under 10k
+MA,757,757|2|copies/l wastewater|raw wastewater,97,0.160218007620839,42000,10k to 100k
+CO,242,242|4|copies/l wastewater|raw wastewater,97,0.401745826171913,89286,10k to 100k
+ID,2287,2287|2|copies/l wastewater|raw wastewater,97,0.327582148929546,25500,10k to 100k
+CA,168,168|2|copies/l wastewater|raw wastewater,97,0.163252218511933,150000,100k to 1M
+KY,2234,2234|1|copies/l wastewater|raw wastewater,97,0.218424041094008,21654,10k to 100k
+IN,518,518|0|copies/l wastewater|raw wastewater,97,0.166849592531265,28000,10k to 100k
+IN,532,532|0|copies/l wastewater|raw wastewater,96,0.245188656688993,36000,10k to 100k
+IN,531,531|0|copies/l wastewater|raw wastewater,96,0.203569769198777,58500,10k to 100k
+NY,1318,1318|11|copies/l wastewater|raw wastewater,96,0.686148269669343,4843,under 10k
+AZ,54,54|4|copies/l wastewater|raw wastewater,96,0.494381509291757,25369,10k to 100k
+NY,2564,2564|22|copies/l wastewater|raw wastewater,96,0.270929124612072,33939,10k to 100k
+SC,1817,1817|1|copies/l wastewater|raw wastewater,96,0.241809981928094,30000,10k to 100k
+CA,155,155|2|copies/l wastewater|raw wastewater,96,0.179396384457541,68000,10k to 100k
+CA,169,169|2|copies/l wastewater|post grit removal,96,0.270547315009206,27000,10k to 100k
+NE,1170,1170|3|copies/l wastewater|primary effluent,95,0.375890914532414,3800,under 10k
+CO,2364,2364|4|copies/l wastewater|raw wastewater,95,0.488201212121695,40071,10k to 100k
+NY,1373,1373|31|copies/l wastewater|raw wastewater,95,1.661077728248,6278,under 10k
+TX,1906,1906|1|copies/l wastewater|raw wastewater,95,0.361175933605956,203344,100k to 1M
+LA,632,632|1|copies/l wastewater|raw wastewater,95,0.172769660881089,14566,10k to 100k
+LA,687,687|1|copies/l wastewater|raw wastewater,95,0.218952574015712,30000,10k to 100k
+LA,674,674|1|copies/l wastewater|raw wastewater,95,0.265661268106567,9700,under 10k
+LA,686,686|1|copies/l wastewater|raw wastewater,95,0.246791931240561,50000,10k to 100k
+GA,344,344|1|copies/l wastewater|raw wastewater,95,0.296689798200027,17000,10k to 100k
+TX,1913,1913|1|copies/l wastewater|raw wastewater,94,0.264015714259097,1000000,100k to 1M
+LA,676,676|1|copies/l wastewater|raw wastewater,94,0.321686918420489,16779,10k to 100k
+CT,269,269|2|copies/l wastewater|post grit removal,94,0.186147377248007,85000,10k to 100k
+AK,2340,2340|2|copies/l wastewater|raw wastewater,93,0.26701725090963,92000,10k to 100k
+NE,1168,1168|3|copies/l wastewater|post grit removal,93,0.270245153026846,24000,10k to 100k
+IN,516,516|0|copies/l wastewater|raw wastewater,93,0.276833468741967,21600,10k to 100k
+NY,2567,2567|11|copies/l wastewater|raw wastewater,93,0.573675926895444,33358,10k to 100k
+NY,1245,1245|11|copies/l wastewater|raw wastewater,93,0.720905398964214,21281,10k to 100k
+MO,1113,1113|2|copies/l wastewater|raw wastewater,93,0.361336581234136,10500,10k to 100k
+TX,2276,2276|1|copies/l wastewater|raw wastewater,93,0.310541742583313,18000,10k to 100k
+CA,124,124|1|copies/g dry sludge|post grit removal,93,0.243832562774231,42000,10k to 100k
+LA,635,635|1|copies/l wastewater|raw wastewater,93,0.321215806303629,12342,10k to 100k
+LA,636,636|1|copies/l wastewater|raw wastewater,93,0.264375878284904,7477,under 10k
+CT,267,267|2|copies/l wastewater|raw wastewater,93,0.1957312434008,100000,10k to 100k
+CT,276,276|2|copies/l wastewater|raw wastewater,93,0.169370681590827,115000,100k to 1M
+IN,500,500|0|copies/l wastewater|raw wastewater,92,0.200858313906364,315000,100k to 1M
+OH,1587,1587|19|copies/l wastewater|raw wastewater,92,0.269734779964684,76000,10k to 100k
+OH,1546,1546|19|copies/l wastewater|raw wastewater,92,0.205634408666345,24303,10k to 100k
+OH,1606,1606|19|copies/l wastewater|raw wastewater,92,0.20551003106186,54500,10k to 100k
+OH,1558,1558|19|copies/l wastewater|raw wastewater,92,0.2666673222425,46160,10k to 100k
+OH,1692,1692|19|copies/l wastewater|raw wastewater,92,0.229956609163789,37725,10k to 100k
+NY,1433,1433|11|copies/l wastewater|raw wastewater,92,0.813932959538718,10577,10k to 100k
+NY,1434,1434|11|copies/l wastewater|raw wastewater,92,0.574102615904476,3793,under 10k
+RI,2381,2381|8|copies/l wastewater|raw wastewater,92,0.354880929903489,16500,10k to 100k
+RI,2228,2228|8|copies/l wastewater|raw wastewater,92,0.239560461517126,41600,10k to 100k
+IL,2416,2416|1|copies/l wastewater|raw wastewater,92,0.282431678006091,286000,100k to 1M
+AZ,36,36|4|copies/l wastewater|raw wastewater,92,0.447346745753844,10873,10k to 100k
+TX,2274,2274|1|copies/l wastewater|raw wastewater,92,0.391639341481663,19372,10k to 100k
+NY,1409,1409|11|copies/l wastewater|raw wastewater,92,0.741690977621814,6160,under 10k
+CA,187,187|1|copies/g dry sludge|primary sludge,92,0.345398976442203,230000,100k to 1M
+CA,99,99|2|copies/l wastewater|post grit removal,92,0.220324773050485,102000,100k to 1M
+CA,120,120|1|copies/g dry sludge|post grit removal,92,0.187796854810907,30000,10k to 100k
+LA,611,611|1|copies/l wastewater|raw wastewater,92,0.396659015901371,7811,under 10k
+KY,2239,2239|1|copies/l wastewater|raw wastewater,92,0.209077685658628,7303,under 10k
+KY,2237,2237|1|copies/l wastewater|raw wastewater,92,0.310338213377059,8187,under 10k
+MN,1031,1031|101|copies/l wastewater|raw wastewater,92,0.330089559002622,30106,10k to 100k
+MI,909,909|1|copies/l wastewater|post grit removal,92,0.329830612159564,8100,under 10k
+CT,277,277|2|copies/l wastewater|raw wastewater,92,0.129222083579446,40000,10k to 100k
+NY,1360,1360|11|copies/l wastewater|raw wastewater,92,0.774756452577504,3272,under 10k
+OH,1512,1512|19|copies/l wastewater|raw wastewater,91,0.229517416447848,12000,10k to 100k
+OH,1591,1591|19|copies/l wastewater|raw wastewater,91,0.283708552029493,8749,under 10k
+OH,1528,1528|19|copies/l wastewater|raw wastewater,91,0.298369836654481,22000,10k to 100k
+TX,2325,2325|1|copies/l wastewater|raw wastewater,91,0.46692485098534,13503,10k to 100k
+TX,2275,2275|1|copies/l wastewater|raw wastewater,91,0.469471651684034,34000,10k to 100k
+NY,1341,1341|42|copies/l wastewater|raw wastewater,91,0.853635148216617,31032,10k to 100k
+NY,1257,1257|11|copies/l wastewater|raw wastewater,91,0.552395501148691,9379,under 10k
+CA,141,141|1|copies/g dry sludge|post grit removal,91,0.272948765159974,42000,10k to 100k
+OR,1751,1751|1|copies/l wastewater|raw wastewater,91,0.439594359269086,15276,10k to 100k
+RI,1808,1808|8|copies/l wastewater|raw wastewater,91,0.207848634492996,60224,10k to 100k
+OH,1588,1588|19|copies/l wastewater|raw wastewater,91,0.242063799714196,34000,10k to 100k
+IN,512,512|0|copies/l wastewater|raw wastewater,90,0.220564891673894,45000,10k to 100k
+OH,1594,1594|19|copies/l wastewater|raw wastewater,90,0.27601818173344,3276,under 10k
+OH,1605,1605|19|copies/l wastewater|raw wastewater,90,0.259346342337063,7150,under 10k
+NY,1259,1259|11|copies/l wastewater|raw wastewater,90,0.718660052393492,32501,10k to 100k
+RI,1804,1804|2|copies/l wastewater|raw wastewater,90,0.246860831696748,21100,10k to 100k
+KY,2240,2240|1|copies/l wastewater|raw wastewater,90,0.245537492406816,10435,10k to 100k
+IL,2362,2362|1|copies/l wastewater|raw wastewater,90,0.199723228988641,143088,100k to 1M
+PA,1778,1778|9|copies/l wastewater|raw wastewater,90,0.323082833155456,200000,100k to 1M
+PA,1767,1767|2|copies/l wastewater|post grit removal,90,0.217734477379856,55000,10k to 100k
+SC,2335,2335|2|copies/l wastewater|raw wastewater,90,0.273272201714593,6427,under 10k
+RI,1805,1805|2|copies/l wastewater|post grit removal,89,0.263674264816444,11500,10k to 100k
+IL,2361,2361|1|copies/l wastewater|raw wastewater,89,0.335523161768258,44703,10k to 100k
+IL,2360,2360|1|copies/l wastewater|raw wastewater,89,0.323292617574462,25766,10k to 100k
+VA,2012,2012|2|copies/l wastewater|post grit removal,89,0.202393389887838,14000,10k to 100k
+VA,2027,2027|2|copies/l wastewater|post grit removal,89,0.183495503507509,300000,100k to 1M
+VA,2009,2009|2|copies/l wastewater|raw wastewater,89,0.288511947958835,7300,under 10k
+VA,2015,2015|2|copies/l wastewater|post grit removal,89,0.222081807008502,300000,100k to 1M
+TX,2542,2542|1|copies/l wastewater|raw wastewater,89,0.347383868406673,5350,under 10k
+TX,2278,2278|1|copies/l wastewater|raw wastewater,89,0.329280406499192,112193,100k to 1M
+TX,2539,2539|1|copies/l wastewater|raw wastewater,89,0.378510603612754,35124,10k to 100k
+SC,2206,2206|2|copies/l wastewater|raw wastewater,89,0.322168261456234,10000,under 10k
+LA,593,593|1|copies/l wastewater|raw wastewater,89,0.326263544826194,11000,10k to 100k
+LA,590,590|1|copies/l wastewater|raw wastewater,89,0.301921904756386,8137,under 10k
+LA,598,598|1|copies/l wastewater|raw wastewater,89,0.270976509529438,36720,10k to 100k
+OH,1642,1642|19|copies/l wastewater|raw wastewater,89,0.201613362935789,79000,10k to 100k
+VA,1982,1982|2|copies/l wastewater|post grit removal,89,0.236267948169311,232965,100k to 1M
+VA,2016,2016|2|copies/l wastewater|post grit removal,89,0.195375027341537,118266,100k to 1M
+VA,1979,1979|2|copies/l wastewater|raw wastewater,89,0.334345154155365,4000,under 10k
+VA,2003,2003|2|copies/l wastewater|post grit removal,89,0.122708162760291,81000,10k to 100k
+VA,1998,1998|2|copies/l wastewater|raw wastewater,89,0.229124255573176,52500,10k to 100k
+VA,1986,1986|2|copies/l wastewater|post grit removal,89,0.238529103360053,5000,under 10k
+NM,1233,1233|3|copies/l wastewater|raw wastewater,89,0.193464830446666,89719,10k to 100k
+VA,1992,1992|2|copies/l wastewater|post grit removal,89,0.191763561510825,330000,100k to 1M
+VA,1985,1985|2|copies/l wastewater|raw wastewater,89,0.236233596806852,350000,100k to 1M
+NH,1190,1190|1|copies/g dry sludge|post grit removal,88,0.216536812892095,45000,10k to 100k
+NH,1191,1191|1|copies/g dry sludge|post grit removal,88,0.274896741244855,4000,under 10k
+FL,2722,2722|2|copies/l wastewater|raw wastewater,88,0.187759499909496,300000,100k to 1M
+OH,1640,1640|19|copies/l wastewater|raw wastewater,88,0.192732275423078,36150,10k to 100k
+NY,1322,1322|11|copies/l wastewater|raw wastewater,88,0.927042472667471,3317,under 10k
+NY,1343,1343|42|copies/l wastewater|raw wastewater,88,1.48730545048978,5632,under 10k
+RI,1811,1811|8|copies/l wastewater|raw wastewater,88,0.194139235137339,240000,100k to 1M
+RI,1809,1809|8|copies/l wastewater|raw wastewater,88,0.289220423851781,10000,under 10k
+IL,466,466|1|copies/l wastewater|raw wastewater,88,0.20804023433714,42000,10k to 100k
+IL,467,467|1|copies/l wastewater|raw wastewater,88,0.180029121855275,44238,10k to 100k
+NJ,2366,2366|1|copies/l wastewater|post grit removal,88,0.208169655435554,525000,100k to 1M
+TX,1859,1859|2|copies/l wastewater|post grit removal,88,0.180762260397167,370000,100k to 1M
+TX,1849,1849|2|copies/l wastewater|post grit removal,88,0.193710191068329,1000000,100k to 1M
+VT,2350,2350|2|copies/l wastewater|raw wastewater,88,0.341493663826279,9000,under 10k
+IL,468,468|1|copies/l wastewater|raw wastewater,88,0.225514523080905,44237,10k to 100k
+RI,1810,1810|8|copies/l wastewater|raw wastewater,88,0.273952139432525,120000,100k to 1M
+NM,1241,1241|3|copies/l wastewater|raw wastewater,88,0.242573882757872,101750,100k to 1M
+PA,1787,1787|8|copies/l wastewater|raw wastewater,88,0.276537641394663,16000,10k to 100k
+PA,1772,1772|8|copies/l wastewater|raw wastewater,88,0.302380683631401,13500,10k to 100k
+PA,1788,1788|8|copies/l wastewater|post grit removal,88,0.254819950302515,25000,10k to 100k
+PA,1774,1774|8|copies/l wastewater|raw wastewater,88,0.235712624206563,25000,10k to 100k
+PA,1789,1789|8|copies/l wastewater|raw wastewater,88,0.420118017111232,4000,under 10k
+PA,1776,1776|8|copies/l wastewater|raw wastewater,88,0.260702204388127,6800,under 10k
+PA,1803,1803|8|copies/l wastewater|post grit removal,88,0.235338228277468,85000,10k to 100k
+PA,1781,1781|8|copies/l wastewater|raw wastewater,88,0.324894641172413,15700,10k to 100k
+PA,1784,1784|8|copies/l wastewater|raw wastewater,88,0.196226136182753,200000,100k to 1M
+CA,2365,2365|2|copies/l wastewater|post grit removal,88,0.154048257983872,155000,100k to 1M
+PA,1779,1779|8|copies/l wastewater|raw wastewater,88,0.291015842550097,67000,10k to 100k
+VA,2019,2019|2|copies/l wastewater|raw wastewater,88,0.204919691902801,220000,100k to 1M
+VA,2001,2001|2|copies/l wastewater|raw wastewater,88,0.30064398367919,165901,100k to 1M
+AL,2,2|2|copies/l wastewater|post grit removal,87,0.245263975184858,18000,10k to 100k
+NE,1154,1154|3|copies/l wastewater|raw wastewater,87,0.358941969437975,5561,under 10k
+TX,2277,2277|1|copies/l wastewater|raw wastewater,87,0.359010764998818,70000,10k to 100k
+SC,1822,1822|1|copies/l wastewater|raw wastewater,87,0.273037032731173,195000,100k to 1M
+LA,690,690|1|copies/l wastewater|raw wastewater,87,0.290625589036456,13675,10k to 100k
+NM,1232,1232|3|copies/l wastewater|raw wastewater,87,0.292822962328992,8127,under 10k
+PA,1791,1791|8|copies/l wastewater|raw wastewater,87,0.208966473960061,30000,10k to 100k
+PA,1773,1773|8|copies/l wastewater|post grit removal,87,0.272738591623645,10500,10k to 100k
+PA,1786,1786|8|copies/l wastewater|post grit removal,87,0.261957191361536,19000,10k to 100k
+CA,126,126|2|copies/l wastewater|raw wastewater,87,0.263527691571859,8200,under 10k
+VA,2002,2002|2|copies/l wastewater|raw wastewater,87,0.181125602936377,70000,10k to 100k
+VA,1988,1988|2|copies/l wastewater|post grit removal,87,0.229776016010941,16563,10k to 100k
+SC,2284,2284|2|copies/l wastewater|raw wastewater,87,0.385236655794137,10000,under 10k
+SC,2285,2285|2|copies/l wastewater|raw wastewater,87,0.314243996728468,14000,10k to 100k
+SC,2282,2282|2|copies/l wastewater|raw wastewater,86,0.332489079108563,3200,under 10k
+TX,2537,2537|1|copies/l wastewater|raw wastewater,86,0.25194380741256,60000,10k to 100k
+SC,2283,2283|2|copies/l wastewater|raw wastewater,86,0.192998335786522,20000,10k to 100k
+CA,122,122|1|copies/g dry sludge|post grit removal,86,0.210614554673391,18000,10k to 100k
+SC,2248,2248|2|copies/l wastewater|post grit removal,86,0.146231209670153,140000,100k to 1M
+VA,2004,2004|2|copies/l wastewater|raw wastewater,86,0.315606739420688,3100,under 10k
+NY,1363,1363|11|copies/l wastewater|raw wastewater,86,0.486368912486704,16507,10k to 100k
+OH,1601,1601|19|copies/l wastewater|raw wastewater,85,0.313458647659254,7000,under 10k
+TX,1843,1843|1|copies/l wastewater|raw wastewater,85,0.290355015043895,13502,10k to 100k
+CA,157,157|2|copies/l wastewater|raw wastewater,85,0.236280010145238,29000,10k to 100k
+LA,662,662|1|copies/l wastewater|raw wastewater,85,0.275561599498512,7500,under 10k
+PA,1785,1785|8|copies/l wastewater|post grit removal,85,0.277729334253196,14194,10k to 100k
+NY,1403,1403|11|copies/l wastewater|raw wastewater,84,0.585653080645659,12114,10k to 100k
+NY,1326,1326|11|copies/l wastewater|raw wastewater,84,0.527891050247912,6400,under 10k
+NY,1353,1353|11|copies/l wastewater|raw wastewater,84,0.584393565820239,6076,under 10k
+VA,2023,2023|2|copies/l wastewater|raw wastewater,84,0.269395591985836,78322,10k to 100k
+WV,2076,2076|1|copies/l wastewater|raw wastewater,84,0.52705620766049,2626,under 10k
+TX,2545,2545|1|copies/l wastewater|raw wastewater,84,0.42902445832721,4293,under 10k
+TX,1897,1897|1|copies/l wastewater|raw wastewater,83,0.169134061711333,97918,10k to 100k
+TX,1891,1891|1|copies/l wastewater|raw wastewater,83,0.18913345140584,109414,100k to 1M
+NY,2562,2562|42|copies/l wastewater|raw wastewater,83,0.319742672105521,14742,10k to 100k
+RI,1807,1807|2|copies/l wastewater|post grit removal,83,0.210564071660184,30000,10k to 100k
+MD,732,732|2|copies/l wastewater|post grit removal,83,0.366146362009916,13296,10k to 100k
+CA,191,191|1|copies/g dry sludge|post grit removal,83,0.335474781119972,4006,under 10k
+CA,192,192|1|copies/g dry sludge|post grit removal,83,0.391569830369346,7286,under 10k
+CA,2380,2380|1|copies/g dry sludge|post grit removal,83,0.267659853236073,29000,10k to 100k
+VA,2030,2030|2|copies/l wastewater|raw wastewater,83,0.324857044180514,530848,100k to 1M
+VA,2026,2026|2|copies/l wastewater|raw wastewater,83,0.214715827639791,225000,100k to 1M
+VA,2028,2028|2|copies/l wastewater|raw wastewater,83,0.174587601932794,197608,100k to 1M
+VA,2014,2014|2|copies/l wastewater|raw wastewater,83,0.204276626722793,99112,10k to 100k
+VA,2021,2021|2|copies/l wastewater|raw wastewater,83,0.312282525068628,141543,100k to 1M
+VA,2022,2022|2|copies/l wastewater|raw wastewater,83,0.236123306452863,192347,100k to 1M
+VA,2020,2020|2|copies/l wastewater|raw wastewater,83,0.215338038810555,118497,100k to 1M
+VA,1994,1994|2|copies/l wastewater|raw wastewater,83,0.310760309316693,69059,10k to 100k
+TX,1869,1869|1|copies/l wastewater|raw wastewater,83,0.11322486834044,551150,100k to 1M
+TX,1870,1870|1|copies/l wastewater|raw wastewater,83,0.198371460612974,117968,100k to 1M
+TX,1896,1896|1|copies/l wastewater|raw wastewater,82,0.151821860948211,59188,10k to 100k
+TX,1878,1878|1|copies/l wastewater|raw wastewater,82,0.32325519386439,9375,under 10k
+TX,1888,1888|1|copies/l wastewater|raw wastewater,82,0.157214805406125,95600,10k to 100k
+TX,1890,1890|1|copies/l wastewater|raw wastewater,82,0.247569439276314,20608,10k to 100k
+IN,511,511|0|copies/l wastewater|raw wastewater,82,0.259282791240408,98000,10k to 100k
+AZ,35,35|6|copies/l wastewater|raw wastewater,82,0.0934466040445267,397407,100k to 1M
+AZ,19,19|6|copies/l wastewater|raw wastewater,82,0.172096383566494,2400000,over 1M
+AZ,18,18|6|copies/l wastewater|raw wastewater,82,0.140917155840087,50000,10k to 100k
+AZ,34,34|6|copies/l wastewater|raw wastewater,82,0.261594223395476,23000,10k to 100k
+AZ,2297,2297|6|copies/l wastewater|raw wastewater,82,0.155462483717847,46000,10k to 100k
+AZ,29,29|6|copies/l wastewater|raw wastewater,82,0.139642506010772,130000,100k to 1M
+AZ,30,30|6|copies/l wastewater|raw wastewater,82,0.268952093084778,19260,10k to 100k
+AZ,2296,2296|6|copies/l wastewater|raw wastewater,82,0.195127963513677,80000,10k to 100k
+TX,2531,2531|1|copies/l wastewater|raw wastewater,82,0.271491412468607,21500,10k to 100k
+KY,2323,2323|2|copies/l wastewater|raw wastewater,82,0.309405588470365,32460,10k to 100k
+KY,2322,2322|2|copies/l wastewater|raw wastewater,82,0.374735742525681,295910,100k to 1M
+KY,2321,2321|2|copies/l wastewater|raw wastewater,82,0.330346199417671,55928,10k to 100k
+KY,2324,2324|2|copies/l wastewater|raw wastewater,82,0.311578668397622,31269,10k to 100k
+AZ,33,33|6|copies/l wastewater|raw wastewater,82,0.121713922673356,347900,100k to 1M
+AZ,17,17|6|copies/l wastewater|raw wastewater,82,0.270268215113007,3500,under 10k
+AZ,2408,2408|6|copies/l wastewater|raw wastewater,82,0.372862273084986,3400,under 10k
+NC,1452,1452|3|copies/l wastewater|raw wastewater,82,0.260257971124008,226400,100k to 1M
+TX,1886,1886|1|copies/l wastewater|raw wastewater,82,0.152941039077878,33102,10k to 100k
+ME,699,699|1|copies/g dry sludge|post grit removal,81,0.259379173496158,10000,under 10k
+VA,1983,1983|1|copies/g dry sludge|primary sludge,81,0.27215751324014,3000,under 10k
+AZ,32,32|6|copies/l wastewater|raw wastewater,81,0.214573751937149,37500,10k to 100k
+MO,1051,1051|2|copies/l wastewater|raw wastewater,81,0.46237011459717,3784,under 10k
+MO,1121,1121|2|copies/l wastewater|raw wastewater,81,0.501373954952311,7165,under 10k
+TX,2546,2546|1|copies/l wastewater|raw wastewater,81,0.45173842938791,7700,under 10k
+TX,2281,2281|1|copies/l wastewater|raw wastewater,81,0.323981402578033,125000,100k to 1M
+CA,186,186|1|copies/g dry sludge|post grit removal,81,0.233684109447054,28000,10k to 100k
+GA,328,328|1|copies/l wastewater|raw wastewater,81,0.24697049387315,124000,100k to 1M
+NC,1451,1451|3|copies/l wastewater|raw wastewater,81,0.470722588912653,6898,under 10k
+IN,519,519|0|copies/l wastewater|raw wastewater,81,0.231423245700599,12000,10k to 100k
+NM,1227,1227|3|copies/l wastewater|raw wastewater,81,0.20429224940135,50000,10k to 100k
+UT,1940,1940|4|copies/l wastewater|raw wastewater,81,0.118504146654619,254971,100k to 1M
+NY,1351,1351|11|copies/l wastewater|raw wastewater,81,0.973610803725223,3210,under 10k
+AK,15,15|2|copies/l wastewater|raw wastewater,81,0.340854987684851,12000,10k to 100k
+TX,1885,1885|1|copies/l wastewater|raw wastewater,81,0.16509171463436,12892,10k to 100k
+TX,1893,1893|1|copies/l wastewater|raw wastewater,80,0.216122460071265,32485,10k to 100k
+TX,1899,1899|1|copies/l wastewater|raw wastewater,80,0.226922512606264,33645,10k to 100k
+TX,1865,1865|1|copies/l wastewater|raw wastewater,80,0.194478581717825,28742,10k to 100k
+TX,1879,1879|1|copies/l wastewater|raw wastewater,80,0.195755284267389,16804,10k to 100k
+TX,1877,1877|1|copies/l wastewater|raw wastewater,80,0.204290516610187,40689,10k to 100k
+WV,2078,2078|1|copies/l wastewater|raw wastewater,80,0.46583403736581,1853,under 10k
+TX,2541,2541|1|copies/l wastewater|raw wastewater,80,0.380653452429757,3193,under 10k
+TX,2298,2298|1|copies/l wastewater|raw wastewater,80,0.392094080177539,65800,10k to 100k
+NY,1260,1260|11|copies/l wastewater|raw wastewater,80,0.569991376717859,3365,under 10k
+CA,132,132|1|copies/g dry sludge|post grit removal,80,0.196367102931985,48000,10k to 100k
+CA,117,117|1|copies/g dry sludge|primary sludge,80,0.165159688848199,30000,10k to 100k
+CA,133,133|1|copies/g dry sludge|post grit removal,80,0.197481595049859,129000,100k to 1M
+CA,134,134|1|copies/g dry sludge|post grit removal,80,0.164106770312415,120000,100k to 1M
+OR,1739,1739|1|copies/l wastewater|raw wastewater,80,0.413723366622047,12000,10k to 100k
+UT,1927,1927|4|copies/l wastewater|raw wastewater,80,0.220689881675561,17312,10k to 100k
+UT,1930,1930|4|copies/l wastewater|raw wastewater,80,0.159326895094015,84981,10k to 100k
+UT,1952,1952|4|copies/l wastewater|raw wastewater,80,0.173435614578212,53313,10k to 100k
+UT,1929,1929|4|copies/l wastewater|raw wastewater,80,0.0978325482737015,228700,100k to 1M
+UT,1961,1961|4|copies/l wastewater|raw wastewater,80,0.151940185548458,208850,100k to 1M
+SC,1828,1828|2|copies/l wastewater|raw wastewater,80,0.195893866156211,88000,10k to 100k
+PA,2205,2205|9|copies/l wastewater|raw wastewater,80,0.370655964093342,8900,under 10k
+TX,2547,2547|1|copies/l wastewater|raw wastewater,80,0.321894822905865,17730,10k to 100k
+TX,1871,1871|1|copies/l wastewater|raw wastewater,79,0.13529449987427,70900,10k to 100k
+TX,1892,1892|1|copies/l wastewater|raw wastewater,79,0.143347297225198,109414,100k to 1M
+AL,2378,2378|1|copies/l wastewater|raw wastewater,79,0.17903956753578,46000,10k to 100k
+NC,1496,1496|3|copies/l wastewater|raw wastewater,79,0.27465959445454,17000,10k to 100k
+UT,1955,1955|4|copies/l wastewater|raw wastewater,79,0.106865311977027,253112,100k to 1M
+UT,1944,1944|4|copies/l wastewater|raw wastewater,79,0.280509939626443,23946,10k to 100k
+UT,1926,1926|4|copies/l wastewater|raw wastewater,79,0.168598284835058,94005,10k to 100k
+UT,1956,1956|4|copies/l wastewater|raw wastewater,79,0.191912739690694,19936,10k to 100k
+UT,1957,1957|4|copies/l wastewater|raw wastewater,79,0.422605602570525,5806,under 10k
+UT,1946,1946|4|copies/l wastewater|raw wastewater,79,0.203407198382702,36244,10k to 100k
+UT,1925,1925|4|copies/l wastewater|raw wastewater,79,0.32390373953666,9095,under 10k
+UT,1939,1939|4|copies/l wastewater|raw wastewater,79,0.125445482262115,209645,100k to 1M
+SC,2286,2286|2|copies/l wastewater|raw wastewater,79,0.216679448387778,38000,10k to 100k
+SC,1821,1821|2|copies/l wastewater|raw wastewater,79,0.277933508587394,30000,10k to 100k
+AL,2379,2379|1|copies/l wastewater|raw wastewater,79,0.292466238544973,50772,10k to 100k
+TX,1904,1904|1|copies/l wastewater|raw wastewater,78,0.258485553081503,20758,10k to 100k
+TX,1901,1901|1|copies/l wastewater|raw wastewater,78,0.173234626670549,85129,10k to 100k
+AL,2387,2387|1|copies/l wastewater|raw wastewater,78,0.314080990708496,18280,10k to 100k
+TN,1835,1835|4|copies/l wastewater|post grit removal,78,0.0688642857346136,600000,100k to 1M
+TN,1842,1842|4|copies/l wastewater|raw wastewater,78,0.0679878612169619,45000,10k to 100k
+UT,1954,1954|4|copies/l wastewater|raw wastewater,78,0.178932879960931,35840,10k to 100k
+UT,1945,1945|4|copies/l wastewater|raw wastewater,78,0.399124671712168,8530,under 10k
+UT,1923,1923|4|copies/l wastewater|raw wastewater,78,0.273732074773979,21443,10k to 100k
+UT,1924,1924|4|copies/l wastewater|raw wastewater,78,0.306875702647443,12451,10k to 100k
+UT,1951,1951|4|copies/l wastewater|raw wastewater,78,0.355166076486535,21231,10k to 100k
+UT,1928,1928|4|copies/l wastewater|raw wastewater,78,0.147807287954127,64533,10k to 100k
+UT,1948,1948|4|copies/l wastewater|raw wastewater,78,0.22366688754007,29513,10k to 100k
+TX,1884,1884|1|copies/l wastewater|raw wastewater,77,0.383230464017819,4010,under 10k
+TX,1881,1881|1|copies/l wastewater|raw wastewater,77,0.230547817158941,124000,100k to 1M
+TX,1889,1889|1|copies/l wastewater|raw wastewater,77,0.209749027476875,5497,under 10k
+TX,1876,1876|1|copies/l wastewater|raw wastewater,77,0.373044514574172,4170,under 10k
+TX,1882,1882|1|copies/l wastewater|raw wastewater,77,0.191767554448217,52055,10k to 100k
+TX,1883,1883|1|copies/l wastewater|raw wastewater,77,0.259021721981534,20161,10k to 100k
+NY,2565,2565|42|copies/l wastewater|raw wastewater,77,1.82540204183064,15126,10k to 100k
+LA,661,661|1|copies/l wastewater|raw wastewater,77,0.0969407454911511,30000,10k to 100k
+AZ,49,49|4|copies/l wastewater|raw wastewater,77,0.402764221509904,8928,under 10k
+NM,1238,1238|3|copies/l wastewater|raw wastewater,77,0.263114659426718,14000,10k to 100k
+AZ,50,50|4|copies/l wastewater|raw wastewater,77,0.378173539893183,4508,under 10k
+UT,1953,1953|4|copies/l wastewater|raw wastewater,77,0.252202710632974,12510,10k to 100k
+UT,1938,1938|4|copies/l wastewater|raw wastewater,77,0.122882233384438,94484,10k to 100k
+UT,1934,1934|4|copies/l wastewater|raw wastewater,77,0.151752488846125,32451,10k to 100k
+UT,1937,1937|4|copies/l wastewater|raw wastewater,77,0.119290787161455,89507,10k to 100k
+UT,1931,1931|4|copies/l wastewater|raw wastewater,77,0.271736898792935,21872,10k to 100k
+NC,1497,1497|3|copies/l wastewater|raw wastewater,77,0.191003010914316,70608,10k to 100k
+NY,1390,1390|11|copies/l wastewater|raw wastewater,77,0.693522051331127,13720,10k to 100k
+TX,1898,1898|1|copies/l wastewater|raw wastewater,77,0.179668270180024,20920,10k to 100k
+TX,1873,1873|1|copies/l wastewater|raw wastewater,76,0.211033003740875,37359,10k to 100k
+TX,1903,1903|1|copies/l wastewater|raw wastewater,76,0.442651840227073,3623,under 10k
+LA,594,594|1|copies/l wastewater|raw wastewater,76,0.0282574601232613,3500,under 10k
+GA,2359,2359|1|copies/l wastewater|raw wastewater,76,0.460880721054536,8008,under 10k
+LA,657,657|1|copies/l wastewater|raw wastewater,76,0.182722276393364,76000,10k to 100k
+LA,660,660|1|copies/l wastewater|raw wastewater,76,0,12600,10k to 100k
+UT,1949,1949|4|copies/l wastewater|raw wastewater,76,0.122600539420355,112901,100k to 1M
+UT,1933,1933|4|copies/l wastewater|raw wastewater,76,0.287936177468831,9896,under 10k
+NY,1350,1350|11|copies/l wastewater|raw wastewater,76,0.777275218287702,3990,under 10k
+TX,1894,1894|1|copies/l wastewater|raw wastewater,76,0.215171576727966,293227,100k to 1M
+TN,1840,1840|4|copies/l wastewater|post grit removal,76,0.154779899993292,50000,10k to 100k
+TX,1875,1875|1|copies/l wastewater|raw wastewater,75,0.272564676643924,16030,10k to 100k
+NV,1181,1181|2|copies/l wastewater|raw wastewater,75,0.121211073422864,350000,100k to 1M
+SC,2334,2334|2|copies/l wastewater|raw wastewater,75,0.389385955593854,10000,under 10k
+MA,2714,2714|7|copies/l wastewater|raw wastewater,75,0.182835846652531,13000,10k to 100k
+NC,1456,1456|3|copies/l wastewater|raw wastewater,75,0.450716254804034,40488,10k to 100k
+AL,2377,2377|1|copies/l wastewater|raw wastewater,75,0.415842507103864,22600,10k to 100k
+UT,1959,1959|4|copies/l wastewater|raw wastewater,75,0.210828811936115,24970,10k to 100k
+UT,1932,1932|4|copies/l wastewater|raw wastewater,75,0.375940023384071,6790,under 10k
+NC,1455,1455|3|copies/l wastewater|raw wastewater,75,0.237154096480564,24841,10k to 100k
+OH,1603,1603|19|copies/l wastewater|raw wastewater,75,0.406261595456031,10445,10k to 100k
+TX,1874,1874|1|copies/l wastewater|raw wastewater,74,0.340651856212212,3825,under 10k
+TX,1905,1905|1|copies/l wastewater|raw wastewater,74,0.265293756083162,8610,under 10k
+MS,1035,1035|0|copies/l wastewater|raw wastewater,74,0.810841413009848,25000,10k to 100k
+TX,2548,2548|1|copies/l wastewater|raw wastewater,74,0.29284585149564,14960,10k to 100k
+CA,185,185|1|copies/g dry sludge|post grit removal,74,0.244215609142681,65000,10k to 100k
+LA,668,668|1|copies/l wastewater|raw wastewater,74,0.444667293617977,3695,under 10k
+NH,1194,1194|2|copies/l wastewater|raw wastewater,73,0.498448600806043,5000,under 10k
+ID,371,371|3|copies/l wastewater|raw wastewater,73,0.154225432400094,117635,100k to 1M
+TX,2532,2532|1|copies/l wastewater|raw wastewater,73,0.293344288646368,21500,10k to 100k
+TX,2386,2386|1|copies/l wastewater|raw wastewater,73,0.327009622387791,58250,10k to 100k
+TX,2536,2536|1|copies/l wastewater|raw wastewater,73,0.491336397212081,5418,under 10k
+LA,688,688|1|copies/l wastewater|raw wastewater,73,0.31770240111413,4000,under 10k
+LA,683,683|1|copies/l wastewater|raw wastewater,73,0.33999505611108,6000,under 10k
+LA,637,637|1|copies/l wastewater|raw wastewater,73,0.289278241988481,19000,10k to 100k
+LA,667,667|1|copies/l wastewater|raw wastewater,73,0.421017722089358,3838,under 10k
+ID,396,396|4|copies/l wastewater|raw wastewater,73,0.46006218724478,6350,under 10k
+UT,1960,1960|2|copies/l wastewater|raw wastewater,73,0.15593668818433,92047,10k to 100k
+IL,458,458|1|copies/l wastewater|raw wastewater,73,0.368051616546428,4399,under 10k
+ME,723,723|1|copies/g dry sludge|post grit removal,72,0.183930025883984,10000,under 10k
+TX,2544,2544|1|copies/l wastewater|raw wastewater,72,0.556663704180236,3435,under 10k
+SC,2226,2226|2|copies/l wastewater|raw wastewater,72,0.280282254649825,11399,10k to 100k
+LA,692,692|1|copies/l wastewater|raw wastewater,72,0.339577079692919,6416,under 10k
+VA,1995,1995|2|copies/l wastewater|post grit removal,72,0.303694844133722,300000,100k to 1M
+AL,2406,2406|1|copies/l wastewater|raw wastewater,71,0.545485049738701,4000,under 10k
+FL,2363,2363|2|copies/l wastewater|raw wastewater,71,0.322165826807938,14000,10k to 100k
+ID,384,384|4|copies/l wastewater|raw wastewater,71,0.275190329168197,16000,10k to 100k
+TX,1910,1910|1|copies/g dry sludge|post grit removal,71,0.356796837439035,15000,10k to 100k
+AL,2407,2407|1|copies/l wastewater|raw wastewater,71,0.246216065394209,12278,10k to 100k
+FL,321,321|2|copies/l wastewater|raw wastewater,71,0.196162485128841,220000,100k to 1M
+GU,2186,2186|2|copies/l wastewater|raw wastewater,70,0.191890704885302,70486,10k to 100k
+GU,2188,2188|2|copies/l wastewater|raw wastewater,70,0.210166341828107,64247,10k to 100k
+FL,317,317|2|copies/l wastewater|raw wastewater,70,0.160171765372804,103000,100k to 1M
+SC,1818,1818|1|copies/l wastewater|raw wastewater,70,0.257653706957699,143531,100k to 1M
+ID,395,395|4|copies/l wastewater|post grit removal,70,0.289133037998085,35000,10k to 100k
+MO,1105,1105|2|copies/l wastewater|raw wastewater,70,0.412192915465047,9000,under 10k
+NC,1467,1467|3|copies/l wastewater|raw wastewater,70,0.224292137535736,15042,10k to 100k
+NC,1466,1466|3|copies/l wastewater|post grit removal,70,0.186593973366837,68700,10k to 100k
+NC,1465,1465|3|copies/l wastewater|raw wastewater,70,0.314902918005777,6700,under 10k
+SC,2426,2426|2|copies/l wastewater|raw wastewater,70,0.370546652431084,5000,under 10k
+WI,2126,2126|2|copies/l wastewater|raw wastewater,69,0.211535715994412,11000,10k to 100k
+TX,2533,2533|1|copies/l wastewater|raw wastewater,69,0.400955914851881,4083,under 10k
+CA,116,116|1|copies/g dry sludge|primary sludge,69,0.174457748108191,67944,10k to 100k
+LA,589,589|1|copies/l wastewater|raw wastewater,69,0.309974665137277,14557,10k to 100k
+IA,2633,2633|1|copies/l wastewater|raw wastewater,69,0.33337274324596,27338,10k to 100k
+AL,2414,2414|1|copies/l wastewater|raw wastewater,68,0.363833321989361,3653,under 10k
+FL,305,305|2|copies/l wastewater|raw wastewater,68,0.14872134172762,180000,100k to 1M
+FL,306,306|2|copies/l wastewater|raw wastewater,68,0.20404021621604,76800,10k to 100k
+FL,301,301|2|copies/l wastewater|raw wastewater,68,0.267689651735211,100000,10k to 100k
+TX,2538,2538|1|copies/l wastewater|raw wastewater,68,0.366786025082544,5418,under 10k
+TX,2410,2410|1|copies/l wastewater|raw wastewater,68,0.415907040291981,16782,10k to 100k
+NY,2566,2566|11|copies/l wastewater|raw wastewater,68,0.475079584010213,55215,10k to 100k
+AL,2415,2415|1|copies/l wastewater|raw wastewater,67,0.500633353041678,20000,10k to 100k
+AL,2411,2411|1|copies/l wastewater|raw wastewater,67,0.456930696390461,14000,10k to 100k
+IA,2589,2589|1|copies/l wastewater|raw wastewater,67,0.238057085428596,66000,10k to 100k
+MS,1032,1032|0|copies/l wastewater|raw wastewater,67,0.800384496746776,150000,100k to 1M
+MT,2435,2435|4|copies/l wastewater|raw wastewater,67,0.233815192838089,6149,under 10k
+WV,2100,2100|1|copies/l wastewater|raw wastewater,67,0.368183518034136,2101,under 10k
+KY,2235,2235|1|copies/l wastewater|raw wastewater,67,0.448869645090726,4614,under 10k
+GA,343,343|1|copies/l wastewater|raw wastewater,67,0.214994666887045,86000,10k to 100k
+AL,2412,2412|1|copies/l wastewater|raw wastewater,67,0.36672359346901,19000,10k to 100k
+LA,682,682|1|copies/l wastewater|raw wastewater,67,0.245977009248197,10000,under 10k
+VA,2008,2008|2|copies/l wastewater|raw wastewater,67,0.245190812200028,4600,under 10k
+GU,2187,2187|2|copies/l wastewater|post grit removal,66,0.246677255781088,14535,10k to 100k
+HI,363,363|2|copies/l wastewater|raw wastewater,66,0.455159969695537,10000,under 10k
+MO,1096,1096|2|copies/l wastewater|raw wastewater,66,0.429842445665948,5471,under 10k
+MI,815,815|1|copies/l wastewater|post grit removal,66,0.285963212519263,22500,10k to 100k
+NC,1464,1464|3|copies/l wastewater|post grit removal,66,0.267156440539017,28940,10k to 100k
+NV,2450,2450|2|copies/l wastewater|raw wastewater,65,0.20235599697856,28000,10k to 100k
+MT,2446,2446|4|copies/l wastewater|raw wastewater,65,0.358585420329651,1160,under 10k
+NJ,1210,1210|1|copies/l wastewater|raw wastewater,65,0.264537886218287,22181,10k to 100k
+TX,2374,2374|1|copies/l wastewater|raw wastewater,65,0,43686,10k to 100k
+CA,142,142|1|copies/g dry sludge|post grit removal,65,0.28019079666761,73000,10k to 100k
+CA,167,167|1|copies/g dry sludge|post grit removal,65,0.245814227328559,40000,10k to 100k
+LA,663,663|1|copies/l wastewater|raw wastewater,65,0.0508560765853599,5303,under 10k
+LA,2202,2202|1|copies/l wastewater|raw wastewater,65,0.367844473495116,10800,10k to 100k
+AZ,51,51|4|copies/l wastewater|raw wastewater,65,0.348407824891829,11459,10k to 100k
+AL,2425,2425|1|copies/l wastewater|raw wastewater,64,0.427702980250902,5311,under 10k
+MO,1135,1135|2|copies/l wastewater|raw wastewater,64,0.213356215701039,10559,10k to 100k
+FL,302,302|2|copies/l wastewater|raw wastewater,64,0.384262448471723,100000,10k to 100k
+VA,1990,1990|2|copies/l wastewater|raw wastewater,64,0.259097916618624,4600,under 10k
+MO,1136,1136|2|copies/l wastewater|raw wastewater,64,0.352168265685673,6155,under 10k
+LA,619,619|1|copies/l wastewater|raw wastewater,63,0.324777713190826,163451,100k to 1M
+LA,616,616|1|copies/l wastewater|raw wastewater,63,0.359114466022495,50652,10k to 100k
+RI,1806,1806|5|copies/l wastewater|post grit removal,63,0.284292798514276,6000,under 10k
+LA,681,681|1|copies/l wastewater|raw wastewater,63,0.42086701390031,10000,under 10k
+MD,2441,2441|2|copies/l wastewater|raw wastewater,63,0.405772946599089,208364,100k to 1M
+CA,2453,2453|2|copies/l wastewater|post grit removal,63,0.392668026423238,60000,10k to 100k
+IL,2433,2433|1|copies/l wastewater|raw wastewater,62,0.472103160466619,17000,10k to 100k
+WV,2095,2095|1|copies/l wastewater|raw wastewater,62,0.683094700009321,2892,under 10k
+TX,2534,2534|1|copies/l wastewater|raw wastewater,62,0.301251155417793,48750,10k to 100k
+TX,1860,1860|1|copies/l wastewater|raw wastewater,62,0.233833536981787,166774,100k to 1M
+CA,109,109|1|copies/g dry sludge|post grit removal,62,0.306882921159598,9000,under 10k
+PA,1795,1795|9|copies/l wastewater|raw wastewater,62,0.239668706202699,35000,10k to 100k
+VA,2000,2000|3|copies/l wastewater|post grit removal,62,0.286565847931862,12390,10k to 100k
+SC,1824,1824|1|copies/l wastewater|raw wastewater,62,0.3186777103977,40000,10k to 100k
+TX,2372,2372|1|copies/l wastewater|raw wastewater,61,0,82103,10k to 100k
+CA,181,181|2|copies/l wastewater|post grit removal,61,0.405596785546278,12000,10k to 100k
+GA,325,325|1|copies/l wastewater|post grit removal,61,0.258713989916923,15000,10k to 100k
+CA,2571,2571|1|copies/g dry sludge|post grit removal,61,0.396097183535598,342000,100k to 1M
+ME,707,707|5|copies/l wastewater|post grit removal,60,0.18380556856599,19000,10k to 100k
+NV,2468,2468|2|copies/l wastewater|post grit removal,60,0.399660056026939,20800,10k to 100k
+NV,1182,1182|2|copies/l wastewater|raw wastewater,60,0.200038209905787,60000,10k to 100k
+RI,2449,2449|8|copies/l wastewater|raw wastewater,60,0.350684654613794,2100,under 10k
+WV,2081,2081|1|copies/l wastewater|raw wastewater,60,0.278266307018436,50000,10k to 100k
+TX,2550,2550|1|copies/l wastewater|raw wastewater,60,0.469549757934329,18279,10k to 100k
+TX,2445,2445|1|copies/l wastewater|raw wastewater,60,0.377127381910507,80000,10k to 100k
+LA,628,628|2|copies/l wastewater|post grit removal,60,0.180586526998863,20000,10k to 100k
+LA,624,624|2|copies/l wastewater|post grit removal,60,0.275091753436533,23000,10k to 100k
+ME,711,711|5|copies/l wastewater|raw wastewater,60,0.423368086390081,2500,under 10k
+LA,629,629|2|copies/l wastewater|post grit removal,60,0.284849482758423,13000,10k to 100k
+MI,894,894|1|copies/l wastewater|post grit removal,60,0.440064411383048,14000,10k to 100k
+WA,2066,2066|8|copies/l wastewater|raw wastewater,60,0.228760562166144,16150,10k to 100k
+WA,2054,2054|8|copies/l wastewater|raw wastewater,60,0.251012139334068,17000,10k to 100k
+WI,2161,2161|2|copies/l wastewater|raw wastewater,60,0.219303421489317,9150,under 10k
+PA,2241,2241|9|copies/l wastewater|raw wastewater,60,0.53996349819995,25000,10k to 100k
+NY,1372,1372|11|copies/l wastewater|raw wastewater,60,0.489367526088231,5672,under 10k
+NV,2470,2470|2|copies/l wastewater|raw wastewater,59,0.413243874308332,23500,10k to 100k
+IN,508,508|0|copies/l wastewater|raw wastewater,59,0.2210291119106,16000,10k to 100k
+TX,2375,2375|1|copies/l wastewater|raw wastewater,59,0.586584441844559,9284,under 10k
+LA,631,631|2|copies/l wastewater|post grit removal,59,0.369737713051584,5000,under 10k
+LA,621,621|1|copies/l wastewater|raw wastewater,59,0.184995014618069,173101,100k to 1M
+ME,718,718|5|copies/l wastewater|raw wastewater,58,0.330063143429313,4000,under 10k
+RI,2339,2339|2|copies/l wastewater|post grit removal,58,0.328655176055905,43000,10k to 100k
+MO,1088,1088|2|copies/l wastewater|raw wastewater,58,0.334475292835663,15000,10k to 100k
+TX,2551,2551|1|copies/l wastewater|raw wastewater,58,0.380072209195416,30252,10k to 100k
+ME,695,695|5|copies/l wastewater|raw wastewater,58,0.306028659888861,5000,under 10k
+ID,385,385|4|copies/l wastewater|raw wastewater,58,0.241340727165363,24000,10k to 100k
+PA,1794,1794|5|copies/l wastewater|post grit removal,58,0.126933447831441,35000,10k to 100k
+PA,1766,1766|7|copies/l wastewater|raw wastewater,58,0.270274591584014,34200,10k to 100k
+NC,1474,1474|3|copies/l wastewater|raw wastewater,58,0.26241164000979,11000,10k to 100k
+NY,1301,1301|61|copies/l wastewater|raw wastewater,58,0.357161625655676,4896,under 10k
+LA,612,612|1|copies/l wastewater|raw wastewater,58,0.212313110352907,36123,10k to 100k
+ME,724,724|2|copies/l wastewater|post grit removal,57,0.306002430803946,16000,10k to 100k
+IN,521,521|0|copies/l wastewater|raw wastewater,57,0.208086989649115,14000,10k to 100k
+ID,388,388|4|copies/l wastewater|raw wastewater,57,0.369167937964789,7400,under 10k
+LA,679,679|2|copies/l wastewater|post grit removal,57,0.165631943278234,15000,10k to 100k
+ID,387,387|4|copies/l wastewater|raw wastewater,57,0.221005158292033,31100,10k to 100k
+NY,1423,1423|11|copies/l wastewater|raw wastewater,57,0.901649547457068,4548,under 10k
+CO,211,211|3|copies/l wastewater|raw wastewater,56,0.425224728767415,6857,under 10k
+CO,222,222|3|copies/l wastewater|raw wastewater,56,0.395386772037487,34286,10k to 100k
+CO,212,212|3|copies/l wastewater|raw wastewater,56,0.314677179914787,34786,10k to 100k
+CO,204,204|3|copies/l wastewater|raw wastewater,56,0.368369171779592,27857,10k to 100k
+CO,266,266|3|copies/l wastewater|raw wastewater,56,0.275335240859624,20000,10k to 100k
+CO,251,251|3|copies/l wastewater|raw wastewater,56,0.306016633933363,17571,10k to 100k
+MO,1100,1100|2|copies/l wastewater|raw wastewater,56,0.46810357146019,4895,under 10k
+TX,2373,2373|1|copies/l wastewater|raw wastewater,56,0,13000,10k to 100k
+CO,259,259|3|copies/l wastewater|raw wastewater,56,0.359086183268728,28571,10k to 100k
+CO,262,262|3|copies/l wastewater|raw wastewater,56,0.432240153898568,6379,under 10k
+CA,2572,2572|1|copies/g dry sludge|post grit removal,56,0.344037204953706,150000,100k to 1M
+CO,257,257|3|copies/l wastewater|raw wastewater,56,0.379187739586622,14286,10k to 100k
+ME,696,696|5|copies/l wastewater|raw wastewater,56,0.297768751757915,9000,under 10k
+CO,256,256|3|copies/l wastewater|raw wastewater,55,0.444657293480146,7857,under 10k
+CO,236,236|3|copies/l wastewater|raw wastewater,55,0.359076348280063,26621,10k to 100k
+CT,2458,2458|3|copies/l wastewater|raw wastewater,55,0.419965718856443,7105,under 10k
+SD,1830,1830|2|copies/l wastewater|raw wastewater,55,0.115517535492416,219000,100k to 1M
+CO,221,221|3|copies/l wastewater|raw wastewater,55,0.647589386589154,3571,under 10k
+CO,237,237|3|copies/l wastewater|raw wastewater,55,0.312219490374876,66429,10k to 100k
+CO,197,197|3|copies/l wastewater|raw wastewater,55,0.279425115723374,53356,10k to 100k
+CO,208,208|3|copies/l wastewater|raw wastewater,55,0.375318402129579,17601,10k to 100k
+CO,245,245|3|copies/l wastewater|raw wastewater,55,0.415772654010252,12000,10k to 100k
+CO,207,207|3|copies/l wastewater|raw wastewater,55,0.407379556260032,75544,10k to 100k
+NH,2469,2469|2|copies/l wastewater|raw wastewater,55,0.207099469153479,40000,10k to 100k
+TX,2554,2554|1|copies/l wastewater|raw wastewater,55,0.403867902196196,7100,under 10k
+PA,1802,1802|7|copies/l wastewater|post grit removal,55,0.341001208932239,4600,under 10k
+CO,210,210|3|copies/l wastewater|raw wastewater,55,0.455447047104354,19286,10k to 100k
+CO,240,240|3|copies/l wastewater|raw wastewater,54,0.354229568011271,5818,under 10k
+CO,243,243|3|copies/l wastewater|raw wastewater,54,0.384592520717712,11214,10k to 100k
+CO,235,235|3|copies/l wastewater|raw wastewater,54,0.230939213483362,92127,10k to 100k
+ID,378,378|4|copies/l wastewater|post grit removal,54,0.178188924707321,60000,10k to 100k
+LA,620,620|1|copies/l wastewater|raw wastewater,54,0.153406678856587,333342,100k to 1M
+CT,2459,2459|3|copies/l wastewater|post grit removal,54,0.256701050515303,31000,10k to 100k
+CT,2457,2457|3|copies/l wastewater|raw wastewater,54,0.27045404528372,30000,10k to 100k
+LA,597,597|1|copies/l wastewater|raw wastewater,54,0.381451979685942,5300,under 10k
+ID,376,376|4|copies/l wastewater|raw wastewater,54,0.355798442897632,14045,10k to 100k
+CO,206,206|3|copies/l wastewater|raw wastewater,54,0.392749952372053,31429,10k to 100k
+CO,226,226|3|copies/l wastewater|raw wastewater,54,0.484460919017425,4779,under 10k
+SC,1812,1812|1|copies/l wastewater|raw wastewater,54,0.128979629156014,20000,10k to 100k
+CO,225,225|3|copies/l wastewater|raw wastewater,53,0.410055710141507,5936,under 10k
+CO,202,202|3|copies/l wastewater|raw wastewater,53,0.432894442805903,25714,10k to 100k
+CO,228,228|3|copies/l wastewater|raw wastewater,53,0.4875163848199,9286,under 10k
+CO,227,227|3|copies/l wastewater|raw wastewater,53,0.421803350605962,10000,under 10k
+GA,354,354|1|copies/l wastewater|raw wastewater,53,0.409756010679347,3100,under 10k
+CO,200,200|3|copies/l wastewater|raw wastewater,53,0.315742038306779,54561,10k to 100k
+MI,896,896|1|copies/l wastewater|post grit removal,53,0.276045576715977,16300,10k to 100k
+AL,2460,2460|1|copies/l wastewater|raw wastewater,52,0.319360171697582,15000,10k to 100k
+CO,238,238|3|copies/l wastewater|raw wastewater,52,0.279498881157264,23194,10k to 100k
+CO,241,241|3|copies/l wastewater|raw wastewater,52,0.494491593786392,14286,10k to 100k
+ID,379,379|3|copies/l wastewater|raw wastewater,52,0.149345156107249,100200,100k to 1M
+NM,1240,1240|2|copies/l wastewater|raw wastewater,52,0.218732272235291,36000,10k to 100k
+CA,2573,2573|1|copies/g dry sludge|post grit removal,51,0.443950232847132,160000,100k to 1M
+LA,617,617|2|copies/l wastewater|post grit removal,51,0.265875830879283,64000,10k to 100k
+ID,377,377|4|copies/l wastewater|raw wastewater,51,0.432386084509941,5338,under 10k
+CO,265,265|3|copies/l wastewater|raw wastewater,50,0.323208638515415,13779,10k to 100k
+FL,310,310|1|copies/g dry sludge|post grit removal,50,0.12236479162051,920528,100k to 1M
+TX,2555,2555|1|copies/l wastewater|raw wastewater,50,0.38098842528566,4743,under 10k
+CO,263,263|3|copies/l wastewater|raw wastewater,50,0.464943521144464,7946,under 10k
+MO,1052,1052|2|copies/l wastewater|raw wastewater,50,0.346501360148276,22500,10k to 100k
+OH,1612,1612|18|copies/l wastewater|raw wastewater,50,0.252625112049867,17000,10k to 100k
+CA,156,156|5|copies/l wastewater|post grit removal,50,0.132883727655954,83498,10k to 100k
+ME,719,719|5|copies/l wastewater|raw wastewater,50,0.3781965127889,2592,under 10k
+AL,2472,2472|1|copies/l wastewater|raw wastewater,49,0.45230601841096,6500,under 10k
+MN,2640,2640|200|copies/l wastewater|raw wastewater,48,0.218845905579144,16168,10k to 100k
+IN,2343,2343|1|copies/l wastewater|raw wastewater,48,0.220357626896863,55000,10k to 100k
+ID,380,380|4|copies/l wastewater|raw wastewater,48,0.512820004247214,3200,under 10k
+IN,2344,2344|1|copies/l wastewater|raw wastewater,48,0.259715109626984,61000,10k to 100k
+NE,2463,2463|4|copies/l wastewater|raw wastewater,47,0.309116593323467,7446,under 10k
+IN,2405,2405|1|copies/l wastewater|raw wastewater,47,0.184832021121359,200000,100k to 1M
+AZ,2526,2526|6|copies/l wastewater|raw wastewater,47,0.287162265411237,10000,under 10k
+TX,2553,2553|1|copies/l wastewater|raw wastewater,47,0.428918531435554,7100,under 10k
+IN,2424,2424|1|copies/l wastewater|raw wastewater,47,0.204086098531707,51600,10k to 100k
+CA,159,159|5|copies/l wastewater|post grit removal,47,0.0952679591492087,98601,10k to 100k
+MO,1122,1122|2|copies/l wastewater|raw wastewater,47,0.38995493517472,10114,10k to 100k
+CT,2556,2556|3|copies/l wastewater|raw wastewater,47,0.352303544218066,250000,100k to 1M
+MN,1012,1012|101|copies/l wastewater|raw wastewater,47,0.462150660018861,14599,10k to 100k
+MO,1090,1090|2|copies/l wastewater|raw wastewater,47,0.448270354552656,12019,10k to 100k
+NY,1295,1295|11|copies/l wastewater|raw wastewater,46,0.720585375569176,4918,under 10k
+ID,375,375|4|copies/l wastewater|raw wastewater,46,0.278238913251804,75000,10k to 100k
+CO,244,244|3|copies/l wastewater|raw wastewater,46,0.304199718862699,30857,10k to 100k
+FL,2349,2349|2|copies/l wastewater|raw wastewater,46,0.5336938021888,100000,10k to 100k
+CA,2346,2346|2|copies/l wastewater|post grit removal,46,0.264679037502846,125000,100k to 1M
+IN,2320,2320|1|copies/l wastewater|raw wastewater,46,0.157290962278758,10260,10k to 100k
+TX,1887,1887|1|copies/l wastewater|raw wastewater,45,0.237704860799526,19867,10k to 100k
+WA,2034,2034|7|copies/l wastewater|raw wastewater,45,0.117630215583556,83000,10k to 100k
+TX,2464,2464|1|copies/l wastewater|raw wastewater,45,0.444772888382954,7500,under 10k
+NJ,1214,1214|1|copies/l wastewater|post grit removal,45,0.249752278795791,40000,10k to 100k
+CA,158,158|5|copies/l wastewater|raw wastewater,45,0.134658830547075,320000,100k to 1M
+ME,720,720|5|copies/l wastewater|raw wastewater,45,0.331944453241457,1635,under 10k
+MN,992,992|101|copies/l wastewater|raw wastewater,44,0.42227555247722,14574,10k to 100k
+LA,2217,2217|1|copies/l wastewater|raw wastewater,44,0.260342027067123,8200,under 10k
+LA,2218,2218|1|copies/l wastewater|raw wastewater,44,0.409171722060723,4146,under 10k
+ME,701,701|1|copies/l wastewater|raw wastewater,44,0.261464220817555,17000,10k to 100k
+LA,2216,2216|1|copies/l wastewater|raw wastewater,44,0.361382403168687,4500,under 10k
+LA,2220,2220|1|copies/l wastewater|raw wastewater,44,0.212300483140821,25000,10k to 100k
+PA,2569,2569|8|copies/l wastewater|raw wastewater,44,0.238373093872674,172000,100k to 1M
+MO,1098,1098|2|copies/l wastewater|raw wastewater,44,0.322267320558544,16000,10k to 100k
+LA,2219,2219|1|copies/l wastewater|raw wastewater,44,0.335286121805597,12300,10k to 100k
+TX,2552,2552|1|copies/l wastewater|raw wastewater,43,0.417700362866287,12087,10k to 100k
+IA,2588,2588|1|copies/l wastewater|raw wastewater,43,0.314323353531085,59667,10k to 100k
+MO,1062,1062|2|copies/l wastewater|raw wastewater,43,0.439548679344103,7001,under 10k
+CO,234,234|1|copies/l wastewater|raw wastewater,42,0.256948067988735,17997,10k to 100k
+NV,2557,2557|2|copies/l wastewater|raw wastewater,42,0.375768330576999,15023,10k to 100k
+NY,1306,1306|11|copies/l wastewater|raw wastewater,42,0.499573095642969,23485,10k to 100k
+SC,2584,2584|2|copies/l wastewater|post grit removal,42,0.298738005312445,30000,10k to 100k
+SC,2585,2585|2|copies/l wastewater|post grit removal,42,0.221026003556313,22410,10k to 100k
+WV,2097,2097|1|copies/l wastewater|raw wastewater,42,0.442566668397419,28759,10k to 100k
+CO,239,239|1|copies/l wastewater|raw wastewater,42,0.254523972727911,9292,under 10k
+IN,501,501|1|copies/l wastewater|raw wastewater,42,0.24754548193376,50000,10k to 100k
+PA,2570,2570|8|copies/l wastewater|raw wastewater,42,0.306037855775336,45000,10k to 100k
+CO,261,261|2|copies/l wastewater|raw wastewater,41,0.51890430698467,7143,under 10k
+IN,2461,2461|1|copies/l wastewater|raw wastewater,41,0.139682068113558,71000,10k to 100k
+CO,196,196|2|copies/l wastewater|raw wastewater,41,0.203606171369805,21429,10k to 100k
+ME,715,715|5|copies/l wastewater|raw wastewater,40,0.496369443917812,1200,under 10k
+ME,697,697|1|copies/l wastewater|raw wastewater,40,0.287023550797133,2400,under 10k
+CA,107,107|1|copies/l wastewater|raw wastewater,40,0.141737810599929,279023,100k to 1M
+LA,2227,2227|1|copies/l wastewater|raw wastewater,40,0.334340604924308,18000,10k to 100k
+CO,219,219|2|copies/l wastewater|raw wastewater,40,0.250182596082571,19286,10k to 100k
+TN,1833,1833|2|copies/l wastewater|post grit removal,40,0.306631733642464,43750,10k to 100k
+AR,78,78|4|copies/l wastewater|post grit removal,39,0.199458091715072,31000,10k to 100k
+AR,89,89|4|copies/l wastewater|raw wastewater,39,0.193648367202538,25000,10k to 100k
+AR,84,84|4|copies/l wastewater|post grit removal,39,0.213833138797185,32043,10k to 100k
+ME,704,704|4|copies/l wastewater|raw wastewater,39,0.315493568047141,2750,under 10k
+ND,1506,1506|4|copies/l wastewater|raw wastewater,39,0.11138439798957,67000,10k to 100k
+CO,218,218|2|copies/l wastewater|raw wastewater,39,0.224433310860745,21071,10k to 100k
+NE,1173,1173|4|copies/l wastewater|raw wastewater,39,0.342576070608566,4800,under 10k
+TN,1841,1841|4|copies/l wastewater|raw wastewater,39,0.0767763554318266,60500,10k to 100k
+TN,1839,1839|4|copies/l wastewater|raw wastewater,39,0.137064647256175,300000,100k to 1M
+MT,1148,1148|4|copies/l wastewater|raw wastewater,39,0.0945582379587691,68015,10k to 100k
+CO,250,250|4|copies/l wastewater|raw wastewater,39,0.232618577162059,7300,under 10k
+VA,2024,2024|4|copies/l wastewater|post grit removal,39,0.131816455231746,65000,10k to 100k
+TX,1864,1864|4|copies/l wastewater|raw wastewater,39,0.0752986348058327,436000,100k to 1M
+VT,1964,1964|4|copies/l wastewater|raw wastewater,39,0.390271763058153,8500,under 10k
+AR,75,75|4|copies/l wastewater|raw wastewater,39,0.119692359113982,27000,10k to 100k
+AR,88,88|4|copies/l wastewater|raw wastewater,39,0.149675535575603,93949,10k to 100k
+NC,1482,1482|4|copies/l wastewater|raw wastewater,39,0.233956517803667,3500,under 10k
+FL,2355,2355|2|copies/l wastewater|raw wastewater,39,0.231557355911564,45185,10k to 100k
+LA,2242,2242|1|copies/l wastewater|raw wastewater,39,0.277651386290596,6354,under 10k
+PA,1783,1783|4|copies/l wastewater|raw wastewater,39,0.208630957154277,6598,under 10k
+PA,1782,1782|4|copies/l wastewater|post grit removal,39,0.437006661207747,88000,10k to 100k
+CA,163,163|4|copies/l wastewater|raw wastewater,39,0.28031184341907,6500,under 10k
+VA,1991,1991|4|copies/l wastewater|post grit removal,39,0.142734454697876,20000,10k to 100k
+CO,217,217|2|copies/l wastewater|raw wastewater,39,0.158268865126779,30714,10k to 100k
+CO,258,258|2|copies/l wastewater|raw wastewater,39,0.283638960427565,18571,10k to 100k
+IA,534,534|4|copies/l wastewater|raw wastewater,39,0.241967669947392,21000,10k to 100k
+NM,1236,1236|4|copies/l wastewater|raw wastewater,39,0.330807649687758,13179,10k to 100k
+MD,733,733|4|copies/l wastewater|post grit removal,39,0.531389737841293,88500,10k to 100k
+VT,1970,1970|4|copies/l wastewater|raw wastewater,39,0.251395327658652,7500,under 10k
+VT,1962,1962|4|copies/l wastewater|raw wastewater,39,0.190194552686701,15000,10k to 100k
+SD,1831,1831|4|copies/l wastewater|raw wastewater,39,0.11316734558979,80000,10k to 100k
+AR,87,87|4|copies/l wastewater|raw wastewater,39,0.138310090577586,93949,10k to 100k
+CO,230,230|2|copies/l wastewater|raw wastewater,39,0.345196941438333,30000,10k to 100k
+AR,81,81|4|copies/l wastewater|post grit removal,39,0.182381972241977,23812,10k to 100k
+IN,513,513|4|copies/l wastewater|raw wastewater,39,0.208841386142463,17612,10k to 100k
+TN,1836,1836|4|copies/l wastewater|post grit removal,39,0.169633020784249,600000,100k to 1M
+VA,1997,1997|4|copies/l wastewater|raw wastewater,39,0.239865972490227,5300,under 10k
+MA,758,758|4|copies/l wastewater|raw wastewater,39,0.137844797679055,12000,10k to 100k
+AR,73,73|4|copies/l wastewater|raw wastewater,38,0.267591640578451,42323,10k to 100k
+NV,1177,1177|4|copies/l wastewater|raw wastewater,38,0.0859131906580388,650000,100k to 1M
+NV,1180,1180|4|copies/l wastewater|raw wastewater,38,0.112446341324529,246258,100k to 1M
+OK,1697,1697|4|copies/l wastewater|raw wastewater,38,0.143025107010211,25000,10k to 100k
+TX,2586,2586|1|copies/l wastewater|raw wastewater,38,0.404606443439138,30000,10k to 100k
+SC,1815,1815|4|copies/l wastewater|raw wastewater,38,0.115000617081838,45000,10k to 100k
+AR,86,86|4|copies/l wastewater|raw wastewater,38,0.326603540050121,35000,10k to 100k
+NC,1493,1493|4|copies/l wastewater|post grit removal,38,0.325642985984322,20000,10k to 100k
+CT,274,274|4|copies/l wastewater|post grit removal,38,0.321243029723641,19500,10k to 100k
+PA,1759,1759|4|copies/l wastewater|post grit removal,38,0.160733973803319,22000,10k to 100k
+MA,756,756|4|copies/l wastewater|post grit removal,38,0.343538732714838,3000,under 10k
+VA,2011,2011|4|copies/l wastewater|raw wastewater,38,0.340659683592438,9340,under 10k
+SC,2583,2583|2|copies/l wastewater|raw wastewater,38,0.343807173898469,9000,under 10k
+AR,77,77|4|copies/l wastewater|raw wastewater,38,0.364958968903344,10200,10k to 100k
+CO,220,220|2|copies/l wastewater|raw wastewater,38,0.483918770675175,5714,under 10k
+AL,12,12|4|copies/l wastewater|raw wastewater,38,0.171967566024045,11000,10k to 100k
+KS,546,546|4|copies/l wastewater|raw wastewater,37,0.371681680676943,27000,10k to 100k
+NJ,2593,2593|1|copies/l wastewater|raw wastewater,37,0.187738123156271,76500,10k to 100k
+TX,1863,1863|4|copies/l wastewater|raw wastewater,37,0.476165006875417,170000,100k to 1M
+LA,2249,2249|1|copies/l wastewater|raw wastewater,37,0.209256133947206,22500,10k to 100k
+AZ,2597,2597|6|copies/l wastewater|raw wastewater,37,0.355067641483662,6000,under 10k
+NM,1235,1235|4|copies/l wastewater|raw wastewater,37,0.216932619153704,13000,10k to 100k
+NC,1498,1498|4|copies/l wastewater|raw wastewater,37,0.154717405686447,15000,10k to 100k
+CO,216,216|2|copies/l wastewater|raw wastewater,37,0.25279264582482,14286,10k to 100k
+TN,1834,1834|4|copies/l wastewater|raw wastewater,37,0.335112602713065,3710,under 10k
+AR,76,76|4|copies/l wastewater|raw wastewater,37,0.50421655019992,5500,under 10k
+MO,1059,1059|2|copies/l wastewater|raw wastewater,37,0.366609523383426,9700,under 10k
+MA,739,739|4|copies/l wastewater|post grit removal,37,0.15412438797737,100000,10k to 100k
+NH,2598,2598|2|copies/l wastewater|raw wastewater,36,0.180169483083255,90000,10k to 100k
+MO,1109,1109|2|copies/l wastewater|raw wastewater,36,0.443808681264447,15000,10k to 100k
+CA,105,105|4|copies/l wastewater|raw wastewater,36,0.105713613700184,50000,10k to 100k
+CA,104,104|1|copies/l wastewater|raw wastewater,36,0.117612529231935,40000,10k to 100k
+LA,604,604|4|copies/l wastewater|raw wastewater,36,0.215861815359651,99712,10k to 100k
+LA,606,606|4|copies/l wastewater|raw wastewater,36,0.136806034482729,262326,100k to 1M
+AR,85,85|4|copies/l wastewater|raw wastewater,36,0.172587984853806,13000,10k to 100k
+CT,273,273|4|copies/l wastewater|raw wastewater,36,0.173586301736545,25000,10k to 100k
+HI,356,356|4|copies/l wastewater|raw wastewater,35,0.187068466730438,5000,under 10k
+KY,566,566|4|copies/l wastewater|raw wastewater,35,0.420420750705282,5000,under 10k
+VT,1967,1967|2|copies/l wastewater|post grit removal,35,0.367530753043449,25000,10k to 100k
+WV,2083,2083|1|copies/l wastewater|raw wastewater,35,0.440158851822483,10364,10k to 100k
+LA,2295,2295|1|copies/l wastewater|raw wastewater,35,0.187560574240898,45000,10k to 100k
+GA,331,331|4|copies/l wastewater|post grit removal,35,0.380749928262441,325000,100k to 1M
+SC,2594,2594|2|copies/l wastewater|raw wastewater,35,0.434948050948879,16500,10k to 100k
+MO,1104,1104|2|copies/l wastewater|raw wastewater,35,0.432418152073682,12000,10k to 100k
+SD,2727,2727|1|copies/l wastewater|raw wastewater,34,0.280031733619775,3000,under 10k
+MD,735,735|4|copies/l wastewater|raw wastewater,34,0.145173941612115,270000,100k to 1M
+TX,2280,2280|1|copies/l wastewater|raw wastewater,34,0.224804237285389,158298,100k to 1M
+CA,2601,2601|1|copies/g dry sludge|post grit removal,34,0.423476910523595,95000,10k to 100k
+NM,1237,1237|4|copies/l wastewater|raw wastewater,34,0.323112884508335,5852,under 10k
+VT,1963,1963|4|copies/l wastewater|raw wastewater,34,0.218660619988363,3500,under 10k
+NV,1178,1178|4|copies/l wastewater|raw wastewater,34,0.0998684495495385,265000,100k to 1M
+LA,613,613|4|copies/l wastewater|raw wastewater,34,0.393812828201764,20000,10k to 100k
+GU,2185,2185|4|copies/l wastewater|raw wastewater,33,0.408734302718766,8000,under 10k
+ME,706,706|4|copies/l wastewater|raw wastewater,33,0.753692199731319,1400,under 10k
+SC,2592,2592|2|copies/l wastewater|raw wastewater,33,0.297622514387885,11000,10k to 100k
+GU,2189,2189|4|copies/l wastewater|raw wastewater,33,0.353990057572349,7000,under 10k
+LA,664,664|4|copies/l wastewater|raw wastewater,33,0.225452872176755,60000,10k to 100k
+ND,1507,1507|4|copies/l wastewater|raw wastewater,32,0.244239371169396,25679,10k to 100k
+SD,2726,2726|1|copies/l wastewater|raw wastewater,32,0.241036757234881,13788,10k to 100k
+OK,1700,1700|4|copies/l wastewater|raw wastewater,32,0.114749774404536,93000,10k to 100k
+OK,1694,1694|4|copies/l wastewater|raw wastewater,32,0.226248214659476,11500,10k to 100k
+SC,2595,2595|2|copies/l wastewater|raw wastewater,32,0.234499326865334,25000,10k to 100k
+AR,82,82|4|copies/l wastewater|post grit removal,32,0.194775244694693,28500,10k to 100k
+AR,79,79|4|copies/l wastewater|raw wastewater,32,0.318084520773821,5000,under 10k
+LA,2337,2337|1|copies/l wastewater|raw wastewater,32,0.394415813932201,8552,under 10k
+PA,1793,1793|5|copies/l wastewater|raw wastewater,32,0.174511663815342,70000,10k to 100k
+TX,1861,1861|4|copies/l wastewater|raw wastewater,32,0.340558181482501,143000,100k to 1M
+IA,538,538|4|copies/l wastewater|raw wastewater,32,0.33986534224687,6357,under 10k
+IL,412,412|1|copies/l wastewater|raw wastewater,31,0.310534552114536,5100,under 10k
+IN,2599,2599|1|copies/l wastewater|raw wastewater,31,0.162167772503197,38882,10k to 100k
+IA,537,537|4|copies/l wastewater|raw wastewater,31,0.209769024450373,5201,under 10k
+SC,1813,1813|1|copies/l wastewater|raw wastewater,31,0.355348780529357,64170,10k to 100k
+TX,1880,1880|1|copies/l wastewater|raw wastewater,30,0.159782862690841,22275,10k to 100k
+LA,2345,2345|1|copies/l wastewater|raw wastewater,30,0.549700206788899,17000,10k to 100k
+AR,72,72|4|copies/l wastewater|raw wastewater,29,0.376988902709009,10500,10k to 100k
+IN,528,528|0|copies/l wastewater|raw wastewater,29,0.165543907933425,6208,under 10k
+NM,1242,1242|2|copies/l wastewater|raw wastewater,29,0.14189152848494,45000,10k to 100k
+FL,2409,2409|2|copies/l wastewater|raw wastewater,29,0.237237546458373,22417,10k to 100k
+FL,2404,2404|2|copies/l wastewater|raw wastewater,28,0.188172034310162,139856,100k to 1M
+IN,525,525|0|copies/l wastewater|raw wastewater,28,0.273951080461957,36000,10k to 100k
+AL,10,10|4|copies/l wastewater|raw wastewater,28,0.294880249314102,9000,under 10k
+NC,1494,1494|4|copies/l wastewater|raw wastewater,28,0.15371779943008,10000,under 10k
+MI,774,774|2|copies/l wastewater|post grit removal,27,0.228399223518368,70000,10k to 100k
+TX,1862,1862|4|copies/l wastewater|raw wastewater,27,0.135124074645396,142000,100k to 1M
+NE,1175,1175|2|copies/l wastewater|raw wastewater,26,0.333650337718748,5560,under 10k
+TX,2608,2608|1|copies/l wastewater|raw wastewater,26,0.313565075819304,3000000,over 1M
+TX,2635,2635|1|copies/l wastewater|raw wastewater,26,0.387386414815872,596153,100k to 1M
+OR,1756,1756|1|copies/l wastewater|raw wastewater,26,0.224788530368613,24120,10k to 100k

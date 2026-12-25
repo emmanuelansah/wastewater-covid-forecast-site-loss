@@ -1,0 +1,18 @@
+\begin{thebibliography}{1}
+
+\bibitem{bracher2021}
+Bracher J, Ray EL, Gneiting T, Reich NG.
+\newblock Evaluating epidemic forecasts in an interval format.
+\newblock PLoS Comput Biol. 2021;17:e1008618.
+
+\bibitem{kunsch1989}
+K{\"u}nsch HR.
+\newblock The jackknife and the bootstrap for general stationary observations.
+\newblock Ann Stat. 1989;17:1217-41.
+
+\bibitem{carpenter2017}
+Carpenter B, Gelman A, Hoffman MD, Lee D, Goodrich B, Betancourt M, et~al.
+\newblock Stan: a probabilistic programming language.
+\newblock J Stat Softw. 2017;76(1):1-32.
+
+\end{thebibliography}

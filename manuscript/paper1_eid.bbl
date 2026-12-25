@@ -1,0 +1,117 @@
+\begin{thebibliography}{10}
+
+\bibitem{campillo2021}
+Campillo-Funollet E, Van~Yperen J, Allman P, Bell M, Beresford W, Clay J,
+  et~al.
+\newblock Predicting and forecasting the impact of local outbreaks of
+  {COVID-19}: use of {SEIR-D} quantitative epidemiological modelling for
+  healthcare demand and capacity.
+\newblock Int J Epidemiol. 2021;50:1103-13.
+
+\bibitem{peccia2020}
+Peccia J, Zulli A, Brackney DE, Grubaugh ND, Kaplan EH, Casanovas-Massana A,
+  et~al.
+\newblock Measurement of {SARS-CoV-2} {RNA} in wastewater tracks community
+  infection dynamics.
+\newblock Nat Biotechnol. 2020;38:1164-7.
+
+\bibitem{kaplan2021}
+Kaplan EH, Wang D, Wang M, Malik AA, Zulli A, Peccia J.
+\newblock Aligning {SARS-CoV-2} indicators via an epidemic model: application
+  to hospital admissions and {RNA} detection in sewage sludge.
+\newblock Health Care Manag Sci. 2021;24:320-9.
+
+\bibitem{hill2023}
+Hill DT, Alazawi MA, Moran EJ, Bennett LJ, Bradley I, Collins MB, et~al.
+\newblock Wastewater surveillance provides 10-days forecasting of {COVID-19}
+  hospitalizations superior to cases and test positivity: a prediction study.
+\newblock Infect Dis Model. 2023;8:1138-50.
+
+\bibitem{gudde2025}
+Gudde A, Krogsgaard LW, Benedetti G, Schierbech SK, Brokhattingen N, Petrovic
+  K, et~al.
+\newblock Predicting hospital admissions due to {COVID-19} in {Denmark} using
+  wastewater-based surveillance.
+\newblock Sci Total Environ. 2025;966:178674.
+
+\bibitem{markcarew2026}
+Mark-Carew M, Bias M, Reckling S, Madhobi K, Cornforth D, Volkov I, et~al.
+\newblock Progress and expansion of the {National Wastewater Surveillance
+  System}, {United States}, 2020--2024.
+\newblock Emerg Infect Dis. 2026;32(13).
+
+\bibitem{reckling2026}
+Reckling S, Reese H, Oakley LP, Mitasova H.
+\newblock A geospatial analysis comparing wastewater-monitored sewershed and
+  statewide populations for 32 states participating in {CDC's} {National
+  Wastewater Surveillance System}, 2021-2024.
+\newblock PLOS Glob Public Health. 2026;6:e0006243.
+
+\bibitem{cdc2026}
+{Centers for Disease Control and Prevention}. National wastewater data:
+  respiratory viruses; 2026.
+\newblock Available from:
+  \url{https://www.cdc.gov/wastewater/respiratory-viruses/national.html}.
+
+\bibitem{lo2025}
+Lo ESK, So SCY, Wong LT, Mohammad KN, Law KY, Chan KS, et~al.
+\newblock Optimisation of wastewater surveillance for {COVID-19} after
+  resumption of normalcy from the pandemic: a case of {Hong Kong}.
+\newblock Epidemics. 2025;53:100853.
+
+\bibitem{carpenter2017}
+Carpenter B, Gelman A, Hoffman MD, Lee D, Goodrich B, Betancourt M, et~al.
+\newblock Stan: a probabilistic programming language.
+\newblock J Stat Softw. 2017;76(1):1-32.
+
+\bibitem{bracher2021}
+Bracher J, Ray EL, Gneiting T, Reich NG.
+\newblock Evaluating epidemic forecasts in an interval format.
+\newblock PLoS Comput Biol. 2021;17:e1008618.
+
+\bibitem{gneiting2007}
+Gneiting T, Raftery AE.
+\newblock Strictly proper scoring rules, prediction, and estimation.
+\newblock J Am Stat Assoc. 2007;102:359-78.
+
+\bibitem{bosse2023}
+Bosse NI, Abbott S, Cori A, {van Leeuwen} E, Bracher J, Funk S.
+\newblock Scoring epidemiological forecasts on transformed scales.
+\newblock PLoS Comput Biol. 2023;19:e1011393.
+
+\bibitem{kunsch1989}
+K{\"u}nsch HR.
+\newblock The jackknife and the bootstrap for general stationary observations.
+\newblock Ann Stat. 1989;17:1217-41.
+
+\bibitem{radermacher2025}
+Radermacher J, Thiel S, Kannt A, Fr{\"o}hlich H.
+\newblock Wastewater as an early indicator for short-term forecasting
+  {COVID-19} hospitalization in {Germany}.
+\newblock BMC Public Health. 2025;25:2910.
+
+\bibitem{schenk2024}
+Schenk H, Rauch W, Zulli A, Boehm AB.
+\newblock {SARS-CoV-2} surveillance in {US} wastewater: leading indicators and
+  data variability analysis in 2023--2024.
+\newblock PLoS One. 2024;19:e0313927.
+
+\bibitem{exner2026}
+Exner T, Fl{\"u}gel I, Greiner T, Lukas M, Obermaier N, P{\"u}tz P, et~al.
+\newblock Wastewater surveillance: a national concept for {Germany}, a refined
+  approach to surveillance site selection.
+\newblock Microorganisms. 2026;14:1197.
+
+\bibitem{nasem2024}
+{National Academies of Sciences, Engineering, and Medicine}.
+\newblock Increasing the Utility of Wastewater-based Disease Surveillance for
+  Public Health Action: A Phase 2 Report.
+\newblock Washington, DC: The National Academies Press; 2024.
+
+\bibitem{tang2025}
+Tang J, Rumack A, Wilder B, Rosenfeld R.
+\newblock Real-time forecasting of data revisions in epidemic surveillance
+  streams.
+\newblock PLoS Comput Biol. 2025;21:e1013709.
+
+\end{thebibliography}
