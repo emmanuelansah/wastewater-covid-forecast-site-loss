@@ -13,11 +13,12 @@ authors:
     given-names: Emmanuel Kofi
     affiliation: "Kwame Nkrumah University of Science and Technology, Kumasi, Ghana"
     orcid: "https://orcid.org/0009-0004-0404-514X"
+doi: "10.5281/zenodo.25639318"
 repository-code: "https://github.com/emmanuelansah/wastewater-covid-forecast-site-loss"
 license:
   - MIT
   - CC-BY-4.0
-version: 1.0.0
+version: 1.0.1
 keywords:
   - COVID-19
   - SARS-CoV-2

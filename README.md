@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25639318.svg)](https://doi.org/10.5281/zenodo.25639318)
+
 # Wastewater Surveillance and Robustness of State-Level COVID-19 Hospital Admission Forecasts to Site Loss, United States, 2022–2026
 
 Code, results and manuscript for a study that asks whether SARS-CoV-2 wastewater data improve weekly forecasts of COVID-19 hospital admissions in US states, how much of any improvement is lost to publication delays and to the loss of sampling sites, and how much wastewater adds when hospital reporting is interrupted.
@@ -7,7 +9,7 @@ Code, results and manuscript for a study that asks whether SARS-CoV-2 wastewater
 - Emmanuel Ansah, Department of Mathematics, Tulane University, New Orleans, Louisiana, USA (corresponding author, eansah@tulane.edu; ORCID [0009-0005-9633-0710](https://orcid.org/0009-0005-9633-0710))
 - Emmanuel Kofi Frimpong, Kwame Nkrumah University of Science and Technology, Kumasi, Ghana (ORCID [0009-0004-0404-514X](https://orcid.org/0009-0004-0404-514X))
 
-The manuscript has been prepared for *Emerging Infectious Diseases*. Citation details are in [`CITATION.cff`](CITATION.cff).
+The manuscript has been prepared for *Emerging Infectious Diseases*. The code and results are archived on Zenodo at [doi:10.5281/zenodo.25639318](https://doi.org/10.5281/zenodo.25639318) (version 1.0.1: [doi:10.5281/zenodo.25639319](https://doi.org/10.5281/zenodo.25639319)), and citation details are in [`CITATION.cff`](CITATION.cff).
 
 ## Main findings
 
