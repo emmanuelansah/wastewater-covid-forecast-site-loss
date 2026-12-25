@@ -4,7 +4,7 @@ Code, results and manuscript for a study that asks whether SARS-CoV-2 wastewater
 
 **Authors**
 
-- Emmanuel Ansah, Department of Mathematics, Tulane University, New Orleans, Louisiana, USA (corresponding author, eansah@tulane.edu)
+- Emmanuel Ansah, Department of Mathematics, Tulane University, New Orleans, Louisiana, USA (corresponding author, eansah@tulane.edu; ORCID [0009-0005-9633-0710](https://orcid.org/0009-0005-9633-0710))
 - Emmanuel Kofi Frimpong, Kwame Nkrumah University of Science and Technology, Kumasi, Ghana (ORCID [0009-0004-0404-514X](https://orcid.org/0009-0004-0404-514X))
 
 The manuscript has been prepared for *Emerging Infectious Diseases*. Citation details are in [`CITATION.cff`](CITATION.cff).
