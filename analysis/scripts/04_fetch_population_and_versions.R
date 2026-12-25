@@ -58,7 +58,9 @@ if (!file.exists(f_nwss)) {
 }
 cat("nwss release rows:", nrow(fread(f_nwss)), "\n")
 
-# refresh the checksums for the whole freeze folder
+# checksums for the whole freeze folder: SHA256SUMS records the original 30 Oct 2026 freeze and is never
+# overwritten; a later run writes SHA256SUMS.downloaded so the two can be compared
 files <- sort(list.files(raw, pattern = "\\.(csv|json)$"))
 sums <- vapply(file.path(raw, files), function(f) system2("sha256sum", shQuote(f), stdout = TRUE), "")
-writeLines(sub(paste0(raw, "/"), "", sums, fixed = TRUE), file.path(raw, "SHA256SUMS"))
+manifest <- file.path(raw, if (file.exists(file.path(raw, "SHA256SUMS"))) "SHA256SUMS.downloaded" else "SHA256SUMS")
+writeLines(sub(paste0(raw, "/"), "", sums, fixed = TRUE), manifest)

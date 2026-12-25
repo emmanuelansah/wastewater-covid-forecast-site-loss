@@ -141,7 +141,7 @@ p <- ggplot(band, aes(week)) +
   labs(x = NULL, y = "percent of hospitals reporting",
        title = "Share of each state's hospitals that reported COVID-19 admissions")
 save_fig(p, "03_nhsn_percent_reporting.png", sprintf(
-  "Hospitals send CDC their weekly COVID admission counts. The line is the typical state and the shaded band covers most states (the middle 80 percent). Outside one period, nearly all hospitals report. From %s to %s (orange) reporting was voluntary, and in the typical state only about %d percent of hospitals reported (one week fell as low as %d percent). Admission counts from those weeks are undercounts and cannot be used as they are; we will leave those weeks out of scoring or treat them separately. Only the 50 states and DC are shown.",
+  "Hospitals send CDC their weekly COVID admission counts. The line is the typical state and the shaded band covers most states (the middle 80 percent). Outside one period, nearly all hospitals report. From %s to %s (orange) reporting was voluntary, and in the typical state only about %d percent of hospitals reported (one week fell as low as %d percent). Admission counts from those weeks are undercounts and cannot be used as they are, so those weeks are left out of scoring (decision D1). Only the 50 states and DC are shown.",
   format(min(gap$week), "%B %Y"), format(max(gap$week), "%B %Y"), as.integer(round(median(gap$med))),
   as.integer(round(min(gap$med)))), 9, 4.5)
 

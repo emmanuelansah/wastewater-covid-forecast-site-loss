@@ -14,13 +14,13 @@ Round 1, 30 Oct 2026, data freeze `data/raw/2026-10-30/`. Figures and captions: 
 
 ## Decisions and consequences for the analysis
 
-- D1. Exclude the weeks ending 11 May 2024 to 2 Nov 2024 from scoring. In model fitting, treat admissions in those weeks as missing rather than as true low counts. Report one sensitivity analysis that keeps them, flagged.
-- D2. Main panel: the 45 continuously covered jurisdictions (list in `tables/jurisdiction_coverage_panel.csv`). Site-removal curves (RQ2 schemes B, C, E) need at least 3 sites to remove, so report them on the 38 states with at least 3 sites in 95 percent of weeks, and say so.
+- D1. Exclude the weeks ending 11 May 2024 to 2 Nov 2024 from scoring. In model fitting, treat admissions in those weeks as missing rather than as true low counts. Report one sensitivity analysis that keeps them, flagged. Outcome: this sensitivity analysis was not run, and the manuscript states it as a limitation.
+- D2. Main panel: the 45 continuously covered jurisdictions (list in `tables/jurisdiction_coverage_panel.csv`). Site-removal curves (RQ2 schemes B, C, E) need at least 3 sites to remove, so they are reported on the 38 states with at least 3 sites in 95 percent of weeks.
 - D3. Stage 1 must be a censored model. Non-detects are too common (up to 62 percent of samples a week) and cluster at low levels, so dropping them or setting them to zero would bias the signal exactly when waves start.
 - D4. Stage 1 needs site-by-method effects, not one effect per site, because 13 to 20 methods run at once and most sites switched method at least once.
-- D5. Weekly sewage readings are noisy, so stage 1 must smooth over time (the latent temporal prior in plan section 6.1 is essential, not optional).
+- D5. Weekly sewage readings are noisy, so stage 1 must smooth over time (the latent temporal prior of the stage 1 model is essential, not optional).
 - D6. Expect little gain at 2 and 3 week horizons and at most a short (about 1 week) head start. This supports H1 as written: any gain is likely concentrated in surge-onset weeks. Do not claim a lead time.
-- D7. Use the Sept 2023 Biobot exit as a real site-loss event for scheme A (replay) and as an illustration of scheme D (block loss) in the paper.
+- D7. Use the Sept 2023 Biobot exit as a real site-loss event for scheme A (replay) and as an illustration of scheme D (block loss). Outcome: scheme A was not run (M5-D6).
 - D8. The crude state signal used in figs 05 and 06 is for looking only and is never a model input.
 
 ## Round 2 (30 Oct 2026, script 03, figures 07 to 12)
@@ -38,11 +38,11 @@ Decisions:
 - D9. Keep same-day replicate samples. A "method" is site + lab method + units + sample matrix; readings are compared only within one method.
 - D10. Stage 1 measurement error must depend on site size: let the observation variance fall with population served (for example log SD linear in log population), so small sites are down-weighted automatically.
 - D11. Each site-method gets its own baseline offset; a method change starts a new offset, never a change in the latent state signal.
-- D12. Use within-state agreement (`tables/within_state_agreement.csv`) as the stratifier for H2d, fixed now, before any forecast is scored.
+- D12. Use within-state agreement (`tables/within_state_agreement.csv`) as the stratifier for H2d, fixed before any forecast was scored. The final analysis grouped states into tertiles of agreement.
 - D13. The censored likelihood is required, and the censoring share differs by source, so check stage 1 fits separately for state-run and contractor sites.
-- D14. Use the Biobot exit (`tables/biobot_site_fate.csv`) as the real site-loss event for scheme A; Arkansas is the illustrative case.
+- D14. Use the Biobot exit (`tables/biobot_site_fate.csv`) as the real site-loss event for scheme A; Arkansas is the illustrative case. Outcome: superseded by M5-D6.
 
-- D15 (agreed with Emmanuel 30 Oct 2026). WastewaterSCAN rows (100,533, CC BY-NC licence) are left out of the main analysis; they may be used only in a labelled sensitivity check. From round 3 on, every script drops `source == "WastewaterSCAN"`.
+- D15 (30 Oct 2026). WastewaterSCAN rows (100,533, CC BY-NC licence) are left out of every analysis. From round 3 on, every script drops `source == "WastewaterSCAN"`.
 
 ## Round 3 (30 Oct 2026, scripts 04 and 05, figures 13 to 15)
 
@@ -52,14 +52,14 @@ Findings:
 15. Population coverage (fig 13, WastewaterSCAN excluded): sites cover about 38 percent of the US population in a typical week; the typical state covers 31 percent; 17 states cover under a quarter (ND, TN, MS, AL near zero); DC, UT, HI, DE, NY highest.
 16. Hospital count revisions (fig 14, Nov 2024 on): first published counts are almost always too low, never too high. At 1 week the typical count is about 4 percent below final and only 54 percent are within 5 percent of final; 75 percent at 2 weeks, 89 percent at 8 weeks. The worst 10 percent are 20 percent or more too low at 1 week.
 17. Wastewater reporting delay (fig 15, Feb to Sept 2026): typical sample appears 12 days after collection (Verily 9, state labs 14); 6 percent within a week, 54 percent within two weeks; 94 percent of site-days appear within five weeks.
-18. Key consequence, combining findings 7, 16 and 17: wastewater leads admissions by at most about a week, but it reaches the public data about 12 days after collection, while a week's admission count is published within about a week (slightly too low). In real time, therefore, the latest wastewater a forecaster can see is usually no newer than the latest admissions, and the apparent head start largely disappears. This is probably a central reason for the null gains reported by CDC and New York, and it is a finding the paper can state plainly.
+18. Key consequence, combining findings 7, 16 and 17: wastewater leads admissions by at most about a week, but it reaches the public data about 12 days after collection, while a week's admission count is published within about a week (slightly too low). In real time, therefore, the latest wastewater a forecaster can see is usually no newer than the latest admissions, and the apparent head start largely disappears. This is probably a central reason for the null gains reported by CDC and New York.
 
 Decisions:
-- D16. Forecasts at each origin use only wastewater samples that had appeared by the origin date: for 2026, from the archive; before 2026 (no archive), by applying the measured delay distribution (fig 15, by source) to the full data. State this approximation.
-- D17. RQ3 (vintage effect) is run for admissions from Nov 2024 using the lag-1 counts, and for wastewater from Feb 2026 only. It is secondary and labelled exploratory.
-- D18. Group results by population coverage (`tables/population_coverage_by_state.csv`) alongside within-state agreement (D12). Fix the cut points before scoring (proposed: under 25, 25 to 50, over 50 percent).
-- D19. Report a comparison with and without the reporting delay (an "oracle" run that sees wastewater immediately against the honest real-time run). The gap between them measures how much of wastewater's potential value the delay destroys. Cheap to add and directly useful to CDC.
+- D16. Forecasts at each origin use only wastewater samples that had appeared by the origin date. Publication dates are archived only from February 2026, so every sample, including those from 2026, is given a publication delay drawn from the delay distribution measured in that archive (figure 15, by source; script 09). The manuscript states this approximation.
+- D17. RQ3 (vintage effect) is run for admissions from Nov 2024, using the counts as they were published at each forecast date. The wastewater inputs are not varied (V-D1 in `stage2/VINTAGE_RESULTS.md`). It is secondary and labelled exploratory.
+- D18. Group results by population coverage (`tables/population_coverage_by_state.csv`) alongside within-state agreement (D12). The cut points, fixed before scoring, are under 25, 25 to 50 and over 50 percent.
+- D19. Report a comparison with and without the reporting delay (an "oracle" run that sees wastewater immediately against the honest real-time run). The gap between them measures how much of wastewater's potential value the delay destroys.
 
-## Still open
+## After the exploratory analysis
 
-- Next: modelling. Stage 1 pilot on 5 states (censored site-method model), choosing INLA or Stan on speed and fit.
+The censored site-and-method stage 1 model was then piloted on 5 states to choose between INLA and Stan (`stage1/PILOT_NOTES.md`, decision E1).

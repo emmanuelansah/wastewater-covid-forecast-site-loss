@@ -1,6 +1,7 @@
 # Step 0: download the two CDC datasets that scripts 01 to 24 start from.
 #
-# Datasets (data.cdc.gov, public domain):
+# Datasets (data.cdc.gov; licence in the metadata: "Public Domain U.S. Government"). The sample file also
+# holds WastewaterSCAN rows, which come under separate terms of use and are left out of every analysis.
 #   j9g8-acpt  NWSS SARS-CoV-2 wastewater sample-level data  -> j9g8-acpt_sars_cov2_samples.csv
 #   ua7e-t2fy  NHSN weekly hospital respiratory data by state  -> ua7e-t2fy_nhsn_weekly.csv
 # The paper used the freeze downloaded on 30 Oct 2026, whose checksums are in data/raw/2026-10-30/SHA256SUMS.

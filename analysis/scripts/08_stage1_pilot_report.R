@@ -1,5 +1,5 @@
 # Step 8: compare the stage 1 pilot fits (INLA, Stan) with the crude signal used in the checks.
-# Light: reads stage1/pilot/*.rds; runs on the laptop in seconds.
+# Light: reads stage1/pilot/*.rds; runs in seconds.
 # Run from analysis/:  Rscript scripts/08_stage1_pilot_report.R
 
 suppressPackageStartupMessages({

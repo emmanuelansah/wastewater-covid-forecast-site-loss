@@ -28,19 +28,19 @@ On the count scale the pattern is the same (oracle 0.960, 0.945, 0.925; real tim
 4. The largest gain is as a backup: with hospital data 4 weeks out of date, wastewater cuts error by about 10 percent at every horizon.
 5. Random site loss degrades the gain smoothly and monotonically, with no cliff. RQ2 is measurable, but the differences are a percent or two, so the full study needs precise models and an honest uncertainty statement. H2a (flat over a wide range) is broadly supported.
 
-## Caveats (carry into the write-up of this step)
+## Caveats of this screening analysis
 
 - The admissions-only comparator is a deliberately simple regression; a stronger baseline (the stage 2 Bayesian model, the CDC hub baseline) may shrink the gains.
 - The wastewater feature is crude: non-detects at LOD/2, z-scores per site-method computed over the whole period (a small look-ahead shared by oracle and real time), a plain median across sites.
-- The reporting delay before 2026 is simulated from the 2026 distribution (D16); Biobot uses the Verily distribution.
+- The reporting delay of every sample is simulated from the 2026 distribution (D16); Biobot uses the Verily distribution.
 - Admissions are final values, not as first published (RQ3 is not tested here).
 - Bootstrap intervals resample origin weeks and ignore correlation between neighbouring weeks, so they are too narrow.
 - Phases are defined from final data on the target week, as planned.
 
 ## Consequences for the Bayesian stage
 
-- C1. Proceed with the two-stage Bayesian model as planned. The stage 1 model (censoring, site-method offsets, size-dependent noise, smoothing) should increase the wastewater signal over this crude version; the paper should report how much, using this screening run as the reference point.
-- C2. Promote two findings to headline results alongside RQ2: the cost of the reporting delay (oracle against real time, D19) and the backup value in a hospital data blackout (a new check, to be added to the protocol as RQ1b before scoring the Bayesian model).
-- C3. Keep site-loss schemes B to E, and report them in both oracle and real-time settings.
-- C4. Fix stratifiers now: epidemic phase (as above), population coverage (under 25, 25 to 50, over 50 percent), within-state agreement (median split).
+- C1. Proceed with the two-stage Bayesian model as planned. The stage 1 model (censoring, site-method offsets, size-dependent noise, smoothing) should increase the wastewater signal over this crude version. Script 14 compares the Bayesian results with this screening run.
+- C2. Two findings become headline results alongside RQ2: the cost of the reporting delay (oracle against real time, D19), added to the protocol as RQ1a, and the backup value in a hospital data blackout, added as RQ1b. Both were added before any Bayesian model was fitted.
+- C3. Keep site-loss schemes B to E, and report them in both oracle and real-time settings. Outcome: the final site-loss experiments used the real-time setting only (M5-D2), a departure listed in the manuscript Appendix.
+- C4. Stratifiers, fixed before any Bayesian forecast was scored: epidemic phase (as above), population coverage (under 25, 25 to 50, over 50 percent), within-state agreement (median split). Outcome: the final analysis grouped agreement in tertiles, a departure listed in the manuscript Appendix.
 - C5. Calibration needs attention: the Bayesian stage 2 must reach close to nominal interval coverage, or WIS comparisons will mix sharpness and miscalibration.

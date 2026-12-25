@@ -75,7 +75,7 @@ p <- ggplot(noise, aes(pop, 10^noise)) +
   labs(x = "people served by the site", y = "typical week-to-week wobble (times up or down)",
        title = "Smaller sites give noisier readings")
 save_fig(p, "07_site_noise_by_size.png", sprintf(
-  "Each dot is one sampling site. Up the side: how much a site's reading jumps around from one week to the next beyond its underlying trend, shown as a multiplying factor (2 means a reading is often twice or half what the trend says). Along the bottom: how many people the site serves. The black line is the average pattern. Small sites wobble more: a typical site serving under 10,000 people is off by a factor of about %.1f, a site serving over 1 million by about %.1f. So small sites carry less information each week, and the model should trust them less. It also means removing small sites first should cost less than removing sites at random (hypothesis H2b).",
+  "Each dot is one sampling site. Up the side: how much a site's reading jumps around from one week to the next beyond its underlying trend, shown as a multiplying factor (2 means a reading is often twice or half what the trend says). Along the bottom: how many people the site serves. The black line is the average pattern. Small sites wobble more: a typical site serving under 10,000 people is off by a factor of about %.1f, a site serving over 1 million by about %.1f. Small sites therefore carry less information each week, and the model gives them less weight. This finding motivated hypothesis H2b, which expected that removing small sites first would cost less than removing sites at random.",
   10^nsum[size == "under 10k", med], 10^nsum[size == "over 1M", med]), 9, 5.2)
 
 # ------------------------------------------------------------------ 08. do sites in the same state agree
@@ -97,7 +97,7 @@ p <- ggplot(agree, aes(r, state)) +
        title = "Do sites in the same state tell the same story?") +
   theme(axis.text.y = element_text(size = 7), panel.grid.major.y = element_blank())
 save_fig(p, "08_within_state_agreement.png", sprintf(
-  "For every site we ask how closely its weekly readings follow the average of the other sites in the same state; each dot is the typical site in that state, and bigger dots mean more sites. Across states the typical value is %.2f, from %.2f (%s) to %.2f (%s). Where sites agree closely, losing some of them should matter little, because the others say the same thing. Where they disagree (lower down), each site adds something of its own, so losing sites may hurt forecasts more. The paper will test exactly this (hypothesis H2d). States with fewer than 3 sites are left out.",
+  "For every site we ask how closely its weekly readings follow the average of the other sites in the same state; each dot is the typical site in that state, and bigger dots mean more sites. Across states the typical value is %.2f, from %.2f (%s) to %.2f (%s). Where sites agree closely, losing some of them should matter little, because the others say the same thing. Where they disagree (lower down), each site adds something of its own, so losing sites may hurt forecasts more. This reasoning motivated hypothesis H2d. States with fewer than 3 sites are left out.",
   median(agree$r), min(agree$r), as.character(agree$state[1]), max(agree$r), as.character(agree$state[nrow(agree)])), 8, 9)
 
 # ------------------------------------------------------------------ 09. what a change of lab method does

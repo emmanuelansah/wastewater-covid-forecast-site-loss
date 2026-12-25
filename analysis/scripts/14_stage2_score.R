@@ -1,5 +1,5 @@
 # Step 14 (M3 to M4): score the stage 2 forecasts and answer RQ1, RQ1a (delay cost) and RQ1b (blackout).
-# Light; runs on the laptop in a minute. Run from analysis/:  Rscript scripts/14_stage2_score.R
+# Light; runs in about a minute. Run from analysis/:  Rscript scripts/14_stage2_score.R
 # Reads stage2/fc/*.rds. Scoring follows the feasibility checks (script 06):
 # WIS on log(1 + admissions) over 23 quantiles (main) and on counts (secondary), relative WIS against
 # the admissions-only model A on the same rows, 90 percent bootstrap intervals over forecast dates.
@@ -202,7 +202,7 @@ p <- ggplot(d28, aes(100 * coverage, rel)) + geom_hline(yintercept = 1, colour =
   labs(x = "percent of residents covered by sewage sites", y = "error relative to hospital-only, 2 weeks ahead",
        title = "Which states gain from the sewage signal?")
 save_fig(p, "28_by_state_coverage.png", sprintf(
-  "Each label is a state, placed by how much the sewage signal (real time) changed its 2-week-ahead forecast error (below the line means it helped) and by the share of residents covered by sewage sites. %d of %d states are helped. The rank correlation between gain and coverage is %.2f (a clearly negative value would mean more coverage, more gain). Grouped, the error ratio is %s.",
+  "Each label is a state, placed by how much the sewage signal (real time) changed its 2-week-ahead forecast error (below the line means it helped) and by the share of residents covered by sewage sites. %d of %d states are helped. The rank correlation between gain and coverage is %.2f (a clearly negative value would mean that states with more coverage gain more). Grouped, the error ratio is %s.",
   d28[rel < 1, .N], nrow(d28), cor(d28$rel, d28$coverage, method = "spearman"),
   paste(by_cov[model == "WR" & h == 2][order(cov_group), sprintf("%.2f where coverage is %s", rel, cov_group)], collapse = ", ")), 8, 5.5)
 

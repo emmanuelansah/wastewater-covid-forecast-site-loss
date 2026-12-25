@@ -1,4 +1,4 @@
-# Step 11 (M2 check-in): what the rolling stage 1 fits show. Light, runs on the laptop.
+# Step 11 (M2 report): what the rolling stage 1 fits show. Light, runs in minutes.
 # Run from analysis/:  Rscript scripts/11_stage1_rolling_report.R
 # Reads stage1/rolling/<mode>/<state>.rds. Writes figures 22 to 23 with captions,
 # stage1/rolling_signal.csv (the signal as known on each forecast day) and stage1/tables/.

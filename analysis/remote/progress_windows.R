@@ -1,4 +1,4 @@
-# Progress of the site-loss run on the Tulane PC (Windows): jobs done, last runner events, stage 1 fits left.
+# Progress of the site-loss run on a Windows computer: jobs done, last runner events, stage 1 fits left.
 # Usage, from analysis/:  Rscript remote/progress_windows.R
 suppressPackageStartupMessages(library(data.table))
 done <- readLines("local_run/queue_done.txt")

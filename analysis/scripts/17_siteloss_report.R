@@ -1,4 +1,4 @@
-# Step 17 (M5): site-loss results (RQ2, H2a to H2d). Light; runs on the laptop.
+# Step 17 (M5): site-loss results (RQ2, H2a to H2d). Light; runs in minutes.
 # Run from analysis/:  Rscript scripts/17_siteloss_report.R
 # Reads stage2/siteloss/scores/*.rds. Writes stage2/tables/siteloss_*.csv,
 # figures 29 to 31 and their captions (appended to stage2/FIGURES.md).

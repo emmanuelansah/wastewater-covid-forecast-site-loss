@@ -34,7 +34,7 @@ load_res <- function(f) tryCatch(readRDS(f), error = function(e) NULL)
 res <- if (file.exists(out_file)) load_res(out_file) else NULL
 if (is.null(res) && file.exists(paste0(out_file, ".bak"))) res <- load_res(paste0(out_file, ".bak"))
 if (is.null(res)) res <- data.table()
-# technical failures (on Modal, Stan's temporary files filled /tmp) are refitted; "fewer than 5 samples" stays
+# technical failures (for example when Stan's temporary files fill /tmp) are refitted; "fewer than 5 samples" stays
 if (nrow(res)) res <- res[is.na(error) | grepl("^fewer than", error)]
 save_res <- function(res) {
   tmp <- paste0(out_file, ".tmp"); saveRDS(res, tmp)
@@ -92,7 +92,7 @@ for (st in states) for (t in origins) {
   rm_sites <- if (n_rm > 0) head(removal_order(pf, st, t), n_rm) else character(0)
   p <- if (n_rm > 0) prepare_state(ww_by_state[[st]][!site %in% rm_sites], st, from = from, to = t, available_by = t + PUBLISH_LAG) else pf
   t0 <- Sys.time()
-  # up to 3 attempts: on the Tulane PC (Windows) about 5 percent of fits lose a chain's output CSV;
+  # up to 3 attempts: on one Windows computer about 5 percent of fits lost a chain's output CSV;
   # the seed is fixed, so a retry gives the fit a clean first attempt would have
   for (attempt in 1:3) {
     f <- tryCatch(if (nrow(p$d) < 5) stop("fewer than 5 samples") else

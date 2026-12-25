@@ -20,7 +20,7 @@ For honest forecasts, the share of real outcomes that fall inside a forecast ran
 
 ## 28_by_state_coverage.png
 
-Each label is a state, placed by how much the sewage signal (real time) changed its 2-week-ahead forecast error (below the line means it helped) and by the share of residents covered by sewage sites. 40 of 45 states are helped. The rank correlation between gain and coverage is -0.04 (a clearly negative value would mean more coverage, more gain). Grouped, the error ratio is 0.96 where coverage is under 25%, 0.95 where coverage is 25 to 50%, 0.95 where coverage is over 50%.
+Each label is a state, placed by how much the sewage signal (real time) changed its 2-week-ahead forecast error (below the line means it helped) and by the share of residents covered by sewage sites. 40 of 45 states are helped. The rank correlation between gain and coverage is -0.04 (a clearly negative value would mean that states with more coverage gain more). Grouped, the error ratio is 0.96 where coverage is under 25%, 0.95 where coverage is 25 to 50%, 0.95 where coverage is over 50%.
 
 ## 29_siteloss_curves.png
 

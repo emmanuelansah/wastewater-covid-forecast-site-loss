@@ -1,7 +1,7 @@
-# Step 9: inputs for the rolling stage 1 fits (M2). Light, runs on the laptop in seconds.
+# Step 9: inputs for the rolling stage 1 fits (M2). Light, runs in seconds.
 # Run from analysis/:  Rscript scripts/09_stage1_inputs.R
 # Writes data/interim/ww_stage1_input.rds (only the columns stage 1 needs, plus a publication date
-# per sample) and stage1/rolling_design.csv (states and forecast dates). Upload the .rds to Modal.
+# per sample) and stage1/rolling_design.csv (states and forecast dates).
 
 suppressPackageStartupMessages(library(data.table))
 source("scripts/lib_stage1.R")

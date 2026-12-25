@@ -1,95 +1,4 @@
-# stage 1 refits of flagged fits (M2 follow-up), 31 Oct 2026
-10_stage1_rolling.R AK realtime flagged 1000 1000 0.99
-10_stage1_rolling.R AL realtime flagged 1000 1000 0.99
-10_stage1_rolling.R AR realtime flagged 1000 1000 0.99
-10_stage1_rolling.R AZ realtime flagged 1000 1000 0.99
-10_stage1_rolling.R CA realtime flagged 1000 1000 0.99
-10_stage1_rolling.R CO realtime flagged 1000 1000 0.99
-10_stage1_rolling.R CT realtime flagged 1000 1000 0.99
-10_stage1_rolling.R DE realtime flagged 1000 1000 0.99
-10_stage1_rolling.R FL realtime flagged 1000 1000 0.99
-10_stage1_rolling.R GA realtime flagged 1000 1000 0.99
-10_stage1_rolling.R HI realtime flagged 1000 1000 0.99
-10_stage1_rolling.R IA realtime flagged 1000 1000 0.99
-10_stage1_rolling.R ID realtime flagged 1000 1000 0.99
-10_stage1_rolling.R IL realtime flagged 1000 1000 0.99
-10_stage1_rolling.R IN realtime flagged 1000 1000 0.99
-10_stage1_rolling.R KS realtime flagged 1000 1000 0.99
-10_stage1_rolling.R MA realtime flagged 1000 1000 0.99
-10_stage1_rolling.R MD realtime flagged 1000 1000 0.99
-10_stage1_rolling.R ME realtime flagged 1000 1000 0.99
-10_stage1_rolling.R MI realtime flagged 1000 1000 0.99
-10_stage1_rolling.R MN realtime flagged 1000 1000 0.99
-10_stage1_rolling.R MO realtime flagged 1000 1000 0.99
-10_stage1_rolling.R MT realtime flagged 1000 1000 0.99
-10_stage1_rolling.R NC realtime flagged 1000 1000 0.99
-10_stage1_rolling.R NE realtime flagged 1000 1000 0.99
-10_stage1_rolling.R NH realtime flagged 1000 1000 0.99
-10_stage1_rolling.R NJ realtime flagged 1000 1000 0.99
-10_stage1_rolling.R NM realtime flagged 1000 1000 0.99
-10_stage1_rolling.R NV realtime flagged 1000 1000 0.99
-10_stage1_rolling.R NY realtime flagged 1000 1000 0.99
-10_stage1_rolling.R OH realtime flagged 1000 1000 0.99
-10_stage1_rolling.R OR realtime flagged 1000 1000 0.99
-10_stage1_rolling.R PA realtime flagged 1000 1000 0.99
-10_stage1_rolling.R RI realtime flagged 1000 1000 0.99
-10_stage1_rolling.R SC realtime flagged 1000 1000 0.99
-10_stage1_rolling.R SD realtime flagged 1000 1000 0.99
-10_stage1_rolling.R TN realtime flagged 1000 1000 0.99
-10_stage1_rolling.R TX realtime flagged 1000 1000 0.99
-10_stage1_rolling.R UT realtime flagged 1000 1000 0.99
-10_stage1_rolling.R VA realtime flagged 1000 1000 0.99
-10_stage1_rolling.R VT realtime flagged 1000 1000 0.99
-10_stage1_rolling.R WA realtime flagged 1000 1000 0.99
-10_stage1_rolling.R WI realtime flagged 1000 1000 0.99
-10_stage1_rolling.R WV realtime flagged 1000 1000 0.99
-10_stage1_rolling.R WY realtime flagged 1000 1000 0.99
-10_stage1_rolling.R AK oracle flagged 1000 1000 0.99
-10_stage1_rolling.R AL oracle flagged 1000 1000 0.99
-10_stage1_rolling.R AR oracle flagged 1000 1000 0.99
-10_stage1_rolling.R AZ oracle flagged 1000 1000 0.99
-10_stage1_rolling.R CA oracle flagged 1000 1000 0.99
-10_stage1_rolling.R CO oracle flagged 1000 1000 0.99
-10_stage1_rolling.R CT oracle flagged 1000 1000 0.99
-10_stage1_rolling.R DE oracle flagged 1000 1000 0.99
-10_stage1_rolling.R FL oracle flagged 1000 1000 0.99
-10_stage1_rolling.R GA oracle flagged 1000 1000 0.99
-10_stage1_rolling.R HI oracle flagged 1000 1000 0.99
-10_stage1_rolling.R IA oracle flagged 1000 1000 0.99
-10_stage1_rolling.R ID oracle flagged 1000 1000 0.99
-10_stage1_rolling.R IL oracle flagged 1000 1000 0.99
-10_stage1_rolling.R IN oracle flagged 1000 1000 0.99
-10_stage1_rolling.R KS oracle flagged 1000 1000 0.99
-10_stage1_rolling.R MA oracle flagged 1000 1000 0.99
-10_stage1_rolling.R MD oracle flagged 1000 1000 0.99
-10_stage1_rolling.R ME oracle flagged 1000 1000 0.99
-10_stage1_rolling.R MI oracle flagged 1000 1000 0.99
-10_stage1_rolling.R MN oracle flagged 1000 1000 0.99
-10_stage1_rolling.R MO oracle flagged 1000 1000 0.99
-10_stage1_rolling.R MT oracle flagged 1000 1000 0.99
-10_stage1_rolling.R NC oracle flagged 1000 1000 0.99
-10_stage1_rolling.R NE oracle flagged 1000 1000 0.99
-10_stage1_rolling.R NH oracle flagged 1000 1000 0.99
-10_stage1_rolling.R NJ oracle flagged 1000 1000 0.99
-10_stage1_rolling.R NM oracle flagged 1000 1000 0.99
-10_stage1_rolling.R NV oracle flagged 1000 1000 0.99
-10_stage1_rolling.R NY oracle flagged 1000 1000 0.99
-10_stage1_rolling.R OH oracle flagged 1000 1000 0.99
-10_stage1_rolling.R OR oracle flagged 1000 1000 0.99
-10_stage1_rolling.R PA oracle flagged 1000 1000 0.99
-10_stage1_rolling.R RI oracle flagged 1000 1000 0.99
-10_stage1_rolling.R SC oracle flagged 1000 1000 0.99
-10_stage1_rolling.R SD oracle flagged 1000 1000 0.99
-10_stage1_rolling.R TN oracle flagged 1000 1000 0.99
-10_stage1_rolling.R TX oracle flagged 1000 1000 0.99
-10_stage1_rolling.R UT oracle flagged 1000 1000 0.99
-10_stage1_rolling.R VA oracle flagged 1000 1000 0.99
-10_stage1_rolling.R VT oracle flagged 1000 1000 0.99
-10_stage1_rolling.R WA oracle flagged 1000 1000 0.99
-10_stage1_rolling.R WI oracle flagged 1000 1000 0.99
-10_stage1_rolling.R WV oracle flagged 1000 1000 0.99
-10_stage1_rolling.R WY oracle flagged 1000 1000 0.99
-# stage 1 earlier forecast dates (Dec 2022 to Sept 2023) for stage 2 training, S2-D1
+# stage 1 rolling fits (M2): every state, both modes, every forecast date from 3 Dec 2022 (S2-D1)
 10_stage1_rolling.R AK realtime all
 10_stage1_rolling.R AL realtime all
 10_stage1_rolling.R AR realtime all
@@ -181,7 +90,99 @@
 10_stage1_rolling.R WV oracle all
 10_stage1_rolling.R WY oracle all
 BARRIER
-# stage 1 refit pass 2: flagged fits among the earlier dates
+# stage 1 refits, with longer chains, of fits flagged by R-hat above 1.05 or divergences (M2, S2-D2)
+10_stage1_rolling.R AK realtime flagged 1000 1000 0.99
+10_stage1_rolling.R AL realtime flagged 1000 1000 0.99
+10_stage1_rolling.R AR realtime flagged 1000 1000 0.99
+10_stage1_rolling.R AZ realtime flagged 1000 1000 0.99
+10_stage1_rolling.R CA realtime flagged 1000 1000 0.99
+10_stage1_rolling.R CO realtime flagged 1000 1000 0.99
+10_stage1_rolling.R CT realtime flagged 1000 1000 0.99
+10_stage1_rolling.R DE realtime flagged 1000 1000 0.99
+10_stage1_rolling.R FL realtime flagged 1000 1000 0.99
+10_stage1_rolling.R GA realtime flagged 1000 1000 0.99
+10_stage1_rolling.R HI realtime flagged 1000 1000 0.99
+10_stage1_rolling.R IA realtime flagged 1000 1000 0.99
+10_stage1_rolling.R ID realtime flagged 1000 1000 0.99
+10_stage1_rolling.R IL realtime flagged 1000 1000 0.99
+10_stage1_rolling.R IN realtime flagged 1000 1000 0.99
+10_stage1_rolling.R KS realtime flagged 1000 1000 0.99
+10_stage1_rolling.R MA realtime flagged 1000 1000 0.99
+10_stage1_rolling.R MD realtime flagged 1000 1000 0.99
+10_stage1_rolling.R ME realtime flagged 1000 1000 0.99
+10_stage1_rolling.R MI realtime flagged 1000 1000 0.99
+10_stage1_rolling.R MN realtime flagged 1000 1000 0.99
+10_stage1_rolling.R MO realtime flagged 1000 1000 0.99
+10_stage1_rolling.R MT realtime flagged 1000 1000 0.99
+10_stage1_rolling.R NC realtime flagged 1000 1000 0.99
+10_stage1_rolling.R NE realtime flagged 1000 1000 0.99
+10_stage1_rolling.R NH realtime flagged 1000 1000 0.99
+10_stage1_rolling.R NJ realtime flagged 1000 1000 0.99
+10_stage1_rolling.R NM realtime flagged 1000 1000 0.99
+10_stage1_rolling.R NV realtime flagged 1000 1000 0.99
+10_stage1_rolling.R NY realtime flagged 1000 1000 0.99
+10_stage1_rolling.R OH realtime flagged 1000 1000 0.99
+10_stage1_rolling.R OR realtime flagged 1000 1000 0.99
+10_stage1_rolling.R PA realtime flagged 1000 1000 0.99
+10_stage1_rolling.R RI realtime flagged 1000 1000 0.99
+10_stage1_rolling.R SC realtime flagged 1000 1000 0.99
+10_stage1_rolling.R SD realtime flagged 1000 1000 0.99
+10_stage1_rolling.R TN realtime flagged 1000 1000 0.99
+10_stage1_rolling.R TX realtime flagged 1000 1000 0.99
+10_stage1_rolling.R UT realtime flagged 1000 1000 0.99
+10_stage1_rolling.R VA realtime flagged 1000 1000 0.99
+10_stage1_rolling.R VT realtime flagged 1000 1000 0.99
+10_stage1_rolling.R WA realtime flagged 1000 1000 0.99
+10_stage1_rolling.R WI realtime flagged 1000 1000 0.99
+10_stage1_rolling.R WV realtime flagged 1000 1000 0.99
+10_stage1_rolling.R WY realtime flagged 1000 1000 0.99
+10_stage1_rolling.R AK oracle flagged 1000 1000 0.99
+10_stage1_rolling.R AL oracle flagged 1000 1000 0.99
+10_stage1_rolling.R AR oracle flagged 1000 1000 0.99
+10_stage1_rolling.R AZ oracle flagged 1000 1000 0.99
+10_stage1_rolling.R CA oracle flagged 1000 1000 0.99
+10_stage1_rolling.R CO oracle flagged 1000 1000 0.99
+10_stage1_rolling.R CT oracle flagged 1000 1000 0.99
+10_stage1_rolling.R DE oracle flagged 1000 1000 0.99
+10_stage1_rolling.R FL oracle flagged 1000 1000 0.99
+10_stage1_rolling.R GA oracle flagged 1000 1000 0.99
+10_stage1_rolling.R HI oracle flagged 1000 1000 0.99
+10_stage1_rolling.R IA oracle flagged 1000 1000 0.99
+10_stage1_rolling.R ID oracle flagged 1000 1000 0.99
+10_stage1_rolling.R IL oracle flagged 1000 1000 0.99
+10_stage1_rolling.R IN oracle flagged 1000 1000 0.99
+10_stage1_rolling.R KS oracle flagged 1000 1000 0.99
+10_stage1_rolling.R MA oracle flagged 1000 1000 0.99
+10_stage1_rolling.R MD oracle flagged 1000 1000 0.99
+10_stage1_rolling.R ME oracle flagged 1000 1000 0.99
+10_stage1_rolling.R MI oracle flagged 1000 1000 0.99
+10_stage1_rolling.R MN oracle flagged 1000 1000 0.99
+10_stage1_rolling.R MO oracle flagged 1000 1000 0.99
+10_stage1_rolling.R MT oracle flagged 1000 1000 0.99
+10_stage1_rolling.R NC oracle flagged 1000 1000 0.99
+10_stage1_rolling.R NE oracle flagged 1000 1000 0.99
+10_stage1_rolling.R NH oracle flagged 1000 1000 0.99
+10_stage1_rolling.R NJ oracle flagged 1000 1000 0.99
+10_stage1_rolling.R NM oracle flagged 1000 1000 0.99
+10_stage1_rolling.R NV oracle flagged 1000 1000 0.99
+10_stage1_rolling.R NY oracle flagged 1000 1000 0.99
+10_stage1_rolling.R OH oracle flagged 1000 1000 0.99
+10_stage1_rolling.R OR oracle flagged 1000 1000 0.99
+10_stage1_rolling.R PA oracle flagged 1000 1000 0.99
+10_stage1_rolling.R RI oracle flagged 1000 1000 0.99
+10_stage1_rolling.R SC oracle flagged 1000 1000 0.99
+10_stage1_rolling.R SD oracle flagged 1000 1000 0.99
+10_stage1_rolling.R TN oracle flagged 1000 1000 0.99
+10_stage1_rolling.R TX oracle flagged 1000 1000 0.99
+10_stage1_rolling.R UT oracle flagged 1000 1000 0.99
+10_stage1_rolling.R VA oracle flagged 1000 1000 0.99
+10_stage1_rolling.R VT oracle flagged 1000 1000 0.99
+10_stage1_rolling.R WA oracle flagged 1000 1000 0.99
+10_stage1_rolling.R WI oracle flagged 1000 1000 0.99
+10_stage1_rolling.R WV oracle flagged 1000 1000 0.99
+10_stage1_rolling.R WY oracle flagged 1000 1000 0.99
+BARRIER
+# stage 1 refit pass 2: a second check of flagged fits (finishes at once when nothing is left)
 10_stage1_rolling.R AK realtime flagged 1000 1000 0.99 pass2
 10_stage1_rolling.R AL realtime flagged 1000 1000 0.99 pass2
 10_stage1_rolling.R AR realtime flagged 1000 1000 0.99 pass2
@@ -340,14 +341,14 @@ BARRIER
 15_siteloss_stage1.R B 0.5 10
 15_siteloss_stage1.R B 0.75 10
 15_siteloss_stage1.R B 0.9 10
-# A jobs moved here 1 Nov 2026: fitted on a second machine and copied back, so these lines finish at once (fallback: run here)
+# Admissions-only stage 2 jobs (A); a job whose output file is complete finishes at once
 13_stage2_rolling.R A 0 1
 13_stage2_rolling.R A 4 1
 13_stage2_rolling.R A 0 2
 13_stage2_rolling.R A 4 2
 13_stage2_rolling.R A 0 3
 13_stage2_rolling.R A 4 3
-# 2 Nov 2026: refit fits that lost a Stan output CSV on the Tulane PC (script 15 drops technical errors on resume)
+# Cleanup pass: refit any site-loss fits with a technical error (script 15 drops and refits them on resume)
 15_siteloss_stage1.R E 0.25 1 cleanup
 15_siteloss_stage1.R E 0.5 1 cleanup
 15_siteloss_stage1.R E 0.75 1 cleanup

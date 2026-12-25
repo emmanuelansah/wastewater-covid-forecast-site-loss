@@ -1,4 +1,4 @@
-# Step 21 (M7): secondary scores of research plan section 6.3, decision S2-D11 (fixed before scoring).
+# Step 21 (M7): secondary scores of the study protocol, decision S2-D11 (fixed before scoring).
 # Light; uses only saved forecasts. Run from analysis/ after scripts 14 and 16:  Rscript scripts/21_extra_scores.R
 # (a) absolute error of the forecast median (counts); (b) PIT histograms; (c) early-warning Brier score for
 # admissions at or above a fixed threshold per 100,000 people; (d) interval coverage under site loss.

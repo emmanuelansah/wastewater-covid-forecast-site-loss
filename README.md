@@ -11,7 +11,7 @@ The manuscript has been prepared for *Emerging Infectious Diseases*. Citation de
 
 ## Main findings
 
-All results are for 45 states, with forecasts scored from October 2023 through May 2026. An error ratio below 1 means that adding wastewater reduced forecast error relative to a model that uses hospital admissions alone.
+Results are for 45 states (38 states with at least 3 sampling sites in the site-loss experiments), with forecasts scored from October 2023 through May 2026. An error ratio below 1 means that adding wastewater reduced forecast error relative to a model that uses hospital admissions alone.
 
 | Question | Result |
 |---|---|
@@ -92,11 +92,11 @@ Random steps are seeded, so reruns on the same data reproduce the reported table
 | Block bootstrap sensitivity (Appendix) | `22_block_sensitivity.R` | `stage2/tables/block_sensitivity.csv` |
 | Convergence diagnostics (Appendix) | `14_stage2_score.R` | `stage2/tables/fit_diagnostics.csv` |
 
-The figure files are numbered by the analysis step that made them. The manuscript figures are drawn with `EID_FIGS=1` (see `analysis/README.md`).
+The figure files are numbered by the analysis step that made them. With `EID_FIGS=1` the scripts write the manuscript versions to `analysis/eid_figures/`, and these files are copied to `manuscript/figures_eid/` for the manuscript build (see `analysis/README.md`). Appendix Figure 1, the model diagram, is drawn in LaTeX in `manuscript/paper1_eid_appendix.tex`.
 
 ## Protocol and analysis decisions
 
-The research questions and hypotheses were fixed in a written protocol before any Bayesian forecast was scored. Every later choice is recorded as a numbered, dated decision in the notes files: D1 to D19 in `analysis/eda/EDA_NOTES.md`, C1 to C5 in `analysis/checks/CHECKS_NOTES.md`, E1 in `analysis/stage1/PILOT_NOTES.md`, S2-D1 to S2-D14 in `analysis/stage2/STAGE2_NOTES.md`, M5-D1 to M5-D9 in `analysis/stage2/SITELOSS_NOTES.md` and V-D1 to V-D2 in `analysis/stage2/VINTAGE_RESULTS.md`. Corrections made after a review of the finished analysis are in `analysis/stage2/REVIEW_FIXES.md`. Departures from the protocol are listed in Appendix Table 1 of the manuscript.
+The research questions and hypotheses were fixed in a written protocol before any Bayesian forecast was scored. The protocol is summarized in the manuscript Appendix, and the full protocol document is not part of this repository. Every later choice is recorded as a numbered, dated decision in the notes files: D1 to D19 in `analysis/eda/EDA_NOTES.md`, C1 to C5 in `analysis/checks/CHECKS_NOTES.md`, E1 in `analysis/stage1/PILOT_NOTES.md`, S2-D1 to S2-D14 in `analysis/stage2/STAGE2_NOTES.md`, M5-D1 to M5-D9 in `analysis/stage2/SITELOSS_NOTES.md` and V-D1 to V-D2 in `analysis/stage2/VINTAGE_RESULTS.md`. Corrections made after a review of the finished analysis are in `analysis/stage2/REVIEW_FIXES.md`. Departures from the protocol are listed in Appendix Table 1 of the manuscript.
 
 The notes number the research questions as they were numbered during the analysis. The manuscript renumbers them as follows.
 

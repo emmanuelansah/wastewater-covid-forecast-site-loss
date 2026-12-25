@@ -16,7 +16,7 @@ Each week, we count the states with no site reporting (orange) and with only 1 o
 
 ## 03_nhsn_percent_reporting.png
 
-Hospitals send CDC their weekly COVID admission counts. The line is the typical state and the shaded band covers most states (the middle 80 percent). Outside one period, nearly all hospitals report. From May 2024 to November 2024 (orange) reporting was voluntary, and in the typical state only about 35 percent of hospitals reported (one week fell as low as 15 percent). Admission counts from those weeks are undercounts and cannot be used as they are; we will leave those weeks out of scoring or treat them separately. Only the 50 states and DC are shown.
+Hospitals send CDC their weekly COVID admission counts. The line is the typical state and the shaded band covers most states (the middle 80 percent). Outside one period, nearly all hospitals report. From May 2024 to November 2024 (orange) reporting was voluntary, and in the typical state only about 35 percent of hospitals reported (one week fell as low as 15 percent). Admission counts from those weeks are undercounts and cannot be used as they are, so those weeks are left out of scoring (decision D1). Only the 50 states and DC are shown.
 
 ## 04_measurement_quality_over_time.png
 
@@ -32,11 +32,11 @@ Does the sewage signal move before hospital admissions do? For each state we com
 
 ## 07_site_noise_by_size.png
 
-Each dot is one sampling site. Up the side: how much a site's reading jumps around from one week to the next beyond its underlying trend, shown as a multiplying factor (2 means a reading is often twice or half what the trend says). Along the bottom: how many people the site serves. The black line is the average pattern. Small sites wobble more: a typical site serving under 10,000 people is off by a factor of about 2.4, a site serving over 1 million by about 1.5. So small sites carry less information each week, and the model should trust them less. It also means removing small sites first should cost less than removing sites at random (hypothesis H2b).
+Each dot is one sampling site. Up the side: how much a site's reading jumps around from one week to the next beyond its underlying trend, shown as a multiplying factor (2 means a reading is often twice or half what the trend says). Along the bottom: how many people the site serves. The black line is the average pattern. Small sites wobble more: a typical site serving under 10,000 people is off by a factor of about 2.4, a site serving over 1 million by about 1.5. Small sites therefore carry less information each week, and the model gives them less weight. This finding motivated hypothesis H2b, which expected that removing small sites first would cost less than removing sites at random.
 
 ## 08_within_state_agreement.png
 
-For every site we ask how closely its weekly readings follow the average of the other sites in the same state; each dot is the typical site in that state, and bigger dots mean more sites. Across states the typical value is 0.74, from 0.47 (MS) to 0.91 (HI). Where sites agree closely, losing some of them should matter little, because the others say the same thing. Where they disagree (lower down), each site adds something of its own, so losing sites may hurt forecasts more. The paper will test exactly this (hypothesis H2d). States with fewer than 3 sites are left out.
+For every site we ask how closely its weekly readings follow the average of the other sites in the same state; each dot is the typical site in that state, and bigger dots mean more sites. Across states the typical value is 0.74, from 0.47 (MS) to 0.91 (HI). Where sites agree closely, losing some of them should matter little, because the others say the same thing. Where they disagree (lower down), each site adds something of its own, so losing sites may hurt forecasts more. This reasoning motivated hypothesis H2d. States with fewer than 3 sites are left out.
 
 ## 09_method_switch_jumps.png
 

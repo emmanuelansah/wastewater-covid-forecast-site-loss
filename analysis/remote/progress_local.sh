@@ -1,5 +1,5 @@
 #!/bin/bash
-# Progress of the laptop runner: is it alive, last events, site-loss fits left, CPU temperature.
+# Progress of the queue runner on Linux: is it alive, last events, site-loss fits left, CPU temperature.
 # Usage, from analysis/:  bash remote/progress_local.sh
 cd "$(dirname "$0")/.." || exit 1
 export R_LIBS_USER=${R_LIBS_USER:-~/R/x86_64-pc-linux-gnu-library/4.6}

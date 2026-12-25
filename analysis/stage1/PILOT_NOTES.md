@@ -1,6 +1,6 @@
 # Stage 1 pilot (M1), 30 to 31 Oct 2026
 
-Five states (AR, CA, GA, MN, NY), full study window Oct 2022 to May 2026, one fit per state and engine, run on a cloud computing service (Modal, 4 CPUs per job). Code: `scripts/lib_stage1.R`, `scripts/stan/stage1.stan`, `scripts/07_stage1_pilot.R`, report `scripts/08_stage1_pilot_report.R`. Results: `stage1/pilot/` (final), `stage1/pilot_v1/` (first attempt, kept for the record), `stage1/pilot_summary.csv`, figure 21 with its caption in `stage1/FIGURES.md`.
+Five states (AR, CA, GA, MN, NY), full study window Oct 2022 to May 2026, one fit per state and engine, run on a cloud computing service (Modal, 4 CPUs per job). Code: `scripts/lib_stage1.R`, `scripts/stan/stage1.stan`, `scripts/07_stage1_pilot.R`, report `scripts/08_stage1_pilot_report.R`. Results: `stage1/pilot_summary.csv` and figure 21 with its caption in `stage1/FIGURES.md`. The individual pilot fit files are not included in the repository.
 
 ## What happened
 
@@ -16,7 +16,7 @@ Fixes:
 
 Second attempt (v2), final:
 
-| state | samples | below detection | series | INLA min | Stan min | Stan max R-hat (level) | INLA vs Stan correlation | Stan a1 |
+| State | Samples | Below detection | Site-method series | INLA minutes | Stan minutes | Stan max R-hat (level) | INLA vs Stan correlation | Stan a1 (population effect on noise) |
 |---|---|---|---|---|---|---|---|---|
 | AR | 3,306 | 4 percent | 52 | 0.2 | 1.4 | 1.08 | 0.994 | -0.34 |
 | CA | 22,053 | 3 percent | 148 | 0.9 | 3.2 | 1.01 | 0.9996 | -0.06 |
@@ -36,14 +36,12 @@ Stan v2 had no divergences and no tree-depth hits in any state. Effective sample
 
 ## Decision
 
-E1 (AGREED by Emmanuel 31 Oct 2026): use Stan (v2) as the stage 1 engine everywhere, with INLA dropped for stage 1. This reverses the modelling plan, which chose INLA for speed, because the speed gap has closed and INLA failed in two of ten fits. Stage 2 engine to be decided in M3.
-
-Rough cost of the rolling stage 1 (M2): 45 states, refits every 4 weeks (about 35 forecast dates), about 2 to 6 minutes each with longer chains, about 100 to 200 container-hours at 4 CPUs. To be measured on a few states before launching the full run.
+E1 (31 Oct 2026): use Stan (v2) as the stage 1 engine everywhere, with INLA dropped for stage 1. This reverses the original modelling plan, which chose INLA for speed, because the speed gap has closed and INLA failed in two of ten fits. Stage 2 was later fitted in Stan as well.
 
 ## M2 launch (31 Oct 2026, about 01:30)
 
 Timing test (6 states x 3 forecast dates, realtime): 36 s per fit on average, max R-hat of the level 1.04, minimum level ESS 120; a few divergences in small early fits (AK, AR Oct 2023), so adapt_delta raised to 0.95.
 
-Design: `scripts/09_stage1_inputs.R` (local; one publication date per sample, seed 20261030; 45 states x 139 forecast dates in `stage1/rolling_design.csv`), `scripts/10_stage1_rolling.R` (one state and mode per job, trailing 104-week window, saves after every date and resumes). Full M2 is about 12,500 fits, about 125 container-hours, about $46.
+Design: `scripts/09_stage1_inputs.R` (local; one publication date per sample, seed 20261030; 45 states x 139 forecast dates in `stage1/rolling_design.csv`), `scripts/10_stage1_rolling.R` (one state and mode per job, trailing 104-week window, saves after every date and resumes). Full M2 is about 12,500 fits, about 125 container-hours.
 
 Split: the real-time and oracle fits ran as two separate cloud jobs of 12 containers each. Script 10 saves after every fit, so an interrupted run resumes by relaunching the same command.

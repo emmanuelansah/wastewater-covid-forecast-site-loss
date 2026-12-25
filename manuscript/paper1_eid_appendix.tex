@@ -53,10 +53,12 @@ Random forest comparator & Dropped before scoring. The reference forecast is rep
 Phases defined as surge onset, peak, decline, and quiet & Rising, flat, and falling, defined from realized admissions before scoring. \\
 Replay of real site exits & Not run. The main real-time analysis already uses the network as it was at each date, and the large contract-driven exit in September 2023 precedes the scored period. \\
 Random removal with 200 replicates, fractions 10\%–75\% & 10 replicates (spread \textless0.01) and fractions 25\%, 50\%, 75\%, and 90\%. \\
+Site-loss experiments in both the oracle and the real-time setting & Real-time setting only, the setting of the main analysis. \\
 Full stage 1 model in every site-loss scenario & Lighter stage 1 model (52-week window, shorter chains), with the reference scenario computed the same way. \\
 Intervals by bootstrap over dates & Moving-block bootstrap with 6-week blocks, adopted after a review of the finished results. Point estimates were unchanged. \\
 No rule for unusable wastewater input & Fallback to the admissions-only forecast, added after the first site-loss results were seen and reported beside the registered coding. \\
 Single dispersion parameter & State-specific dispersion run as a sensitivity analysis under an adoption rule fixed in advance. Not adopted. \\
+Agreement between sites grouped at the median & Grouped in tertiles. \\
 Sensitivity analysis keeping the 2024 gap weeks & Not done. Stated as a limitation. \\
 \bottomrule
 \end{tabular}
