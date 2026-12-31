@@ -10,7 +10,7 @@ All intervals come from a moving-block bootstrap over forecast dates with 6-week
 |---|---|---|---|
 | RQ1 real time, 2 weeks (0.953) | 0.940 to 0.966 | 0.933 to 0.969 | holds at every horizon |
 | RQ1a share lost, 2 weeks (35%) | 27 to 44 | 26 to 44 | holds |
-| RQ1b blackout, 2 weeks (0.839) | 0.816 to 0.864 | 0.799 to 0.880 | holds |
+| RQ1b blackout, 2 weeks (0.839; 0.842 after the S2-D16 correction) | 0.816 to 0.864 | 0.799 to 0.880 (0.802 to 0.884 corrected) | holds |
 | Site loss, ordered vs random | 11 of 36 exclude zero | the same 11 | holds (paired within date) |
 | RQ3 published / final | all exclude 1 | all exclude 1 | holds |
 | RQ3 gain larger with counts as published, 3 weeks | 0.003 to 0.019 | minus 0.001 to 0.023 | includes zero at 3 weeks |

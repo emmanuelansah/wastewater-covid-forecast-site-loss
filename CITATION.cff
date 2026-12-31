@@ -18,7 +18,7 @@ repository-code: "https://github.com/emmanuelansah/wastewater-covid-forecast-sit
 license:
   - MIT
   - CC-BY-4.0
-version: 1.0.1
+version: 1.1.0
 keywords:
   - COVID-19
   - SARS-CoV-2

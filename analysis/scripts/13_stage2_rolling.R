@@ -66,7 +66,7 @@ use_ww <- as.integer(model != "A")
 
 for (t in sort(todo)) {
   t <- as.IDate(t)
-  tr <- rows[target_week <= t - b]            # targets already observed on the forecast date
+  tr <- rows[target_week <= t - 7L * b]       # targets already observed on the forecast date (b in weeks, S2-D16)
   te <- rows[origin == t]
   dl <- list(N = nrow(tr), S = length(panel), s = tr$s, y = tr$adm_h, off = tr$y0, d1 = tr$d1, d2 = tr$d2,
              use_ww = use_ww, lev = tr$lev, lev_sd = tr$lev_sd, chg = tr$chg,
@@ -115,6 +115,7 @@ for (t in sort(todo)) {
       c_chg = if (use_ww) sm$mean[sm$variable == "c2[1]"] else NA_real_, error = NA_character_), fill = TRUE)
   }
   save_res(res)
+  if (!inherits(fit, "error")) unlink(fit$output_files())   # keep the temp folder small
   cat(sprintf("%s b%d h%d %s: %d training rows, %.0f s\n", model, b, hh, format(t), nrow(tr), secs))
 }
 cat("done\n")

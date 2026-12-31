@@ -36,6 +36,7 @@ On the count scale the pattern is the same (oracle 0.960, 0.945, 0.925; real tim
 - Admissions are final values, not as first published (RQ3 is not tested here).
 - Bootstrap intervals resample origin weeks and ignore correlation between neighbouring weeks, so they are too narrow.
 - Phases are defined from final data on the target week, as planned.
+- The blackout screening (row 4) moved the training cutoff back by 4 days instead of 4 weeks (S2-D16), so its values are approximate. The Bayesian blackout runs are corrected.
 
 ## Consequences for the Bayesian stage
 

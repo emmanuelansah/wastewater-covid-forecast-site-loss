@@ -26,11 +26,11 @@ Share of the oracle gain lost because wastewater results reach the public data a
 
 ## RQ1b: backup value in a hospital reporting blackout
 
-With the latest 4 weeks of admissions missing, the wastewater signal cuts error by 17, 16 and 15 percent (ratios 0.829, 0.839 and 0.847; intervals between 0.79 and 0.89), against 3 to 5 percent with normal reporting. On the count scale the ratio is 0.81 at every horizon. In rising weeks of a blackout the 1-week ratio is 0.75. This is the largest effect in the study, and it is larger than in the feasibility screening (about 10 percent).
+With the latest 4 weeks of admissions missing, the wastewater signal cuts error by 17, 16 and 15 percent (ratios 0.835, 0.842 and 0.851; intervals between 0.79 and 0.90), against 3 to 5 percent with normal reporting. On the count scale the ratio is about 0.82 at every horizon. In rising weeks of a blackout the 1-week ratio is 0.75. This is the largest effect in the study, and it is larger than in the feasibility screening (about 10 percent). These values come from the corrected blackout runs (S2-D16); the earlier ones were 0.829, 0.839 and 0.847.
 
 ## Calibration
 
-The 80 percent intervals contain 74 to 75 percent of outcomes for the wastewater model and 75 to 76 percent for the admissions-only model, and the 50 percent intervals 44 to 48 percent. Both models are slightly overconfident to the same degree, so the comparison between them is fair, but neither reaches nominal coverage. Under a blackout the admissions-only model's 80 percent coverage stays near 77 percent while its WIS rises sharply. A rerun with state-specific dispersion did not improve coverage (`CALIB_RESULTS.md`).
+The 80 percent intervals contain 74 to 75 percent of outcomes for the wastewater model and 75 to 76 percent for the admissions-only model, and the 50 percent intervals 44 to 48 percent. Both models are slightly overconfident to the same degree, so the comparison between them is fair, but neither reaches nominal coverage. Under a blackout the admissions-only model's 80 percent coverage stays near 76 percent while its WIS rises sharply. A rerun with state-specific dispersion did not improve coverage (`CALIB_RESULTS.md`).
 
 ## Interpretation
 

@@ -53,7 +53,7 @@ base_rows <- unique(fc[model == "A", .(state, origin, h, blackout, target_week, 
 past <- function(k) { x <- nh[, .(week, chg = shift(y, -k) - y, tw = shift(week, -k)), by = state]; x[!is.na(chg) & !(week %between% GAP) & !(tw %between% GAP)] }
 pb <- rbindlist(lapply(split(base_rows, by = c("h", "blackout")), function(r) {
   k <- r$h[1] + r$blackout[1]; ch <- past(k)
-  r[, as.list(log1p(adm0) + quantile(c(ch[tw <= origin - blackout[1], chg], -ch[tw <= origin - blackout[1], chg]), Q, names = FALSE)),
+  r[, as.list(log1p(adm0) + quantile(c(ch[tw <= origin - 7L * blackout[1], chg], -ch[tw <= origin - 7L * blackout[1], chg]), Q, names = FALSE)),
     by = .(state, origin, h, blackout, target_week, adm_h, adm0)]
 }))
 setnames(pb, paste0("V", seq_along(Q)), qcols)

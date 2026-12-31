@@ -9,7 +9,7 @@ Code, results and manuscript for a study that asks whether SARS-CoV-2 wastewater
 - Emmanuel Ansah, Department of Mathematics, Tulane University, New Orleans, Louisiana, USA (corresponding author, eansah@tulane.edu; ORCID [0009-0005-9633-0710](https://orcid.org/0009-0005-9633-0710))
 - Emmanuel Kofi Frimpong, Kwame Nkrumah University of Science and Technology, Kumasi, Ghana (ORCID [0009-0004-0404-514X](https://orcid.org/0009-0004-0404-514X))
 
-The manuscript has been prepared for *Emerging Infectious Diseases*. The code and results are archived on Zenodo at [doi:10.5281/zenodo.25639318](https://doi.org/10.5281/zenodo.25639318) (version 1.0.1: [doi:10.5281/zenodo.25639319](https://doi.org/10.5281/zenodo.25639319)), and citation details are in [`CITATION.cff`](CITATION.cff).
+The manuscript has been prepared for *Emerging Infectious Diseases*. The code and results are archived on Zenodo at [doi:10.5281/zenodo.25639318](https://doi.org/10.5281/zenodo.25639318) (this DOI always leads to the latest version), and citation details are in [`CITATION.cff`](CITATION.cff).
 
 ## Main findings
 
@@ -98,7 +98,7 @@ The figure files are numbered by the analysis step that made them. With `EID_FIG
 
 ## Protocol and analysis decisions
 
-The research questions and hypotheses were fixed in a written protocol before any Bayesian forecast was scored. The protocol is summarized in the manuscript Appendix, and the full protocol document is not part of this repository. Every later choice is recorded as a numbered, dated decision in the notes files: D1 to D19 in `analysis/eda/EDA_NOTES.md`, C1 to C5 in `analysis/checks/CHECKS_NOTES.md`, E1 in `analysis/stage1/PILOT_NOTES.md`, S2-D1 to S2-D14 in `analysis/stage2/STAGE2_NOTES.md`, M5-D1 to M5-D9 in `analysis/stage2/SITELOSS_NOTES.md` and V-D1 to V-D2 in `analysis/stage2/VINTAGE_RESULTS.md`. Corrections made after a review of the finished analysis are in `analysis/stage2/REVIEW_FIXES.md`. Departures from the protocol are listed in Appendix Table 1 of the manuscript.
+The research questions and hypotheses were fixed in a written protocol before any Bayesian forecast was scored. The protocol is summarized in the manuscript Appendix, and the full protocol document is not part of this repository. Every later choice is recorded as a numbered, dated decision in the notes files: D1 to D19 in `analysis/eda/EDA_NOTES.md`, C1 to C5 in `analysis/checks/CHECKS_NOTES.md`, E1 in `analysis/stage1/PILOT_NOTES.md`, S2-D1 to S2-D14 and S2-D16 in `analysis/stage2/STAGE2_NOTES.md`, M5-D1 to M5-D9 in `analysis/stage2/SITELOSS_NOTES.md` and V-D1 to V-D2 in `analysis/stage2/VINTAGE_RESULTS.md`. Corrections made after a review of the finished analysis are in `analysis/stage2/REVIEW_FIXES.md`. Departures from the protocol are listed in Appendix Table 1 of the manuscript.
 
 The notes number the research questions as they were numbered during the analysis. The manuscript renumbers them as follows.
 
@@ -109,6 +109,10 @@ The notes number the research questions as they were numbered during the analysi
 | RQ3, H3 | RQ1b | What does wastewater add when hospital data are missing? |
 | RQ4, H4a to H4d | RQ2, H2a to H2d | How does skill change as sites are lost? |
 | RQ5, H5 | RQ3, H3 | Does evaluation on revised counts overstate skill? |
+
+## Corrections
+
+**Version 1.1.0.** In version 1.0.1 the 4-week hospital data blackout runs moved the training cutoff back by 4 days instead of 4 weeks, so the models in that scenario were trained on up to 3 weeks of admissions that should have been withheld. Scripts 13 and 14 are corrected, all six blackout runs are refitted, and the affected scores, tables and Figure 3 are replaced. The blackout error ratios change from 0.829, 0.839 and 0.847 to 0.835, 0.842 and 0.851 at 1, 2 and 3 weeks ahead, and the conclusions are unchanged. All other forecasts are unaffected. Details are in decision S2-D16 in `analysis/stage2/STAGE2_NOTES.md`.
 
 ## License
 

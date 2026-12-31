@@ -124,7 +124,7 @@ Here $x_{s,t}=\log(1+A_{s,t})$, $\Delta_{1,st}$ and $\Delta_{2,st}$ are the 2 la
 
 \subsection*{Publication Delays and Reference Forecast}
 
-Each forecast is dated by the Saturday $t$ that ends the latest admission week, and the real-time setting used only wastewater samples published by $t+4$ days. Publication delays were drawn once per sample from the empirical distribution observed in the Delphi archive during February–September 2026, separately for state laboratories (median ≈14 days) and CDC contract laboratories (median ≈9 days), and the same draws were used at every forecast date, so each forecast saw a consistent history. Samples analyzed by Biobot before 2024 used the contract-laboratory distribution. The reference forecast P is the latest observed log admissions plus the symmetrized empirical distribution of past changes over the same span (horizon plus blackout weeks), pooled across all states in the panel.
+Each forecast is dated by the Saturday $t$ that ends the latest admission week, and the real-time setting used only wastewater samples published by $t+4$ days. Publication delays were drawn once per sample from the empirical distribution observed in the Delphi archive during February–September 2026, separately for state laboratories (median ≈14 days) and CDC contract laboratories (median ≈9 days), and the same draws were used at every forecast date, so each forecast saw a consistent history. Samples analyzed by Biobot before 2024 used the contract-laboratory distribution. The reference forecast P is the latest observed log admissions plus the symmetrized empirical distribution of past changes over the same span (horizon plus blackout weeks), pooled across all 67 jurisdictions in the NHSN file, which include territories, US Department of Health and Human Services regions, and the national total.
 
 \section*{Evaluation}
 
@@ -147,11 +147,11 @@ Population coverage was grouped as \textless25\%, 25\%–50\%, and \textgreater5
 Score & 1 week ahead (90\% CI) & 2 weeks ahead (90\% CI) & 3 weeks ahead (90\% CI) \\
 \midrule
 Absolute error, normal reporting & 0.960 (0.931–0.988) & 0.940 (0.899–0.968) & 0.921 (0.868–0.957) \\
-Absolute error, 4-week blackout & 0.798 (0.713–0.877) & 0.798 (0.718–0.884) & 0.801 (0.708–0.888) \\
+Absolute error, 4-week blackout & 0.808 (0.716–0.892) & 0.803 (0.719–0.885) & 0.803 (0.709–0.883) \\
 Brier, primary threshold, normal & 1.012 (0.948–1.057) & 0.982 (0.890–1.034) & 0.944 (0.822–1.045) \\
-Brier, primary threshold, blackout & 0.913 (0.851–1.025) & 0.918 (0.808–1.024) & 0.895 (0.749–1.024) \\
+Brier, primary threshold, blackout & 0.946 (0.890–1.035) & 0.926 (0.829–1.023) & 0.895 (0.765–1.014) \\
 Brier, secondary threshold, normal & 1.022 (1.004–1.048) & 1.002 (0.946–1.046) & 0.974 (0.885–1.042) \\
-Brier, secondary threshold, blackout & 0.892 (0.823–0.959) & 0.874 (0.799–0.942) & 0.859 (0.759–0.941) \\
+Brier, secondary threshold, blackout & 0.902 (0.831–0.970) & 0.878 (0.803–0.944) & 0.860 (0.759–0.941) \\
 \bottomrule
 \end{tabular}
 
